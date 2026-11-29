@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%">
+  <defs>
+    <!-- Google Font Caveat -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;display=swap');
+      
+      text {
+        font-family: 'Caveat', cursive, sans-serif;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      
+      @keyframes flow {
+        to {
+          stroke-dashoffset: -28;
+        }
+      }
+      
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+
+    <!-- Hand-drawn rough edge filter -->
+    <filter id="rough-edge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#34d399" />
+    </marker>
+  </defs>
+
+  <!-- Charcoal Canvas Background -->
+  <rect width="960" height="480" fill="#121212" />
+
+  <!-- Outer Canvas Border -->
+  <rect x="12" y="12" width="936" height="456" rx="16" fill="none" stroke="#262626" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="452" rx="15" fill="none" stroke="#1f1f1f" stroke-width="1" filter="url(#rough-edge)" />
+
+  <!-- Header -->
+  <text x="480" y="40" font-size="28" font-weight="700" fill="#f3f4f6" letter-spacing="0.5">False Sharing vs Stride Padding</text>
+  <text x="480" y="66" font-size="16" font-weight="400" fill="#9ca3af">Physical 64-Byte Cache Line Isolation</text>
+
+
+  <!-- ===================================================================== -->
+  <!-- TOP HALF: Unpadded (False Sharing)                                    -->
+  <!-- ===================================================================== -->
+  <g transform="translate(60, 95)">
+    <!-- Section Label & Badge -->
+    <text x="140" y="20" font-size="20" font-weight="700" fill="#f87171">Packed Slots (stride = 1)</text>
+    <rect x="290" y="6" width="130" height="26" rx="13" fill="#450a0a" stroke="#ef4444" stroke-width="1.5" />
+    <text x="355" y="19" font-size="13" font-weight="700" fill="#fca5a5">False Sharing</text>
+
+    <!-- Core 0 Chip -->
+    <g transform="translate(30, 48)">
+      <rect x="0" y="0" width="100" height="42" rx="8" fill="#1e1e1e" stroke="#fbbf24" stroke-width="2" filter="url(#rough-edge)" />
+      <text x="50" y="21" font-size="16" font-weight="700" fill="#fde68a">Core 0</text>
+    </g>
+
+    <!-- Core 1 Chip -->
+    <g transform="translate(710, 48)">
+      <rect x="0" y="0" width="100" height="42" rx="8" fill="#1e1e1e" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+      <text x="50" y="21" font-size="16" font-weight="700" fill="#bae6fd">Core 1</text>
+    </g>
+
+    <!-- Single Contested 64-Byte Line Box -->
+    <g transform="translate(180, 44)">
+      <rect x="0" y="0" width="480" height="50" rx="8" fill="#2d1515" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 4" filter="url(#rough-edge)" />
+      <!-- Slot 0 Cell -->
+      <rect x="12" y="8" width="80" height="34" rx="4" fill="#78350f" stroke="#fbbf24" stroke-width="1.5" />
+      <text x="52" y="25" font-size="14" font-weight="700" fill="#fde68a">Slot 0 (4B)</text>
+      <!-- Slot 1 Cell -->
+      <rect x="100" y="8" width="80" height="34" rx="4" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="140" y="25" font-size="14" font-weight="700" fill="#bae6fd">Slot 1 (4B)</text>
+      <!-- Unused packed slots -->
+      <rect x="188" y="8" width="280" height="34" rx="4" fill="#1c1917" stroke="#44403c" stroke-width="1" />
+      <text x="328" y="25" font-size="13" font-weight="400" fill="#78716c">Slots 2 .. 15 in same line</text>
+    </g>
+
+    <!-- Connectors -->
+    <path d="M 130 69 L 180 69" stroke="#fbbf24" stroke-width="2" class="flow-line" marker-end="url(#arrow-amber)" />
+    <path d="M 710 69 Q 500 130 320 84" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" marker-end="url(#arrow-cyan)" />
+
+    <!-- Conflict Text -->
+    <text x="420" y="116" font-size="14" font-weight="600" fill="#f87171">Same 64-Byte Line: Cores Ping-Pong and Stall</text>
+  </g>
+
+
+  <!-- Horizontal Divider -->
+  <path d="M 50 240 L 910 240" stroke="#262626" stroke-width="2" stroke-dasharray="6 6" />
+
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM HALF: Padded (Cache Isolated)                                  -->
+  <!-- ===================================================================== -->
+  <g transform="translate(60, 260)">
+    <!-- Section Label & Badge -->
+    <text x="150" y="20" font-size="20" font-weight="700" fill="#34d399">Padded Slots (stride = 16)</text>
+    <rect x="310" y="6" width="130" height="26" rx="13" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+    <text x="375" y="19" font-size="13" font-weight="700" fill="#a7f3d0">Cache Isolated</text>
+
+    <!-- Core 0 Chip -->
+    <g transform="translate(30, 48)">
+      <rect x="0" y="0" width="100" height="42" rx="8" fill="#1e1e1e" stroke="#10b981" stroke-width="2" filter="url(#rough-edge)" />
+      <text x="50" y="21" font-size="16" font-weight="700" fill="#a7f3d0">Core 0</text>
+    </g>
+
+    <!-- Core 1 Chip -->
+    <g transform="translate(30, 108)">
+      <rect x="0" y="0" width="100" height="42" rx="8" fill="#1e1e1e" stroke="#10b981" stroke-width="2" filter="url(#rough-edge)" />
+      <text x="50" y="21" font-size="16" font-weight="700" fill="#a7f3d0">Core 1</text>
+    </g>
+
+    <!-- Cache Line 0 (Slot 0 + Padding) -->
+    <g transform="translate(180, 44)">
+      <rect x="0" y="0" width="560" height="44" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" filter="url(#rough-edge)" />
+      <rect x="8" y="6" width="90" height="32" rx="4" fill="#047857" stroke="#34d399" stroke-width="1.5" />
+      <text x="53" y="22" font-size="14" font-weight="700" fill="#ecfdf5">Slot 0 (4B)</text>
+      <rect x="106" y="6" width="446" height="32" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" />
+      <text x="329" y="22" font-size="13" font-weight="400" fill="#94a3b8">60-Byte Stride Padding (Dedicated Line 0)</text>
+    </g>
+
+    <!-- Cache Line 1 (Slot 1 + Padding) -->
+    <g transform="translate(180, 104)">
+      <rect x="0" y="0" width="560" height="44" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" filter="url(#rough-edge)" />
+      <rect x="8" y="6" width="90" height="32" rx="4" fill="#047857" stroke="#34d399" stroke-width="1.5" />
+      <text x="53" y="22" font-size="14" font-weight="700" fill="#ecfdf5">Slot 1 (4B)</text>
+      <rect x="106" y="6" width="446" height="32" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" />
+      <text x="329" y="22" font-size="13" font-weight="400" fill="#94a3b8">60-Byte Stride Padding (Dedicated Line 1)</text>
+    </g>
+
+    <!-- Flow Arrows -->
+    <path d="M 130 69 L 180 69" stroke="#34d399" stroke-width="2" class="flow-line" marker-end="url(#arrow-green)" />
+    <path d="M 130 129 L 180 129" stroke="#34d399" stroke-width="2" class="flow-line" marker-end="url(#arrow-green)" />
+
+    <!-- Success Text -->
+    <text x="460" y="174" font-size="14" font-weight="600" fill="#a7f3d0">Separate Cache Lines: Zero Conflict</text>
+  </g>
+</svg>

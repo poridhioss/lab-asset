@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="100%" height="100%">
+  <defs>
+    <!-- Google Font Caveat -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;display=swap');
+      
+      text {
+        font-family: 'Caveat', cursive, sans-serif;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      
+      @keyframes flow {
+        to {
+          stroke-dashoffset: -28;
+        }
+      }
+      
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+
+    <!-- Hand-drawn rough edge filter -->
+    <filter id="rough-edge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#34d399" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#38bdf8" />
+    </marker>
+  </defs>
+
+  <!-- Charcoal Canvas Background -->
+  <rect width="960" height="440" fill="#121212" />
+
+  <!-- Outer Canvas Border -->
+  <rect x="12" y="12" width="936" height="416" rx="16" fill="none" stroke="#262626" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="412" rx="15" fill="none" stroke="#1f1f1f" stroke-width="1" filter="url(#rough-edge)" />
+
+  <!-- Header -->
+  <text x="480" y="44" font-size="28" font-weight="700" fill="#f3f4f6" letter-spacing="0.5">Striped Array Memory Layout</text>
+  <text x="480" y="72" font-size="16" font-weight="400" fill="#9ca3af">64-Byte Stride Padding Across Memory Elements</text>
+
+
+  <!-- ===================================================================== -->
+  <!-- TOP TIER: Logical Slots (Pills)                                       -->
+  <!-- ===================================================================== -->
+  <g transform="translate(100, 110)">
+    <!-- Slot 0 Pill -->
+    <rect x="100" y="0" width="120" height="42" rx="21" fill="#064e3b" stroke="#10b981" stroke-width="2" filter="url(#rough-edge)" />
+    <text x="160" y="21" font-size="16" font-weight="700" fill="#a7f3d0">Slot 0</text>
+
+    <!-- Slot 1 Pill -->
+    <rect x="360" y="0" width="120" height="42" rx="21" fill="#78350f" stroke="#f59e0b" stroke-width="2" filter="url(#rough-edge)" />
+    <text x="420" y="21" font-size="16" font-weight="700" fill="#fde68a">Slot 1</text>
+
+    <!-- Slot 2 Pill -->
+    <rect x="620" y="0" width="120" height="42" rx="21" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+    <text x="680" y="21" font-size="16" font-weight="700" fill="#bae6fd">Slot 2</text>
+  </g>
+
+
+  <!-- ===================================================================== -->
+  <!-- MIDDLE TIER: Stride Offset Mapping Chip                               -->
+  <!-- ===================================================================== -->
+  <g transform="translate(370, 180)">
+    <rect x="0" y="0" width="220" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+    <text x="110" y="20" font-size="16" font-weight="700" fill="#e0f2fe">index = slot * 16</text>
+  </g>
+
+  <!-- Flow Lines from Slots down to Memory Tape -->
+  <path d="M 260 152 L 260 260" stroke="#34d399" stroke-width="2" class="flow-line" marker-end="url(#arrow-green)" />
+  <path d="M 520 152 L 520 260" stroke="#fbbf24" stroke-width="2" class="flow-line" marker-end="url(#arrow-amber)" />
+  <path d="M 780 152 L 780 260" stroke="#38bdf8" stroke-width="2" class="flow-line" marker-end="url(#arrow-cyan)" />
+
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM TIER: Linear Memory Strip (Tape)                               -->
+  <!-- ===================================================================== -->
+  <g transform="translate(80, 270)">
+    <!-- Cache Line 0 Bracket -->
+    <path d="M 120 -6 L 120 -14 L 245 -14 M 245 -14 L 370 -14 L 370 -6" fill="none" stroke="#6ee7b7" stroke-width="1.5" />
+    <text x="245" y="-22" font-size="13" font-weight="700" fill="#a7f3d0">Cache Line 0 (64 Bytes)</text>
+
+    <!-- Cache Line 1 Bracket -->
+    <path d="M 380 -6 L 380 -14 L 505 -14 M 505 -14 L 630 -14 L 630 -6" fill="none" stroke="#fde68a" stroke-width="1.5" />
+    <text x="505" y="-22" font-size="13" font-weight="700" fill="#fde68a">Cache Line 1 (64 Bytes)</text>
+
+    <!-- Memory Strip Background -->
+    <rect x="110" y="0" width="680" height="56" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="2" filter="url(#rough-edge)" />
+
+    <!-- Element 0: Slot 0 (4B) -->
+    <rect x="120" y="8" width="60" height="40" rx="4" fill="#047857" stroke="#34d399" stroke-width="1.5" />
+    <text x="150" y="28" font-size="13" font-weight="700" fill="#ecfdf5">Slot 0</text>
+
+    <!-- Elements 1-15: 60B Padding -->
+    <rect x="186" y="8" width="180" height="40" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" />
+    <text x="276" y="28" font-size="13" font-weight="400" fill="#94a3b8">60B Stride Padding</text>
+
+    <!-- Element 16: Slot 1 (4B) -->
+    <rect x="380" y="8" width="60" height="40" rx="4" fill="#b45309" stroke="#fbbf24" stroke-width="1.5" />
+    <text x="410" y="28" font-size="13" font-weight="700" fill="#fffbeb">Slot 1</text>
+
+    <!-- Elements 17-31: 60B Padding -->
+    <rect x="446" y="8" width="180" height="40" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" />
+    <text x="536" y="28" font-size="13" font-weight="400" fill="#94a3b8">60B Stride Padding</text>
+
+    <!-- Element 32: Slot 2 (4B) -->
+    <rect x="640" y="8" width="60" height="40" rx="4" fill="#0369a1" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="670" y="28" font-size="13" font-weight="700" fill="#f0f9ff">Slot 2</text>
+
+    <!-- Trailing Strip -->
+    <rect x="706" y="8" width="76" height="40" rx="4" fill="#27272a" stroke="#52525b" stroke-width="1" />
+    <text x="744" y="28" font-size="13" font-weight="600" fill="#a1a1aa">... S15</text>
+  </g>
+
+  <!-- Bottom Summary Callout -->
+  <g transform="translate(300, 375)">
+    <rect x="0" y="0" width="360" height="34" rx="17" fill="#18181b" stroke="#38bdf8" stroke-width="1.5" filter="url(#rough-edge)" />
+    <circle cx="20" cy="17" r="5" fill="#38bdf8" />
+    <text x="190" y="17" font-size="15" font-weight="600" fill="#e0f2fe">Total Buffer: 1,024 Bytes in Shared Memory</text>
+  </g>
+</svg>

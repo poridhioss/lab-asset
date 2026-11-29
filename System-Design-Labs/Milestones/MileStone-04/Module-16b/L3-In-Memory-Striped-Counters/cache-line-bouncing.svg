@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="100%" height="100%">
+  <defs>
+    <!-- Google Font Caveat -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;display=swap');
+      
+      text {
+        font-family: 'Caveat', cursive, sans-serif;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      
+      @keyframes flow {
+        to {
+          stroke-dashoffset: -28;
+        }
+      }
+      
+      .ping-line {
+        stroke-dasharray: 6 6;
+        animation: flow 0.8s linear infinite;
+      }
+    </style>
+
+    <!-- Hand-drawn rough edge filter -->
+    <filter id="rough-edge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#f87171" />
+    </marker>
+  </defs>
+
+  <!-- Charcoal Canvas Background -->
+  <rect width="960" height="460" fill="#121212" />
+
+  <!-- Outer Canvas Border -->
+  <rect x="12" y="12" width="936" height="436" rx="16" fill="none" stroke="#262626" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="432" rx="15" fill="none" stroke="#1f1f1f" stroke-width="1" filter="url(#rough-edge)" />
+
+  <!-- Header -->
+  <text x="480" y="44" font-size="28" font-weight="700" fill="#f3f4f6" letter-spacing="0.5">CPU Cache Line Bouncing</text>
+  <text x="480" y="72" font-size="16" font-weight="400" fill="#9ca3af">Two Cores Contending on 64 Bytes</text>
+
+
+  <!-- ===================================================================== -->
+  <!-- LEFT: Core 0 CPU Chip                                                 -->
+  <!-- ===================================================================== -->
+  <g transform="translate(100, 130)">
+    <!-- Metallic Pins -->
+    <path d="M -8 25 L 0 25 M -8 45 L 0 45 M -8 65 L 0 65" stroke="#9ca3af" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 180 25 L 188 25 M 180 45 L 188 45 M 180 65 L 188 65" stroke="#9ca3af" stroke-width="2.5" stroke-linecap="round" />
+    
+    <!-- Chip Body -->
+    <rect x="0" y="0" width="180" height="90" rx="10" fill="#1e1e1e" stroke="#60a5fa" stroke-width="2" filter="url(#rough-edge)" />
+    <text x="90" y="32" font-size="20" font-weight="700" fill="#93c5fd">Processor Core 0</text>
+    <rect x="30" y="52" width="120" height="24" rx="12" fill="#172554" />
+    <text x="90" y="64" font-size="13" font-weight="600" fill="#bfdbfe">L1 Cache Line</text>
+  </g>
+
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT: Core 1 CPU Chip                                                -->
+  <!-- ===================================================================== -->
+  <g transform="translate(680, 130)">
+    <!-- Metallic Pins -->
+    <path d="M -8 25 L 0 25 M -8 45 L 0 45 M -8 65 L 0 65" stroke="#9ca3af" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 180 25 L 188 25 M 180 45 L 188 45 M 180 65 L 188 65" stroke="#9ca3af" stroke-width="2.5" stroke-linecap="round" />
+    
+    <!-- Chip Body -->
+    <rect x="0" y="0" width="180" height="90" rx="10" fill="#1e1e1e" stroke="#f87171" stroke-width="2" filter="url(#rough-edge)" />
+    <text x="90" y="32" font-size="20" font-weight="700" fill="#fca5a5">Processor Core 1</text>
+    <rect x="30" y="52" width="120" height="24" rx="12" fill="#450a0a" />
+    <text x="90" y="64" font-size="13" font-weight="600" fill="#fecaca">L1 Cache Line</text>
+  </g>
+
+
+  <!-- ===================================================================== -->
+  <!-- CENTER: Contested 64-Byte Cache Line & Ping-Pong Bounce               -->
+  <!-- ===================================================================== -->
+  <!-- Central Contested Line Box -->
+  <g transform="translate(370, 140)">
+    <rect x="0" y="0" width="220" height="70" rx="8" fill="#2d1515" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 4" filter="url(#rough-edge)" />
+    <text x="110" y="26" font-size="16" font-weight="700" fill="#fca5a5">Contested 64-Byte Line</text>
+    <text x="110" y="48" font-size="13" font-weight="400" fill="#fecaca">Single Shared Address</text>
+  </g>
+
+  <!-- Kinetic Ping-Pong Arcs -->
+  <!-- Core 0 to Core 1 Invalidation -->
+  <path d="M 280 160 Q 480 100 680 160" fill="none" stroke="#fbbf24" stroke-width="2.5" class="ping-line" marker-end="url(#arrow-amber)" />
+  <rect x="400" y="90" width="160" height="24" rx="12" fill="#292524" stroke="#f59e0b" stroke-width="1" />
+  <text x="480" y="102" font-size="13" font-weight="700" fill="#fde68a">Invalidates Core 1</text>
+
+  <!-- Core 1 to Core 0 Invalidation -->
+  <path d="M 680 190 Q 480 250 280 190" fill="none" stroke="#f87171" stroke-width="2.5" class="ping-line" marker-end="url(#arrow-red)" />
+  <rect x="400" y="235" width="160" height="24" rx="12" fill="#2d1515" stroke="#ef4444" stroke-width="1" />
+  <text x="480" y="247" font-size="13" font-weight="700" fill="#fca5a5">Invalidates Core 0</text>
+
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM: Shared Memory Bus Bar                                         -->
+  <!-- ===================================================================== -->
+  <g transform="translate(140, 310)">
+    <rect x="0" y="0" width="680" height="34" rx="6" fill="#1e293b" stroke="#475569" stroke-width="2" filter="url(#rough-edge)" />
+    <text x="340" y="17" font-size="16" font-weight="700" fill="#e2e8f0" letter-spacing="1">SHARED HARDWARE MEMORY BUS</text>
+  </g>
+
+  <!-- Bus Tap Connectors -->
+  <path d="M 190 220 L 190 310" stroke="#60a5fa" stroke-width="2" stroke-dasharray="4 4" />
+  <path d="M 770 220 L 770 310" stroke="#f87171" stroke-width="2" stroke-dasharray="4 4" />
+
+  <!-- Bottom Hardware Stall Callout -->
+  <g transform="translate(260, 395)">
+    <rect x="0" y="0" width="440" height="34" rx="17" fill="#1c1917" stroke="#ef4444" stroke-width="1.5" filter="url(#rough-edge)" />
+    <circle cx="20" cy="17" r="5" fill="#ef4444" />
+    <text x="220" y="17" font-size="15" font-weight="600" fill="#fca5a5">Hardware Stall: Cores Wait for Bus Synchronization</text>
+  </g>
+</svg>

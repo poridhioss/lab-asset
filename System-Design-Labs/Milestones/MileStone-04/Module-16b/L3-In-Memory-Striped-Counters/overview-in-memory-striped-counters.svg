@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%">
+  <defs>
+    <!-- Google Font Caveat -->
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;display=swap');
+      
+      text {
+        font-family: 'Caveat', cursive, sans-serif;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      
+      @keyframes flow {
+        to {
+          stroke-dashoffset: -28;
+        }
+      }
+      
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+
+    <!-- Hand-drawn rough edge filter -->
+    <filter id="rough-edge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#34d399" />
+    </marker>
+  </defs>
+
+  <!-- Charcoal Canvas Background -->
+  <rect width="960" height="480" fill="#121212" />
+
+  <!-- Outer Canvas Border -->
+  <rect x="12" y="12" width="936" height="456" rx="16" fill="none" stroke="#262626" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="452" rx="15" fill="none" stroke="#1f1f1f" stroke-width="1" filter="url(#rough-edge)" />
+
+  <!-- Header -->
+  <text x="480" y="44" font-size="28" font-weight="700" fill="#f3f4f6" letter-spacing="0.5">Striped Counter System Architecture</text>
+  <text x="480" y="72" font-size="16" font-weight="400" fill="#9ca3af">Parallel Write Slots with Global Scatter-Gather Reads</text>
+
+
+  <!-- ===================================================================== -->
+  <!-- LEFT: Concurrent Worker Traffic (Pills)                              -->
+  <!-- ===================================================================== -->
+  <text x="140" y="125" font-size="18" font-weight="700" fill="#38bdf8">Incoming Traffic</text>
+
+  <!-- Client 0 -->
+  <g transform="translate(70, 150)">
+    <rect x="0" y="0" width="140" height="46" rx="23" fill="#1e1e1e" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+    <circle cx="26" cy="23" r="8" fill="#0284c7" />
+    <text x="26" y="23" font-size="12" font-weight="700" fill="#f0f9ff">C0</text>
+    <text x="82" y="23" font-size="16" font-weight="600" fill="#f3f4f6">Client 0</text>
+  </g>
+
+  <!-- Client 1 -->
+  <g transform="translate(70, 215)">
+    <rect x="0" y="0" width="140" height="46" rx="23" fill="#1e1e1e" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+    <circle cx="26" cy="23" r="8" fill="#0284c7" />
+    <text x="26" y="23" font-size="12" font-weight="700" fill="#f0f9ff">C1</text>
+    <text x="82" y="23" font-size="16" font-weight="600" fill="#f3f4f6">Client 1</text>
+  </g>
+
+  <!-- Client 2 -->
+  <g transform="translate(70, 280)">
+    <rect x="0" y="0" width="140" height="46" rx="23" fill="#1e1e1e" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+    <circle cx="26" cy="23" r="8" fill="#0284c7" />
+    <text x="26" y="23" font-size="12" font-weight="700" fill="#f0f9ff">C2</text>
+    <text x="82" y="23" font-size="16" font-weight="600" fill="#f3f4f6">Client 2</text>
+  </g>
+
+
+  <!-- ===================================================================== -->
+  <!-- CENTER: Slot Router Chip                                              -->
+  <!-- ===================================================================== -->
+  <g transform="translate(350, 200)">
+    <!-- Hexagonal Chip -->
+    <polygon points="30,0 130,0 160,38 130,76 30,76 0,38" fill="#0c4a6e" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+    <!-- Metallic Pins -->
+    <path d="M 45 -5 L 45 0 M 80 -5 L 80 0 M 115 -5 L 115 0" stroke="#7dd3fc" stroke-width="2" />
+    <path d="M 45 76 L 45 81 M 80 76 L 80 81 M 115 76 L 115 81" stroke="#7dd3fc" stroke-width="2" />
+    <text x="80" y="28" font-size="18" font-weight="700" fill="#f0f9ff">Slot Router</text>
+    <text x="80" y="50" font-size="14" font-weight="600" fill="#7dd3fc">id % slots</text>
+  </g>
+
+  <!-- Flow Lines: Clients to Router -->
+  <path d="M 210 173 Q 280 173 350 225" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" marker-end="url(#arrow-cyan)" />
+  <path d="M 210 238 L 350 238" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" marker-end="url(#arrow-cyan)" />
+  <path d="M 210 303 Q 280 303 350 251" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" marker-end="url(#arrow-cyan)" />
+
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT: Striped Memory Platter (Shared RAM)                            -->
+  <!-- ===================================================================== -->
+  <text x="730" y="125" font-size="18" font-weight="700" fill="#34d399">Shared Memory Array</text>
+
+  <!-- 3D RAM Cylinder Base -->
+  <g transform="translate(600, 150)">
+    <!-- Slot 0 Box -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="260" height="44" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="2" filter="url(#rough-edge)" />
+      <text x="40" y="22" font-size="16" font-weight="700" fill="#a7f3d0">Slot 0</text>
+      <text x="180" y="22" font-size="13" font-weight="400" fill="#d1fae5">64-Byte Line 0</text>
+    </g>
+
+    <!-- Slot 1 Box -->
+    <g transform="translate(0, 58)">
+      <rect x="0" y="0" width="260" height="44" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="2" filter="url(#rough-edge)" />
+      <text x="40" y="22" font-size="16" font-weight="700" fill="#a7f3d0">Slot 1</text>
+      <text x="180" y="22" font-size="13" font-weight="400" fill="#d1fae5">64-Byte Line 1</text>
+    </g>
+
+    <!-- Slot 2 Box -->
+    <g transform="translate(0, 116)">
+      <rect x="0" y="0" width="260" height="44" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="2" filter="url(#rough-edge)" />
+      <text x="40" y="22" font-size="16" font-weight="700" fill="#a7f3d0">Slot 2</text>
+      <text x="180" y="22" font-size="13" font-weight="400" fill="#d1fae5">64-Byte Line 2</text>
+    </g>
+
+    <!-- Slot 15 Box -->
+    <g transform="translate(0, 174)">
+      <rect x="0" y="0" width="260" height="44" rx="8" fill="#1e1e1e" stroke="#4b5563" stroke-width="1.5" />
+      <text x="40" y="22" font-size="15" font-weight="600" fill="#9ca3af">... Slot 15</text>
+      <text x="180" y="22" font-size="13" font-weight="400" fill="#6b7280">64-Byte Line 15</text>
+    </g>
+  </g>
+
+  <!-- Flow Lines: Router to Dedicated Slots -->
+  <path d="M 510 225 Q 555 172 600 172" fill="none" stroke="#34d399" stroke-width="2" class="flow-line" marker-end="url(#arrow-green)" />
+  <path d="M 510 238 L 600 230" fill="none" stroke="#34d399" stroke-width="2" class="flow-line" marker-end="url(#arrow-green)" />
+  <path d="M 510 251 Q 555 288 600 288" fill="none" stroke="#34d399" stroke-width="2" class="flow-line" marker-end="url(#arrow-green)" />
+
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM: Global Read Path (Scatter-Gather)                             -->
+  <!-- ===================================================================== -->
+  <g transform="translate(370, 410)">
+    <rect x="0" y="0" width="220" height="42" rx="21" fill="#1e1b4b" stroke="#818cf8" stroke-width="2" filter="url(#rough-edge)" />
+    <circle cx="24" cy="21" r="8" fill="#4f46e5" />
+    <text x="24" y="21" font-size="12" font-weight="700" fill="#e0e7ff">R</text>
+    <text x="122" y="21" font-size="16" font-weight="700" fill="#c7d2fe">Read: Sum All Slots</text>
+  </g>
+
+  <!-- Dotted Gather Lines -->
+  <path d="M 730 390 L 730 431 L 590 431" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- Bottom Badges -->
+  <g transform="translate(140, 415)">
+    <rect x="0" y="0" width="130" height="30" rx="15" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+    <text x="65" y="15" font-size="13" font-weight="700" fill="#a7f3d0">Write: O(1) Parallel</text>
+  </g>
+
+  <g transform="translate(690, 415)">
+    <rect x="0" y="0" width="130" height="30" rx="15" fill="#451a03" stroke="#f59e0b" stroke-width="1.5" />
+    <text x="65" y="15" font-size="13" font-weight="700" fill="#fde68a">Read: O(N) Gather</text>
+  </g>
+</svg>
