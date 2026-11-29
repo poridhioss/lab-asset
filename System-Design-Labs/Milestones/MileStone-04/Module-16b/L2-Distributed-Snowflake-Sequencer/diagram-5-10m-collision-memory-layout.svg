@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="100%" height="100%">
+  <defs>
+    <!-- Organic Hand-Drawn Wobble Filter -->
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .section-title { font-family: 'Caveat', cursive; font-size: 24px; font-weight: 700; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .badge-text { font-family: 'Caveat', cursive; font-size: 17px; font-weight: 700; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 14px; fill: #d4d4d8; font-weight: 600; }
+      
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Dark Charcoal Canvas -->
+  <rect x="0" y="0" width="1200" height="520" fill="#121212" />
+  <rect x="10" y="10" width="1180" height="500" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="38" class="title-text"># 10-Million Verification: Heap Fragmentation vs Contiguous Typed RAM</text>
+
+  <!-- ==================== LEFT SIDE: V8 JAVASCRIPT HEAP ==================== -->
+  <text x="270" y="85" text-anchor="middle" fill="#f87171" class="section-title">V8 Heap Objects</text>
+
+  <!-- Jagged Scattered Heap Blobs -->
+  <g filter="url(#hand-drawn)">
+    <!-- Blob 1 -->
+    <path d="M 160 140 Q 210 130, 240 160 Q 260 190, 230 220 Q 180 230, 150 200 Q 130 170, 160 140 Z" fill="#ef4444" opacity="0.12" stroke="none" />
+    <path d="M 160 140 Q 210 130, 240 160 Q 260 190, 230 220 Q 180 230, 150 200 Q 130 170, 160 140 Z" fill="none" stroke="#ef4444" stroke-width="1.8" />
+    <!-- Blob 2 -->
+    <path d="M 280 150 Q 330 135, 370 165 Q 390 205, 360 235 Q 310 245, 275 215 Q 260 180, 280 150 Z" fill="#ef4444" opacity="0.12" stroke="none" />
+    <path d="M 280 150 Q 330 135, 370 165 Q 390 205, 360 235 Q 310 245, 275 215 Q 260 180, 280 150 Z" fill="none" stroke="#ef4444" stroke-width="1.8" />
+  </g>
+  <text x="195" y="180" text-anchor="middle" fill="#fca5a5" class="node-title">BigInt 1</text>
+  <text x="195" y="202" text-anchor="middle" fill="#cbd5e1" class="node-sub">Heap Headers</text>
+
+  <text x="330" y="180" text-anchor="middle" fill="#fca5a5" class="node-title">BigInt 2</text>
+  <text x="330" y="202" text-anchor="middle" fill="#cbd5e1" class="node-sub">Limb Pointers</text>
+
+  <!-- Flow to Warning Badge -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 270 240 L 270 305" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 264 295 L 270 307 L 276 295" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 270 240 L 270 305" fill="none" stroke="#ef4444" stroke-width="2" class="flow-line" />
+
+  <!-- V8 Heap Warning Badge (Pill) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="160" y="315" width="220" height="70" rx="20" fill="#ef4444" opacity="0.16" stroke="none" />
+    <path d="M 180 315 Q 270 313, 360 315 Q 380 315, 380 350 Q 380 385, 360 385 Q 270 387, 180 385 Q 160 385, 160 350 Q 160 315, 180 315 Z" fill="none" stroke="#ef4444" stroke-width="1.8" />
+  </g>
+  <text x="270" y="345" text-anchor="middle" fill="#fca5a5" class="badge-text">450+ MB RAM</text>
+  <text x="270" y="368" text-anchor="middle" fill="#f87171" class="node-sub">GC Stop-the-World</text>
+
+  <!-- ==================== CENTER DIVIDER ==================== -->
+  <g filter="url(#hand-drawn)">
+    <line x1="540" y1="80" x2="540" y2="440" stroke="#3f3f46" stroke-width="1.4" stroke-dasharray="6 4" />
+  </g>
+  <text x="540" y="260" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="5px" stroke-linejoin="round">6.2x Less RAM</text>
+
+  <!-- ==================== RIGHT SIDE: TYPED MEMORY BUFFER ==================== -->
+  <text x="870" y="85" text-anchor="middle" fill="#38bdf8" class="section-title">Contiguous Typed Buffer</text>
+
+  <!-- Unified Sleek BigUint64Array Memory Strip -->
+  <g filter="url(#hand-drawn)">
+    <rect x="680" y="145" width="380" height="95" rx="12" fill="#38bdf8" opacity="0.14" stroke="none" />
+    <path d="M 695 145 Q 870 143, 1045 145 Q 1060 145, 1060 157 Q 1062 192, 1060 228 Q 1060 240, 1045 240 Q 870 242, 695 240 Q 680 240, 680 228 Q 678 192, 680 157 Q 680 145, 695 145 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+
+    <!-- Memory Slots -->
+    <line x1="775" y1="145" x2="775" y2="240" stroke="#7dd3fc" stroke-width="1.4" opacity="0.6" />
+    <line x1="870" y1="145" x2="870" y2="240" stroke="#7dd3fc" stroke-width="1.4" opacity="0.6" />
+    <line x1="965" y1="145" x2="965" y2="240" stroke="#7dd3fc" stroke-width="1.4" opacity="0.6" />
+  </g>
+  <text x="870" y="180" text-anchor="middle" fill="#7dd3fc" class="node-title">BigUint64Array (10,000,000 Slots)</text>
+  <text x="728" y="215" text-anchor="middle" fill="#e0f2fe" class="node-sub">Slot 0</text>
+  <text x="822" y="215" text-anchor="middle" fill="#e0f2fe" class="node-sub">Slot 1</text>
+  <text x="918" y="215" text-anchor="middle" fill="#e0f2fe" class="node-sub">...</text>
+  <text x="1012" y="215" text-anchor="middle" fill="#e0f2fe" class="node-sub">Slot 9.9M</text>
+
+  <!-- Flow to Success Badge -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 870 240 L 870 305" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 864 295 L 870 307 L 876 295" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 870 240 L 870 305" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" />
+
+  <!-- Typed Buffer Success Badge (Pill) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="750" y="315" width="240" height="70" rx="20" fill="#38bdf8" opacity="0.16" stroke="none" />
+    <path d="M 770 315 Q 870 313, 970 315 Q 990 315, 990 350 Q 990 385, 970 385 Q 870 387, 770 385 Q 750 385, 750 350 Q 750 315, 770 315 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+  </g>
+  <text x="870" y="345" text-anchor="middle" fill="#7dd3fc" class="badge-text">76.29 MB RAM</text>
+  <text x="870" y="368" text-anchor="middle" fill="#38bdf8" class="node-sub">Zero GC Pauses &amp; Fast Sort</text>
+</svg>

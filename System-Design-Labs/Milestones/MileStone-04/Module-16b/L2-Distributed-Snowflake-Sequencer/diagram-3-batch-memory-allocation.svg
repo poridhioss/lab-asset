@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="100%" height="100%">
+  <defs>
+    <!-- Organic Hand-Drawn Wobble Filter -->
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .badge-text { font-family: 'Caveat', cursive; font-size: 17px; font-weight: 700; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 14px; fill: #d4d4d8; font-weight: 600; }
+      
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Dark Charcoal Canvas -->
+  <rect x="0" y="0" width="1200" height="520" fill="#121212" />
+  <rect x="10" y="10" width="1180" height="500" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="38" class="title-text"># High-Speed Batch ID Pre-Allocation Mechanics</text>
+
+  <!-- ==================== 1. INGESTION WORKER (PILL) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="60" y="210" width="180" height="90" rx="25" fill="#60a5fa" opacity="0.12" stroke="none" />
+    <path d="M 85 210 Q 150 208, 215 210 Q 240 210, 240 255 Q 240 300, 215 300 Q 150 302, 85 300 Q 60 300, 60 255 Q 60 210, 85 210 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  </g>
+  <text x="150" y="248" text-anchor="middle" fill="#93c5fd" class="node-title">Ingest Worker</text>
+  <text x="150" y="272" text-anchor="middle" fill="#cbd5e1" class="node-sub">Streaming Pipeline</text>
+
+  <!-- Connector: Ingestion -> Sequencer (1 Request) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 240 255 L 430 255" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 420 249 L 432 255 L 420 261" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 240 255 L 430 255" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <text x="335" y="242" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="5px" stroke-linejoin="round">GET /id/batch?count=1000</text>
+
+  <!-- ==================== 2. SEQUENCER CHIP (CENTER) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <!-- Metallic Pins -->
+    <path d="M 465 170 L 465 180 M 500 170 L 500 180 M 535 170 L 535 180 M 570 170 L 570 180 M 605 170 L 605 180" stroke="#4ade80" stroke-width="1.6" />
+    <path d="M 465 320 L 465 330 M 500 320 L 500 330 M 535 320 L 535 330 M 570 320 L 570 330 M 605 320 L 605 330" stroke="#4ade80" stroke-width="1.6" />
+
+    <rect x="440" y="180" width="190" height="140" rx="12" fill="#4ade80" opacity="0.12" stroke="none" />
+    <path d="M 452 180 Q 535 178, 618 180 Q 630 180, 630 192 Q 632 250, 630 308 Q 630 320, 618 320 Q 535 322, 452 320 Q 440 320, 440 308 Q 438 250, 440 192 Q 440 180, 452 180 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="535" y="225" text-anchor="middle" fill="#86efac" class="node-title">Snowflake Node</text>
+  <text x="535" y="252" text-anchor="middle" fill="#cbd5e1" class="node-sub">CPU Register Loop</text>
+  <text x="535" y="278" text-anchor="middle" fill="#4ade80" class="badge-text">&lt; 100 μs</text>
+
+  <!-- Connector: Sequencer -> Segmented Buffer -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 630 255 L 750 255" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 740 249 L 752 255 L 740 261" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 630 255 L 750 255" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <text x="690" y="242" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="5px" stroke-linejoin="round">Memory Slice</text>
+
+  <!-- ==================== 3. SEGMENTED RAM BUFFER (RIGHT) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="760" y="180" width="370" height="140" rx="14" fill="#38bdf8" opacity="0.12" stroke="none" />
+    <path d="M 775 180 Q 945 178, 1115 180 Q 1130 180, 1130 195 Q 1132 250, 1130 305 Q 1130 320, 1115 320 Q 945 322, 775 320 Q 760 320, 760 305 Q 758 250, 760 195 Q 760 180, 775 180 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+
+    <!-- Memory Cells -->
+    <rect x="785" y="235" width="70" height="45" rx="6" fill="#38bdf8" opacity="0.18" stroke="#38bdf8" stroke-width="1.4" />
+    <rect x="865" y="235" width="70" height="45" rx="6" fill="#38bdf8" opacity="0.18" stroke="#38bdf8" stroke-width="1.4" />
+    <rect x="945" y="235" width="70" height="45" rx="6" fill="#38bdf8" opacity="0.18" stroke="#38bdf8" stroke-width="1.4" />
+    <rect x="1035" y="235" width="75" height="45" rx="6" fill="#38bdf8" opacity="0.18" stroke="#38bdf8" stroke-width="1.4" />
+  </g>
+  <text x="945" y="210" text-anchor="middle" fill="#7dd3fc" class="node-title">Pre-Allocated Memory Slice</text>
+  <text x="820" y="263" text-anchor="middle" fill="#e0f2fe" class="node-sub">ID 0</text>
+  <text x="900" y="263" text-anchor="middle" fill="#e0f2fe" class="node-sub">ID 1</text>
+  <text x="980" y="263" text-anchor="middle" fill="#e0f2fe" class="node-sub">...</text>
+  <text x="1072" y="263" text-anchor="middle" fill="#e0f2fe" class="node-sub">ID 999</text>
+
+  <!-- ==================== BOTTOM OUTCOME BADGE ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="475" y="390" width="250" height="60" rx="18" fill="#4ade80" opacity="0.16" stroke="none" />
+    <path d="M 495 390 Q 600 388, 705 390 Q 725 390, 725 420 Q 725 450, 705 450 Q 600 452, 495 450 Q 475 450, 475 420 Q 475 390, 495 390 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="600" y="416" text-anchor="middle" fill="#86efac" class="badge-text">1,000x Network Reduction</text>
+  <text x="600" y="438" text-anchor="middle" fill="#4ade80" class="node-sub">Zero Ingestion Latency</text>
+</svg>

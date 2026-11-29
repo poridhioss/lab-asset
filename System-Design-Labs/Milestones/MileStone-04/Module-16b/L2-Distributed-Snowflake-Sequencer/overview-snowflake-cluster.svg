@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="100%" height="100%">
+  <defs>
+    <!-- Organic Hand-Drawn Wobble Filter -->
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 14px; fill: #d4d4d8; font-weight: 600; }
+      
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Dark Charcoal Canvas -->
+  <rect x="0" y="0" width="1200" height="520" fill="#121212" />
+  <rect x="10" y="10" width="1180" height="500" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="38" class="title-text"># High-Level Architecture: Distributed Snowflake ID Sequencer</text>
+
+  <!-- ==================== 1. CLIENT FLEET (LEFT PILL) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="45" y="215" width="165" height="90" rx="26" fill="#60a5fa" opacity="0.12" stroke="none" />
+    <path d="M 71 215 Q 128 213, 184 215 Q 210 215, 210 260 Q 210 305, 184 305 Q 128 307, 71 305 Q 45 305, 45 260 Q 45 215, 71 215 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+    <path d="M 73 213 Q 130 217, 182 216 Q 208 216, 209 260 Q 208 303, 182 304 Q 130 303, 73 306 Q 47 303, 46 260 Q 47 216, 73 213 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  </g>
+
+  <!-- Smartphone / Client Vector Glyph -->
+  <g filter="url(#hand-drawn)" transform="translate(63, 238)">
+    <rect x="0" y="0" width="22" height="42" rx="4" fill="none" stroke="#93c5fd" stroke-width="1.6" />
+    <line x1="3" y1="7" x2="19" y2="7" stroke="#93c5fd" stroke-width="1.2" />
+    <line x1="3" y1="34" x2="19" y2="34" stroke="#93c5fd" stroke-width="1.2" />
+    <circle cx="11" cy="38" r="1.5" fill="#93c5fd" />
+    <path d="M 26 15 Q 31 21, 26 27" fill="none" stroke="#60a5fa" stroke-width="1.4" />
+    <path d="M 30 11 Q 37 21, 30 31" fill="none" stroke="#60a5fa" stroke-width="1.4" opacity="0.7" />
+  </g>
+  <text x="145" y="252" text-anchor="middle" fill="#93c5fd" class="node-title">Client Fleet</text>
+  <text x="145" y="276" text-anchor="middle" fill="#cbd5e1" class="node-sub">Concurrent Traffic</text>
+
+  <!-- Flow Connector: Client -> Ingress Router -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 210 260 Q 265 260, 320 260" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 310 254 L 322 260 L 310 266" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 210 260 Q 265 260, 320 260" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <text x="265" y="248" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="5px" stroke-linejoin="round">HTTP POST</text>
+
+  <!-- ==================== 2. INGRESS ROUTER (HEXAGON) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 395 195 L 465 195 L 500 260 L 465 325 L 395 325 L 360 260 Z" fill="#c084fc" opacity="0.12" stroke="none" />
+    <path d="M 395 195 L 465 195 L 500 260 L 465 325 L 395 325 L 360 260 Z" fill="none" stroke="#c084fc" stroke-width="1.8" />
+    <path d="M 396 193 L 464 196 L 498 260 L 464 324 L 396 326 L 362 260 Z" fill="none" stroke="#c084fc" stroke-width="1.8" />
+  </g>
+
+  <!-- Network Switch / Router Glyph -->
+  <g filter="url(#hand-drawn)" transform="translate(415, 218)">
+    <rect x="0" y="0" width="30" height="20" rx="3" fill="none" stroke="#e9d5ff" stroke-width="1.5" />
+    <path d="M 6 10 L 24 10" stroke="#e9d5ff" stroke-width="1.4" />
+    <path d="M 10 6 L 6 10 L 10 14" fill="none" stroke="#e9d5ff" stroke-width="1.4" />
+    <path d="M 20 6 L 24 10 L 20 14" fill="none" stroke="#e9d5ff" stroke-width="1.4" />
+  </g>
+  <text x="430" y="265" text-anchor="middle" fill="#e9d5ff" class="node-title">Cluster Router</text>
+  <text x="430" y="288" text-anchor="middle" fill="#cbd5e1" class="node-sub">Round-Robin</text>
+
+  <!-- Connectors: Router -> 3 Workers (Kinetic Flow) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 495 240 Q 535 160, 575 145" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 565 141 L 577 145 L 567 153" fill="none" stroke="#71717a" stroke-width="1.8" />
+    
+    <path d="M 500 260 Q 538 260, 575 260" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 565 254 L 577 260 L 565 266" fill="none" stroke="#71717a" stroke-width="1.8" />
+
+    <path d="M 495 280 Q 535 360, 575 375" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 567 367 L 577 375 L 565 379" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 495 240 Q 535 160, 575 145" fill="none" stroke="#c084fc" stroke-width="2" class="flow-line" />
+  <path d="M 500 260 Q 538 260, 575 260" fill="none" stroke="#c084fc" stroke-width="2" class="flow-line" />
+  <path d="M 495 280 Q 535 360, 575 375" fill="none" stroke="#c084fc" stroke-width="2" class="flow-line" />
+
+  <!-- ==================== 3. AUTONOMOUS WORKER FLEET (CHIPS) ==================== -->
+  <!-- Worker Node 0 (Top Chip) -->
+  <g filter="url(#hand-drawn)">
+    <!-- Chip Pins Top & Bottom -->
+    <path d="M 600 100 L 600 108 M 630 100 L 630 108 M 660 100 L 660 108 M 690 100 L 690 108 M 720 100 L 720 108" stroke="#4ade80" stroke-width="1.6" />
+    <path d="M 600 180 L 600 188 M 630 180 L 630 188 M 660 180 L 660 188 M 690 180 L 690 188 M 720 180 L 720 188" stroke="#4ade80" stroke-width="1.6" />
+    <rect x="580" y="108" width="160" height="72" rx="10" fill="#4ade80" opacity="0.12" stroke="none" />
+    <path d="M 590 108 Q 660 106, 730 108 Q 740 108, 740 118 Q 742 144, 740 170 Q 740 180, 730 180 Q 660 182, 590 180 Q 580 180, 580 170 Q 578 144, 580 118 Q 580 108, 590 108 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+    <path d="M 592 106 Q 662 110, 728 109 Q 738 109, 739 118 Q 738 144, 739 168 Q 738 178, 728 179 Q 662 178, 592 181 Q 582 178, 581 168 Q 582 144, 581 118 Q 582 109, 592 106 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="660" y="138" text-anchor="middle" fill="#86efac" class="node-title">Worker Node 0</text>
+  <text x="660" y="162" text-anchor="middle" fill="#cbd5e1" class="node-sub">Local RAM</text>
+
+  <!-- Worker Node 1 (Middle Chip) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 600 216 L 600 224 M 630 216 L 630 224 M 660 216 L 660 224 M 690 216 L 690 224 M 720 216 L 720 224" stroke="#4ade80" stroke-width="1.6" />
+    <path d="M 600 296 L 600 304 M 630 296 L 630 304 M 660 296 L 660 304 M 690 296 L 690 304 M 720 296 L 720 304" stroke="#4ade80" stroke-width="1.6" />
+    <rect x="580" y="224" width="160" height="72" rx="10" fill="#4ade80" opacity="0.12" stroke="none" />
+    <path d="M 590 224 Q 660 222, 730 224 Q 740 224, 740 234 Q 742 260, 740 286 Q 740 296, 730 296 Q 660 298, 590 296 Q 580 296, 580 286 Q 578 260, 580 234 Q 580 224, 590 224 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+    <path d="M 592 222 Q 662 226, 728 225 Q 738 225, 739 234 Q 738 260, 739 284 Q 738 294, 728 295 Q 662 294, 592 297 Q 582 294, 581 284 Q 582 260, 581 234 Q 582 225, 592 222 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="660" y="254" text-anchor="middle" fill="#86efac" class="node-title">Worker Node 1</text>
+  <text x="660" y="278" text-anchor="middle" fill="#cbd5e1" class="node-sub">Local RAM</text>
+
+  <!-- Worker Node 9 (Bottom Chip) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 600 332 L 600 340 M 630 332 L 630 340 M 660 332 L 660 340 M 690 332 L 690 340 M 720 332 L 720 340" stroke="#4ade80" stroke-width="1.6" />
+    <path d="M 600 412 L 600 420 M 630 412 L 630 420 M 660 412 L 660 420 M 690 412 L 690 420 M 720 412 L 720 420" stroke="#4ade80" stroke-width="1.6" />
+    <rect x="580" y="340" width="160" height="72" rx="10" fill="#4ade80" opacity="0.12" stroke="none" />
+    <path d="M 590 340 Q 660 338, 730 340 Q 740 340, 740 350 Q 742 376, 740 402 Q 740 412, 730 412 Q 660 414, 590 412 Q 580 412, 580 402 Q 578 376, 580 350 Q 580 340, 590 340 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+    <path d="M 592 338 Q 662 342, 728 341 Q 738 341, 739 350 Q 738 376, 739 400 Q 738 410, 728 411 Q 662 410, 592 413 Q 582 410, 581 400 Q 582 376, 581 350 Q 582 341, 592 338 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="660" y="370" text-anchor="middle" fill="#86efac" class="node-title">Worker Node 9</text>
+  <text x="660" y="394" text-anchor="middle" fill="#cbd5e1" class="node-sub">Local RAM</text>
+
+  <!-- Connectors: Workers -> Ordered ID Stream -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 740 145 Q 775 180, 810 240" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 740 260 L 810 260" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 740 375 Q 775 340, 810 280" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 800 254 L 812 260 L 800 266" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 740 145 Q 775 180, 810 240" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <path d="M 740 260 L 810 260" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <path d="M 740 375 Q 775 340, 810 280" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- ==================== 4. 64-BIT ID STREAM (GLOWING PILL) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="815" y="215" width="165" height="90" rx="26" fill="#38bdf8" opacity="0.14" stroke="none" />
+    <path d="M 841 215 Q 898 213, 954 215 Q 980 215, 980 260 Q 980 305, 954 305 Q 898 307, 841 305 Q 815 305, 815 260 Q 815 215, 841 215 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+    <path d="M 843 213 Q 900 217, 952 216 Q 978 216, 979 260 Q 978 303, 952 304 Q 900 303, 843 306 Q 817 303, 816 260 Q 817 216, 843 213 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+  </g>
+  <text x="897" y="252" text-anchor="middle" fill="#7dd3fc" class="node-title">64-Bit IDs</text>
+  <text x="897" y="276" text-anchor="middle" fill="#cbd5e1" class="node-sub">Time-Ordered</text>
+
+  <!-- Flow Connector: ID Stream -> Database -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 980 260 Q 1015 260, 1045 260" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 1035 254 L 1047 260 L 1035 266" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 980 260 Q 1015 260, 1045 260" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" />
+  <text x="1012" y="248" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="5px" stroke-linejoin="round">Append</text>
+
+  <!-- ==================== 5. RELATIONAL DATABASE (3D CYLINDER) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <!-- Cylinder Body Fill -->
+    <path d="M 1055 215 C 1055 200, 1155 200, 1155 215 L 1155 305 C 1155 320, 1055 320, 1055 305 Z" fill="#fbbf24" opacity="0.12" stroke="none" />
+    
+    <!-- Cylinder Top Cap (Ellipse) -->
+    <ellipse cx="1105" cy="215" rx="50" ry="14" fill="#fbbf24" opacity="0.18" stroke="#fbbf24" stroke-width="1.8" />
+    <ellipse cx="1106" cy="214" rx="49" ry="13.5" fill="none" stroke="#fbbf24" stroke-width="1.8" />
+    
+    <!-- Cylinder Side Walls & Bottom Curve -->
+    <path d="M 1055 215 L 1055 305 C 1055 320, 1155 320, 1155 305 L 1155 215" fill="none" stroke="#fbbf24" stroke-width="1.8" />
+    <path d="M 1054 216 L 1054 304 C 1054 318, 1156 318, 1156 304 L 1156 216" fill="none" stroke="#fbbf24" stroke-width="1.8" />
+
+    <!-- Platter Divider Lines -->
+    <path d="M 1056 245 C 1056 258, 1154 258, 1154 245" fill="none" stroke="#fde68a" stroke-width="1.4" opacity="0.8" />
+    <path d="M 1056 275 C 1056 288, 1154 288, 1154 275" fill="none" stroke="#fde68a" stroke-width="1.4" opacity="0.8" />
+  </g>
+  <text x="1105" y="258" text-anchor="middle" fill="#fde68a" class="node-title">Database</text>
+  <text x="1105" y="282" text-anchor="middle" fill="#cbd5e1" class="node-sub">B+ Tree</text>
+</svg>

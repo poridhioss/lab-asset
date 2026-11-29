@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="100%" height="100%">
+  <defs>
+    <!-- Organic Hand-Drawn Wobble Filter -->
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .section-title { font-family: 'Caveat', cursive; font-size: 24px; font-weight: 700; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .badge-text { font-family: 'Caveat', cursive; font-size: 17px; font-weight: 700; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 14px; fill: #d4d4d8; font-weight: 600; }
+      
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Dark Charcoal Canvas -->
+  <rect x="0" y="0" width="1200" height="520" fill="#121212" />
+  <rect x="10" y="10" width="1180" height="500" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="38" class="title-text"># Single-Node Ceilings vs Horizontal Cluster Scaling</text>
+
+  <!-- ==================== LEFT SIDE: SINGLE WORKER CEILING ==================== -->
+  <text x="260" y="85" text-anchor="middle" fill="#f87171" class="section-title">Single Worker Ceiling</text>
+  
+  <!-- Incoming Overload Arrow -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 260 105 L 260 145" fill="none" stroke="#f87171" stroke-width="2" />
+    <path d="M 254 135 L 260 147 L 266 135" fill="none" stroke="#f87171" stroke-width="2" />
+  </g>
+  <path d="M 260 105 L 260 145" fill="none" stroke="#f87171" stroke-width="2" class="flow-line" />
+  <text x="260" y="125" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="5px" stroke-linejoin="round">Traffic Spike</text>
+
+  <!-- Overloaded Single Chip Container -->
+  <g filter="url(#hand-drawn)">
+    <!-- Chip Metallic Pins -->
+    <path d="M 170 140 L 170 150 M 200 140 L 200 150 M 230 140 L 230 150 M 260 140 L 260 150 M 290 140 L 290 150 M 320 140 L 320 150 M 350 140 L 350 150" stroke="#f87171" stroke-width="1.6" />
+    <path d="M 170 250 L 170 260 M 200 250 L 200 260 M 230 250 L 230 260 M 260 250 L 260 260 M 290 250 L 290 260 M 320 250 L 320 260 M 350 250 L 350 260" stroke="#f87171" stroke-width="1.6" />
+    
+    <rect x="150" y="150" width="220" height="100" rx="12" fill="#ef4444" opacity="0.12" stroke="none" />
+    <path d="M 165 150 Q 260 148, 355 150 Q 370 150, 370 165 Q 372 200, 370 235 Q 370 250, 355 250 Q 260 252, 165 250 Q 150 250, 150 235 Q 148 200, 150 165 Q 150 150, 165 150 Z" fill="none" stroke="#ef4444" stroke-width="1.8" />
+    <path d="M 167 148 Q 262 152, 353 151 Q 368 151, 369 165 Q 368 200, 369 233 Q 368 248, 353 249 Q 262 248, 167 251 Q 152 248, 151 233 Q 152 200, 151 165 Q 152 151, 167 148 Z" fill="none" stroke="#ef4444" stroke-width="1.8" />
+  </g>
+  <text x="260" y="188" text-anchor="middle" fill="#fca5a5" class="node-title">Single Worker</text>
+  <text x="260" y="212" text-anchor="middle" fill="#cbd5e1" class="node-sub">12-Bit Counter (4,096 / ms)</text>
+
+  <!-- Connector to Bottleneck Badge -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 260 250 L 260 305" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 254 295 L 260 307 L 266 295" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 260 250 L 260 305" fill="none" stroke="#ef4444" stroke-width="2" class="flow-line" />
+
+  <!-- Bottleneck Warning Badge (Pill) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="160" y="315" width="200" height="70" rx="20" fill="#ef4444" opacity="0.16" stroke="none" />
+    <path d="M 180 315 Q 260 313, 340 315 Q 360 315, 360 350 Q 360 385, 340 385 Q 260 387, 180 385 Q 160 385, 160 350 Q 160 315, 180 315 Z" fill="none" stroke="#ef4444" stroke-width="1.8" />
+  </g>
+  <text x="260" y="345" text-anchor="middle" fill="#fca5a5" class="badge-text">4.1M IDs / Sec</text>
+  <text x="260" y="368" text-anchor="middle" fill="#f87171" class="node-sub">Hard Throughput Limit</text>
+
+  <!-- ==================== CENTER DIVIDER ==================== -->
+  <g filter="url(#hand-drawn)">
+    <line x1="520" y1="80" x2="520" y2="440" stroke="#3f3f46" stroke-width="1.4" stroke-dasharray="6 4" />
+  </g>
+  <text x="520" y="260" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="5px" stroke-linejoin="round">10x Scale</text>
+
+  <!-- ==================== RIGHT SIDE: HORIZONTAL FLEET SCALING ==================== -->
+  <text x="850" y="85" text-anchor="middle" fill="#4ade80" class="section-title">Autonomous 10-Worker Fleet</text>
+
+  <!-- 3 Horizontal Scaled Worker Chips -->
+  <!-- Worker 0 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 640 140 L 640 148 M 670 140 L 670 148 M 700 140 L 700 148" stroke="#4ade80" stroke-width="1.5" />
+    <rect x="610" y="148" width="120" height="75" rx="10" fill="#4ade80" opacity="0.12" stroke="none" />
+    <path d="M 620 148 Q 670 146, 720 148 Q 730 148, 730 158 Q 732 185, 730 213 Q 730 223, 720 223 Q 670 225, 620 223 Q 610 223, 610 213 Q 608 185, 610 158 Q 610 148, 620 148 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="670" y="180" text-anchor="middle" fill="#86efac" class="node-title">Node 0</text>
+  <text x="670" y="202" text-anchor="middle" fill="#cbd5e1" class="node-sub">4,096 / ms</text>
+
+  <!-- Worker 1 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 820 140 L 820 148 M 850 140 L 850 148 M 880 140 L 880 148" stroke="#4ade80" stroke-width="1.5" />
+    <rect x="790" y="148" width="120" height="75" rx="10" fill="#4ade80" opacity="0.12" stroke="none" />
+    <path d="M 800 148 Q 850 146, 900 148 Q 910 148, 910 158 Q 912 185, 910 213 Q 910 223, 900 223 Q 850 225, 800 223 Q 790 223, 790 213 Q 788 185, 790 158 Q 790 148, 800 148 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="850" y="180" text-anchor="middle" fill="#86efac" class="node-title">Node 1</text>
+  <text x="850" y="202" text-anchor="middle" fill="#cbd5e1" class="node-sub">4,096 / ms</text>
+
+  <!-- Worker 9 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 1000 140 L 1000 148 M 1030 140 L 1030 148 M 1060 140 L 1060 148" stroke="#4ade80" stroke-width="1.5" />
+    <rect x="970" y="148" width="120" height="75" rx="10" fill="#4ade80" opacity="0.12" stroke="none" />
+    <path d="M 980 148 Q 1030 146, 1080 148 Q 1090 148, 1090 158 Q 1092 185, 1090 213 Q 1090 223, 1080 223 Q 1030 225, 980 223 Q 970 223, 970 213 Q 968 185, 970 158 Q 970 148, 980 148 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="1030" y="180" text-anchor="middle" fill="#86efac" class="node-title">Node 9</text>
+  <text x="1030" y="202" text-anchor="middle" fill="#cbd5e1" class="node-sub">4,096 / ms</text>
+
+  <!-- Converging Flow Lines to Scaled Capacity Badge -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 670 223 Q 740 270, 810 310" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 850 223 L 850 305" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 1030 223 Q 960 270, 890 310" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 844 295 L 850 307 L 856 295" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 670 223 Q 740 270, 810 310" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <path d="M 850 223 L 850 305" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <path d="M 1030 223 Q 960 270, 890 310" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Cluster Scale Output Badge (Pill) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="730" y="315" width="240" height="70" rx="20" fill="#4ade80" opacity="0.16" stroke="none" />
+    <path d="M 750 315 Q 850 313, 950 315 Q 970 315, 970 350 Q 970 385, 950 385 Q 850 387, 750 385 Q 730 385, 730 350 Q 730 315, 750 315 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="850" y="345" text-anchor="middle" fill="#86efac" class="badge-text">41M IDs / Sec</text>
+  <text x="850" y="368" text-anchor="middle" fill="#4ade80" class="node-sub">Linear Cluster Scale</text>
+</svg>

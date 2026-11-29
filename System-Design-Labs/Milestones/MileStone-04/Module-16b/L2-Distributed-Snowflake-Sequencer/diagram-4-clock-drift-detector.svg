@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="100%" height="100%">
+  <defs>
+    <!-- Organic Hand-Drawn Wobble Filter -->
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .badge-text { font-family: 'Caveat', cursive; font-size: 17px; font-weight: 700; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 14px; fill: #d4d4d8; font-weight: 600; }
+      
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Dark Charcoal Canvas -->
+  <rect x="0" y="0" width="1200" height="520" fill="#121212" />
+  <rect x="10" y="10" width="1180" height="500" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="38" class="title-text"># Hardware Clock Drift Guard &amp; Backward Skew Decision Tree</text>
+
+  <!-- ==================== 1. HARDWARE CLOCK DIAL (TOP) ==================== -->
+  <g filter="url(#hand-drawn)" transform="translate(600, 100)">
+    <!-- Clock Outer Dial -->
+    <circle cx="0" cy="0" r="32" fill="#38bdf8" opacity="0.12" stroke="none" />
+    <circle cx="0" cy="0" r="32" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+    <circle cx="0" cy="0" r="31.5" fill="none" stroke="#38bdf8" stroke-width="1.6" />
+    <!-- Clock Hands (10:10) -->
+    <line x1="0" y1="0" x2="-10" y2="-14" stroke="#7dd3fc" stroke-width="2" />
+    <line x1="0" y1="0" x2="14" y2="-8" stroke="#7dd3fc" stroke-width="1.6" />
+    <circle cx="0" cy="0" r="2.5" fill="#7dd3fc" />
+    <!-- Tick Marks -->
+    <line x1="0" y1="-28" x2="0" y2="-22" stroke="#7dd3fc" stroke-width="1.2" />
+    <line x1="28" y1="0" x2="22" y2="0" stroke="#7dd3fc" stroke-width="1.2" />
+    <line x1="0" y1="28" x2="0" y2="22" stroke="#7dd3fc" stroke-width="1.2" />
+    <line x1="-28" y1="0" x2="-22" y2="0" stroke="#7dd3fc" stroke-width="1.2" />
+  </g>
+  <text x="600" y="155" text-anchor="middle" fill="#7dd3fc" class="node-title">Hardware Clock</text>
+  <text x="600" y="175" text-anchor="middle" fill="#cbd5e1" class="node-sub">POSIX Nanoseconds</text>
+
+  <!-- Connector: Clock -> Drift Guard -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 600 180 L 600 215" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 594 205 L 600 217 L 606 205" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 600 180 L 600 215" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" />
+
+  <!-- ==================== 2. DRIFT GUARD HEXAGON (CENTER) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 545 220 L 655 220 L 685 255 L 655 290 L 545 290 L 515 255 Z" fill="#fbbf24" opacity="0.12" stroke="none" />
+    <path d="M 545 220 L 655 220 L 685 255 L 655 290 L 545 290 L 515 255 Z" fill="none" stroke="#fbbf24" stroke-width="1.8" />
+  </g>
+  <text x="600" y="250" text-anchor="middle" fill="#fde68a" class="node-title">Drift Guard</text>
+  <text x="600" y="272" text-anchor="middle" fill="#cbd5e1" class="node-sub">Δ = last - now</text>
+
+  <!-- Connectors: 3 Branches from Guard -->
+  <g filter="url(#hand-drawn)">
+    <!-- Left Branch -->
+    <path d="M 535 270 Q 350 280, 240 330" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 235 320 L 238 332 L 248 325" fill="none" stroke="#71717a" stroke-width="1.8" />
+
+    <!-- Center Branch -->
+    <path d="M 600 290 L 600 330" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 594 320 L 600 332 L 606 320" fill="none" stroke="#71717a" stroke-width="1.8" />
+
+    <!-- Right Branch -->
+    <path d="M 665 270 Q 850 280, 960 330" fill="none" stroke="#71717a" stroke-width="1.8" />
+    <path d="M 952 325 L 962 332 L 965 320" fill="none" stroke="#71717a" stroke-width="1.8" />
+  </g>
+  <path d="M 535 270 Q 350 280, 240 330" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <path d="M 600 290 L 600 330" fill="none" stroke="#fbbf24" stroke-width="2" class="flow-line" />
+  <path d="M 665 270 Q 850 280, 960 330" fill="none" stroke="#f87171" stroke-width="2" class="flow-line" />
+
+  <!-- ==================== 3. THREE OUTCOME BRANCH BADGES ==================== -->
+  <!-- Branch 1: Normal Forward Path (Green) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="130" y="340" width="220" height="90" rx="20" fill="#4ade80" opacity="0.14" stroke="none" />
+    <path d="M 150 340 Q 240 338, 330 340 Q 350 340, 350 385 Q 350 430, 330 430 Q 240 432, 150 430 Q 130 430, 130 385 Q 130 340, 150 340 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="240" y="372" text-anchor="middle" fill="#86efac" class="node-title">Δ &lt;= 0 ms</text>
+  <text x="240" y="398" text-anchor="middle" fill="#4ade80" class="badge-text">Normal Mint</text>
+  <text x="240" y="420" text-anchor="middle" fill="#cbd5e1" class="node-sub">Monotonic Forward</text>
+
+  <!-- Branch 2: Minor Backward Skew (Yellow/Amber) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="490" y="340" width="220" height="90" rx="20" fill="#fbbf24" opacity="0.14" stroke="none" />
+    <path d="M 510 340 Q 600 338, 690 340 Q 710 340, 710 385 Q 710 430, 690 430 Q 600 432, 510 430 Q 490 430, 490 385 Q 490 340, 510 340 Z" fill="none" stroke="#fbbf24" stroke-width="1.8" />
+  </g>
+  <text x="600" y="372" text-anchor="middle" fill="#fde68a" class="node-title">0 &lt; Δ &lt;= 5 ms</text>
+  <text x="600" y="398" text-anchor="middle" fill="#facc15" class="badge-text">Spin Wait Pause</text>
+  <text x="600" y="420" text-anchor="middle" fill="#cbd5e1" class="node-sub">Recovers Monotonicity</text>
+
+  <!-- Branch 3: Major Backward Jump (Red) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="850" y="340" width="220" height="90" rx="20" fill="#f87171" opacity="0.14" stroke="none" />
+    <path d="M 870 340 Q 960 338, 1050 340 Q 1070 340, 1070 385 Q 1070 430, 1050 430 Q 960 432, 870 430 Q 850 430, 850 385 Q 850 340, 870 340 Z" fill="none" stroke="#f87171" stroke-width="1.8" />
+  </g>
+  <text x="960" y="372" text-anchor="middle" fill="#fca5a5" class="node-title">Δ &gt; 5 ms</text>
+  <text x="960" y="398" text-anchor="middle" fill="#f87171" class="badge-text">Fail Fast Crash</text>
+  <text x="960" y="420" text-anchor="middle" fill="#cbd5e1" class="node-sub">Stops Duplicate IDs</text>
+</svg>
