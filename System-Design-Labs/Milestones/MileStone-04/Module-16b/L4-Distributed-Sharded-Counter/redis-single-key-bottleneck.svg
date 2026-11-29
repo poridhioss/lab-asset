@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;display=swap');
+      
+      text {
+        font-family: 'Caveat', cursive, sans-serif;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      
+      @keyframes pulse {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.4; }
+      }
+      
+      .stall-pulse {
+        animation: pulse 1.5s ease-in-out infinite;
+      }
+
+      @keyframes flow {
+        to { stroke-dashoffset: -24; }
+      }
+      
+      .flow-jam {
+        stroke-dasharray: 6 4;
+        animation: flow 0.8s linear infinite;
+      }
+    </style>
+
+    <filter id="rough-edge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#f43f5e" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#fbbf24" />
+    </marker>
+  </defs>
+
+  <!-- Charcoal Canvas Background -->
+  <rect width="960" height="480" fill="#121212" />
+
+  <!-- Outer Border -->
+  <rect x="12" y="12" width="936" height="456" rx="16" fill="none" stroke="#262626" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="452" rx="15" fill="none" stroke="#1f1f1f" stroke-width="1" filter="url(#rough-edge)" />
+
+  <!-- Title & Subtitle -->
+  <text x="480" y="42" font-size="28" font-weight="700" fill="#f3f4f6">Single-Key Contention Bottleneck</text>
+  <text x="480" y="70" font-size="16" font-weight="400" fill="#9ca3af">Concurrent Atomic Increments Queuing on Single-Threaded Core</text>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT: 50+ Concurrent Client Threads                                   -->
+  <!-- ===================================================================== -->
+  <text x="130" y="120" font-size="18" font-weight="700" fill="#f43f5e">Concurrent Traffic</text>
+
+  <g transform="translate(50, 145)">
+    <rect x="0" y="0" width="160" height="42" rx="21" fill="#1e1e1e" stroke="#f43f5e" stroke-width="1.5" filter="url(#rough-edge)" />
+    <circle cx="24" cy="21" r="7" fill="#be123c" />
+    <text x="24" y="21" font-size="11" font-weight="700" fill="#fff">W1</text>
+    <text x="96" y="21" font-size="15" font-weight="600" fill="#fecdd3">Client 1 (INCR)</text>
+  </g>
+
+  <g transform="translate(50, 200)">
+    <rect x="0" y="0" width="160" height="42" rx="21" fill="#1e1e1e" stroke="#f43f5e" stroke-width="1.5" filter="url(#rough-edge)" />
+    <circle cx="24" cy="21" r="7" fill="#be123c" />
+    <text x="24" y="21" font-size="11" font-weight="700" fill="#fff">W2</text>
+    <text x="96" y="21" font-size="15" font-weight="600" fill="#fecdd3">Client 2 (INCR)</text>
+  </g>
+
+  <text x="130" y="260" font-size="22" font-weight="700" fill="#64748b">...</text>
+
+  <g transform="translate(50, 280)">
+    <rect x="0" y="0" width="160" height="42" rx="21" fill="#1e1e1e" stroke="#f43f5e" stroke-width="1.5" filter="url(#rough-edge)" />
+    <circle cx="24" cy="21" r="7" fill="#be123c" />
+    <text x="24" y="21" font-size="11" font-weight="700" fill="#fff">W50</text>
+    <text x="96" y="21" font-size="15" font-weight="600" fill="#fecdd3">Client 50 (INCR)</text>
+  </g>
+
+  <text x="130" y="340" font-size="14" font-weight="600" fill="#fb7185">50,000+ QPS</text>
+
+  <!-- ===================================================================== -->
+  <!-- CENTER-LEFT: Socket Input Buffer (Funnel / Bottleneck)                -->
+  <!-- ===================================================================== -->
+  <g transform="translate(290, 150)">
+    <!-- Funnel Boundary -->
+    <path d="M 0 10 L 110 50 L 110 130 L 0 170 Z" fill="#1f1315" stroke="#f43f5e" stroke-width="2" filter="url(#rough-edge)" />
+    
+    <text x="50" y="30" font-size="14" font-weight="700" fill="#f43f5e">Socket Buffer</text>
+    
+    <!-- Queued requests inside buffer -->
+    <circle cx="35" cy="75" r="9" fill="#e11d48" class="stall-pulse" />
+    <circle cx="55" cy="85" r="9" fill="#e11d48" class="stall-pulse" />
+    <circle cx="40" cy="110" r="9" fill="#e11d48" class="stall-pulse" />
+    <circle cx="70" cy="100" r="9" fill="#e11d48" class="stall-pulse" />
+    <circle cx="90" cy="90" r="9" fill="#9f1239" />
+
+    <text x="55" y="145" font-size="12" font-weight="600" fill="#fda4af">Queue Congested</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CENTER-RIGHT: Single-Threaded Redis Event Loop Core                   -->
+  <!-- ===================================================================== -->
+  <g transform="translate(480, 150)">
+    <!-- Chip Body -->
+    <rect x="0" y="0" width="140" height="140" rx="14" fill="#18181b" stroke="#fbbf24" stroke-width="2" filter="url(#rough-edge)" />
+    
+    <!-- CPU Metallic Pins -->
+    <line x1="25" y1="0" x2="25" y2="-10" stroke="#713f12" stroke-width="3" />
+    <line x1="70" y1="0" x2="70" y2="-10" stroke="#713f12" stroke-width="3" />
+    <line x1="115" y1="0" x2="115" y2="-10" stroke="#713f12" stroke-width="3" />
+    <line x1="25" y1="140" x2="25" y2="150" stroke="#713f12" stroke-width="3" />
+    <line x1="70" y1="140" x2="70" y2="150" stroke="#713f12" stroke-width="3" />
+    <line x1="115" y1="140" x2="115" y2="150" stroke="#713f12" stroke-width="3" />
+
+    <!-- Clock dial icon -->
+    <circle cx="70" cy="50" r="24" fill="#271c08" stroke="#fbbf24" stroke-width="1.5" />
+    <line x1="70" y1="50" x2="70" y2="34" stroke="#fbbf24" stroke-width="2" />
+    <line x1="70" y1="50" x2="84" y2="50" stroke="#fbbf24" stroke-width="1.5" />
+
+    <text x="70" y="92" font-size="16" font-weight="700" fill="#fbbf24">Single Core</text>
+    <text x="70" y="112" font-size="13" font-weight="600" fill="#fde68a">1 Op at a Time</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT: Single Memory Key (Hot Address)                                -->
+  <!-- ===================================================================== -->
+  <g transform="translate(710, 150)">
+    <!-- 3D Cylinder -->
+    <path d="M 0 20 A 70 18 0 0 0 140 20 L 140 100 A 70 18 0 0 1 0 100 Z" fill="#2d0607" stroke="#f43f5e" stroke-width="2" filter="url(#rough-edge)" />
+    <ellipse cx="70" cy="20" rx="70" ry="18" fill="#4c0519" stroke="#f43f5e" stroke-width="2" />
+    
+    <text x="70" y="20" font-size="14" font-weight="700" fill="#ffe4e6">video:views</text>
+    <text x="70" y="55" font-size="18" font-weight="700" fill="#fda4af">Single Key</text>
+    <text x="70" y="80" font-size="13" font-weight="600" fill="#f43f5e">100% Contention</text>
+
+    <!-- Radiating heat waves -->
+    <path d="M 155 35 Q 165 45 155 55" fill="none" stroke="#f43f5e" stroke-width="1.5" class="stall-pulse" />
+    <path d="M 165 30 Q 175 45 165 60" fill="none" stroke="#fb7185" stroke-width="1.5" class="stall-pulse" />
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM: Latency Impact Callout Card                                    -->
+  <!-- ===================================================================== -->
+  <g transform="translate(240, 360)">
+    <rect x="0" y="0" width="480" height="68" rx="14" fill="#18181b" stroke="#e11d48" stroke-width="1.5" filter="url(#rough-edge)" />
+    
+    <!-- Warning Icon -->
+    <polygon points="30,50 48,18 66,50" fill="#9f1239" stroke="#f43f5e" stroke-width="1.5" />
+    <text x="48" y="38" font-size="15" font-weight="700" fill="#fff">!</text>
+    
+    <text x="260" y="25" font-size="17" font-weight="700" fill="#fda4af">Latency Degrades 1600x Under Contention</text>
+    <text x="260" y="48" font-size="14" font-weight="400" fill="#fecdd3">0.5ms (Uncontended)  —&gt;  800ms+ (Buffer Saturation)</text>
+  </g>
+
+  <!-- Connectors -->
+  <path d="M 210 165 L 285 200" fill="none" stroke="#f43f5e" stroke-width="1.5" marker-end="url(#arrow-rose)" class="flow-jam" />
+  <path d="M 210 220 L 285 220" fill="none" stroke="#f43f5e" stroke-width="1.5" marker-end="url(#arrow-rose)" class="flow-jam" />
+  <path d="M 210 300 L 285 240" fill="none" stroke="#f43f5e" stroke-width="1.5" marker-end="url(#arrow-rose)" class="flow-jam" />
+  
+  <path d="M 400 220 L 472 220" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)" />
+  <path d="M 620 220 L 702 220" fill="none" stroke="#f43f5e" stroke-width="2" marker-end="url(#arrow-rose)" />
+
+</svg>

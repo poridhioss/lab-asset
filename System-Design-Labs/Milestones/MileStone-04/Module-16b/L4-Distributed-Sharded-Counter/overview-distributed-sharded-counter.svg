@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;display=swap');
+      
+      text {
+        font-family: 'Caveat', cursive, sans-serif;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      
+      @keyframes flow {
+        to {
+          stroke-dashoffset: -28;
+        }
+      }
+      
+      .flow-cyan {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+
+      .flow-green {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+
+      .flow-amber {
+        stroke-dasharray: 6 4;
+        animation: flow 1.6s linear infinite;
+      }
+    </style>
+
+    <filter id="rough-edge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#34d399" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#fbbf24" />
+    </marker>
+  </defs>
+
+  <!-- Charcoal Canvas Background -->
+  <rect width="960" height="480" fill="#121212" />
+
+  <!-- Canvas Outer Border -->
+  <rect x="12" y="12" width="936" height="456" rx="16" fill="none" stroke="#262626" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="452" rx="15" fill="none" stroke="#1f1f1f" stroke-width="1" filter="url(#rough-edge)" />
+
+  <!-- Header -->
+  <text x="480" y="42" font-size="28" font-weight="700" fill="#f3f4f6" letter-spacing="0.5">Distributed Sharded Counter Architecture</text>
+  <text x="480" y="70" font-size="16" font-weight="400" fill="#9ca3af">Random Write Striping with Background Rollup Caching</text>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT: Traffic Sources (Writers & Readers)                             -->
+  <!-- ===================================================================== -->
+
+  <!-- Writers Group -->
+  <g transform="translate(40, 130)">
+    <rect x="0" y="0" width="150" height="64" rx="32" fill="#1a202c" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+    <!-- Smartphone / Client Icon -->
+    <rect x="22" y="18" width="16" height="28" rx="3" fill="none" stroke="#38bdf8" stroke-width="1.5" />
+    <circle cx="30" cy="40" r="1.5" fill="#38bdf8" />
+    <text x="96" y="24" font-size="17" font-weight="700" fill="#38bdf8">Viral Clients</text>
+    <text x="96" y="44" font-size="13" font-weight="400" fill="#94a3b8">POST /hit (Writes)</text>
+  </g>
+
+  <!-- Readers Group -->
+  <g transform="translate(40, 310)">
+    <rect x="0" y="0" width="150" height="64" rx="32" fill="#064e3b" stroke="#34d399" stroke-width="2" fill-opacity="0.3" filter="url(#rough-edge)" />
+    <!-- Browser / Dashboard Icon -->
+    <rect x="20" y="20" width="22" height="24" rx="2" fill="none" stroke="#34d399" stroke-width="1.5" />
+    <line x1="20" y1="27" x2="42" y2="27" stroke="#34d399" stroke-width="1" />
+    <circle cx="24" cy="24" r="1" fill="#34d399" />
+    <text x="98" y="24" font-size="17" font-weight="700" fill="#34d399">Dashboard</text>
+    <text x="98" y="44" font-size="13" font-weight="400" fill="#a7f3d0">GET /counter (Reads)</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CENTER: Express Microservice (Port 3001)                              -->
+  <!-- ===================================================================== -->
+  <g transform="translate(260, 160)">
+    <!-- Service Box -->
+    <rect x="0" y="0" width="190" height="180" rx="16" fill="#18181b" stroke="#a78bfa" stroke-width="2" filter="url(#rough-edge)" />
+    <rect x="2" y="2" width="186" height="176" rx="14" fill="none" stroke="#4c1d95" stroke-width="1" />
+    
+    <!-- Microservice Chip Icon -->
+    <rect x="20" y="20" width="24" height="24" rx="4" fill="#2e1065" stroke="#a78bfa" stroke-width="1.5" />
+    <circle cx="32" cy="32" r="4" fill="#a78bfa" />
+    
+    <text x="110" y="28" font-size="18" font-weight="700" fill="#a78bfa">Express API</text>
+    <text x="110" y="46" font-size="13" font-weight="600" fill="#c4b5fd">Port 3001 Service</text>
+
+    <!-- Internal Modules -->
+    <g transform="translate(16, 70)">
+      <rect x="0" y="0" width="158" height="38" rx="8" fill="#1e1b4b" stroke="#818cf8" stroke-width="1" />
+      <text x="79" y="19" font-size="14" font-weight="600" fill="#c7d2fe">Random Sharder (1..16)</text>
+    </g>
+
+    <g transform="translate(16, 120)">
+      <rect x="0" y="0" width="158" height="38" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" fill-opacity="0.4" />
+      <text x="79" y="19" font-size="14" font-weight="600" fill="#6ee7b7">O(1) Cache Proxy</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT: Redis Keyspace (Shards + Rollup + Cached Total)                -->
+  <!-- ===================================================================== -->
+  <g transform="translate(530, 95)">
+    <!-- Redis Container Boundary -->
+    <rect x="0" y="0" width="390" height="340" rx="20" fill="#18181b" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6 4" />
+    <text x="195" y="24" font-size="16" font-weight="700" fill="#e4e4e7">Poridhi Managed Redis DB</text>
+
+    <!-- 3D Cylinders for Redis Shards -->
+    <!-- Shard 0 -->
+    <g transform="translate(30, 50)">
+      <path d="M 0 10 A 45 10 0 0 0 90 10 L 90 35 A 45 10 0 0 1 0 35 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+      <ellipse cx="45" cy="10" rx="45" ry="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="45" y="10" font-size="12" font-weight="700" fill="#38bdf8">shard:0</text>
+      <text x="45" y="28" font-size="12" font-weight="600" fill="#93c5fd">val: 312</text>
+    </g>
+
+    <!-- Shard 1 -->
+    <g transform="translate(30, 110)">
+      <path d="M 0 10 A 45 10 0 0 0 90 10 L 90 35 A 45 10 0 0 1 0 35 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+      <ellipse cx="45" cy="10" rx="45" ry="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="45" y="10" font-size="12" font-weight="700" fill="#38bdf8">shard:1</text>
+      <text x="45" y="28" font-size="12" font-weight="600" fill="#93c5fd">val: 289</text>
+    </g>
+
+    <!-- Shard ... -->
+    <text x="75" y="172" font-size="20" font-weight="700" fill="#64748b">...</text>
+
+    <!-- Shard 15 -->
+    <g transform="translate(30, 195)">
+      <path d="M 0 10 A 45 10 0 0 0 90 10 L 90 35 A 45 10 0 0 1 0 35 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+      <ellipse cx="45" cy="10" rx="45" ry="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="45" y="10" font-size="12" font-weight="700" fill="#38bdf8">shard:15</text>
+      <text x="45" y="28" font-size="12" font-weight="600" fill="#93c5fd">val: 304</text>
+    </g>
+
+    <!-- Rollup Worker Engine (Chip/Clock) -->
+    <g transform="translate(165, 115)">
+      <rect x="0" y="0" width="90" height="90" rx="14" fill="#271c08" stroke="#fbbf24" stroke-width="2" filter="url(#rough-edge)" />
+      <!-- Clock Hand Icon -->
+      <circle cx="45" cy="35" r="16" fill="#451a03" stroke="#fbbf24" stroke-width="1.5" />
+      <line x1="45" y1="35" x2="45" y2="25" stroke="#fbbf24" stroke-width="2" />
+      <line x1="45" y1="35" x2="53" y2="35" stroke="#fbbf24" stroke-width="1.5" />
+      <text x="45" y="62" font-size="14" font-weight="700" fill="#fbbf24">Rollup</text>
+      <text x="45" y="78" font-size="12" font-weight="600" fill="#fde68a">Every 1s</text>
+    </g>
+
+    <!-- Cached Total Cylinder -->
+    <g transform="translate(280, 130)">
+      <path d="M 0 16 A 40 14 0 0 0 80 16 L 80 50 A 40 14 0 0 1 0 50 Z" fill="#064e3b" stroke="#34d399" stroke-width="2" />
+      <ellipse cx="40" cy="16" rx="40" ry="14" fill="#047857" stroke="#34d399" stroke-width="2" />
+      <text x="40" y="16" font-size="13" font-weight="700" fill="#f0fdf4">total:key</text>
+      <text x="40" y="38" font-size="14" font-weight="700" fill="#6ee7b7">4,812</text>
+      <text x="40" y="74" font-size="12" font-weight="600" fill="#34d399">O(1) Fast Cache</text>
+    </g>
+
+    <!-- Connectors inside Redis -->
+    <!-- Shards to Rollup Worker -->
+    <path d="M 120 70 Q 140 130 165 145" fill="none" stroke="#fbbf24" stroke-width="1.5" class="flow-amber" />
+    <path d="M 120 130 L 165 155" fill="none" stroke="#fbbf24" stroke-width="1.5" class="flow-amber" />
+    <path d="M 120 215 Q 140 180 165 170" fill="none" stroke="#fbbf24" stroke-width="1.5" class="flow-amber" />
+    
+    <!-- Rollup Worker to Total Cylinder -->
+    <path d="M 255 160 L 278 160" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" />
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CONNECTING ARROWS & DATA FLOWS                                         -->
+  <!-- ===================================================================== -->
+
+  <!-- Write Flow: Clients -> Express API -->
+  <path d="M 190 162 L 258 190" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+
+  <!-- Write Flow: Express API -> Redis Shards -->
+  <path d="M 450 210 C 490 210, 490 115, 558 115" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+  <path d="M 450 220 C 480 220, 500 170, 558 170" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+  <path d="M 450 230 C 490 230, 490 310, 558 310" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+
+  <!-- Read Flow: Total Cylinder -> Express API -> Readers -->
+  <path d="M 810 240 C 780 380, 520 280, 450 280" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" class="flow-green" />
+  <path d="M 260 290 L 192 325" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" class="flow-green" />
+
+</svg>

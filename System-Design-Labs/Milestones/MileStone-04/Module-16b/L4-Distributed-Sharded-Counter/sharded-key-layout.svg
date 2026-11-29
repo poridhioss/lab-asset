@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;display=swap');
+      
+      text {
+        font-family: 'Caveat', cursive, sans-serif;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      
+      @keyframes flow {
+        to { stroke-dashoffset: -28; }
+      }
+      
+      .flow-cyan {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+
+    <filter id="rough-edge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#38bdf8" />
+    </marker>
+  </defs>
+
+  <!-- Charcoal Canvas Background -->
+  <rect width="960" height="480" fill="#121212" />
+
+  <!-- Outer Border -->
+  <rect x="12" y="12" width="936" height="456" rx="16" fill="none" stroke="#262626" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="452" rx="15" fill="none" stroke="#1f1f1f" stroke-width="1" filter="url(#rough-edge)" />
+
+  <!-- Header -->
+  <text x="480" y="42" font-size="28" font-weight="700" fill="#f3f4f6">Sharded Key Layout &amp; Striping Anatomy</text>
+  <text x="480" y="70" font-size="16" font-weight="400" fill="#9ca3af">Partitioning Write Pressure Across Independent Redis Keys</text>
+
+  <!-- ===================================================================== -->
+  <!-- LEFT: Incoming High-Throughput Write Stream                           -->
+  <!-- ===================================================================== -->
+  <g transform="translate(45, 185)">
+    <rect x="0" y="0" width="170" height="80" rx="40" fill="#1e1e1e" stroke="#38bdf8" stroke-width="2" filter="url(#rough-edge)" />
+    <!-- Traffic Stream Icon -->
+    <circle cx="36" cy="40" r="14" fill="#0284c7" />
+    <path d="M 30 40 L 42 40 M 38 34 L 44 40 L 38 46" fill="none" stroke="#fff" stroke-width="2" />
+    
+    <text x="108" y="32" font-size="18" font-weight="700" fill="#38bdf8">Write Stream</text>
+    <text x="108" y="52" font-size="14" font-weight="400" fill="#94a3b8">100,000 QPS</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- CENTER: Random Shard Dispatcher (Algorithm Hexagon)                  -->
+  <!-- ===================================================================== -->
+  <g transform="translate(300, 150)">
+    <polygon points="80,0 160,40 160,110 80,150 0,110 0,40" fill="#18181b" stroke="#a78bfa" stroke-width="2" filter="url(#rough-edge)" />
+    
+    <!-- Die / Random Icon -->
+    <rect x="68" y="28" width="24" height="24" rx="4" fill="#2e1065" stroke="#c4b5fd" stroke-width="1.5" />
+    <circle cx="75" cy="35" r="1.5" fill="#fff" />
+    <circle cx="80" cy="40" r="1.5" fill="#fff" />
+    <circle cx="85" cy="45" r="1.5" fill="#fff" />
+
+    <text x="80" y="68" font-size="16" font-weight="700" fill="#c4b5fd">Random Hash</text>
+    <text x="80" y="88" font-size="12" font-weight="600" fill="#a78bfa">k = rand() % N</text>
+    <text x="80" y="108" font-size="12" font-weight="400" fill="#cbd5e1">Zero State Locks</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- RIGHT: Redis Sharded Keyspace (4 3D Cylinders)                        -->
+  <!-- ===================================================================== -->
+  <g transform="translate(560, 95)">
+    <!-- Container Card -->
+    <rect x="0" y="0" width="350" height="340" rx="18" fill="#18181b" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6 4" />
+    <text x="175" y="24" font-size="16" font-weight="700" fill="#e4e4e7">Redis Memory Keyspace</text>
+
+    <!-- Shard 0 -->
+    <g transform="translate(30, 45)">
+      <path d="M 0 10 A 55 10 0 0 0 110 10 L 110 38 A 55 10 0 0 1 0 38 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+      <ellipse cx="55" cy="10" rx="55" ry="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="55" y="10" font-size="12" font-weight="700" fill="#38bdf8">counter:v1:shard:0</text>
+      <text x="55" y="28" font-size="12" font-weight="600" fill="#93c5fd">val: 25,042</text>
+      <text x="150" y="24" font-size="14" font-weight="700" fill="#38bdf8">~25% Load</text>
+    </g>
+
+    <!-- Shard 1 -->
+    <g transform="translate(30, 115)">
+      <path d="M 0 10 A 55 10 0 0 0 110 10 L 110 38 A 55 10 0 0 1 0 38 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+      <ellipse cx="55" cy="10" rx="55" ry="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="55" y="10" font-size="12" font-weight="700" fill="#38bdf8">counter:v1:shard:1</text>
+      <text x="55" y="28" font-size="12" font-weight="600" fill="#93c5fd">val: 24,980</text>
+      <text x="150" y="24" font-size="14" font-weight="700" fill="#38bdf8">~25% Load</text>
+    </g>
+
+    <!-- Shard 2 -->
+    <g transform="translate(30, 185)">
+      <path d="M 0 10 A 55 10 0 0 0 110 10 L 110 38 A 55 10 0 0 1 0 38 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+      <ellipse cx="55" cy="10" rx="55" ry="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="55" y="10" font-size="12" font-weight="700" fill="#38bdf8">counter:v1:shard:2</text>
+      <text x="55" y="28" font-size="12" font-weight="600" fill="#93c5fd">val: 25,011</text>
+      <text x="150" y="24" font-size="14" font-weight="700" fill="#38bdf8">~25% Load</text>
+    </g>
+
+    <!-- Shard 3 -->
+    <g transform="translate(30, 255)">
+      <path d="M 0 10 A 55 10 0 0 0 110 10 L 110 38 A 55 10 0 0 1 0 38 Z" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+      <ellipse cx="55" cy="10" rx="55" ry="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+      <text x="55" y="10" font-size="12" font-weight="700" fill="#38bdf8">counter:v1:shard:3</text>
+      <text x="55" y="28" font-size="12" font-weight="600" fill="#93c5fd">val: 24,967</text>
+      <text x="150" y="24" font-size="14" font-weight="700" fill="#38bdf8">~25% Load</text>
+    </g>
+  </g>
+
+  <!-- Connectors -->
+  <!-- Stream to Dispatcher -->
+  <path d="M 215 225 L 298 225" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+
+  <!-- Dispatcher to 4 Shards -->
+  <path d="M 460 200 C 500 200, 520 155, 588 155" fill="none" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+  <path d="M 460 215 C 500 215, 520 225, 588 225" fill="none" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+  <path d="M 460 235 C 500 235, 520 295, 588 295" fill="none" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+  <path d="M 460 250 C 500 250, 520 365, 588 365" fill="none" stroke="#38bdf8" stroke-width="1.5" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+
+</svg>

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&amp;display=swap');
+      
+      text {
+        font-family: 'Caveat', cursive, sans-serif;
+        text-anchor: middle;
+        dominant-baseline: central;
+      }
+      
+      @keyframes flow {
+        to { stroke-dashoffset: -24; }
+      }
+      
+      .flow-cyan {
+        stroke-dasharray: 6 4;
+        animation: flow 1.2s linear infinite;
+      }
+
+      .flow-green {
+        stroke-dasharray: 6 4;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+
+    <filter id="rough-edge" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#38bdf8" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#34d399" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#fbbf24" />
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 2 L 8 5 L 1 8 Z" fill="#a78bfa" />
+    </marker>
+  </defs>
+
+  <!-- Charcoal Canvas Background -->
+  <rect width="960" height="480" fill="#121212" />
+
+  <!-- Outer Border -->
+  <rect x="12" y="12" width="936" height="456" rx="16" fill="none" stroke="#262626" stroke-width="2" />
+  <rect x="14" y="14" width="932" height="452" rx="15" fill="none" stroke="#1f1f1f" stroke-width="1" filter="url(#rough-edge)" />
+
+  <!-- Header -->
+  <text x="480" y="42" font-size="28" font-weight="700" fill="#f3f4f6">Microservice Request Execution Lifecycle</text>
+  <text x="480" y="70" font-size="16" font-weight="400" fill="#9ca3af">Express API on Port 3001 | Direct Poridhi Redis Operations</text>
+
+  <!-- ===================================================================== -->
+  <!-- PATH 1: Fast Write Path (POST /counter/:id/hit)                       -->
+  <!-- ===================================================================== -->
+  <g transform="translate(45, 95)">
+    <rect x="0" y="0" width="870" height="74" rx="12" fill="#18181b" stroke="#38bdf8" stroke-width="1.5" filter="url(#rough-edge)" />
+    
+    <!-- Step Badge -->
+    <rect x="16" y="16" width="130" height="42" rx="21" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.2" />
+    <text x="81" y="37" font-size="14" font-weight="700" fill="#e0f2fe">POST /hit</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 155 37 L 205 37" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+
+    <!-- Action 1: Express Controller -->
+    <rect x="215" y="16" width="180" height="42" rx="8" fill="#1e293b" />
+    <text x="305" y="30" font-size="13" font-weight="700" fill="#bae6fd">k = rand() % 16</text>
+    <text x="305" y="46" font-size="11" font-weight="400" fill="#94a3b8">Pick Random Shard</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 405 37 L 455 37" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+
+    <!-- Action 2: Redis Command -->
+    <rect x="465" y="16" width="200" height="42" rx="8" fill="#0369a1" fill-opacity="0.3" stroke="#38bdf8" stroke-width="1" />
+    <text x="565" y="30" font-size="13" font-weight="700" fill="#38bdf8">INCRBY shard:{k} +1</text>
+    <text x="565" y="46" font-size="11" font-weight="400" fill="#bae6fd">Atomic Shard Write</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 675 37 L 725 37" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" />
+
+    <!-- Response Box -->
+    <rect x="735" y="16" width="120" height="42" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+    <text x="795" y="30" font-size="13" font-weight="700" fill="#a7f3d0">200 OK</text>
+    <text x="795" y="46" font-size="11" font-weight="600" fill="#6ee7b7">&lt; 1ms Write</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- PATH 2: Background Rollup Worker Loop (Interval 1s)                   -->
+  <!-- ===================================================================== -->
+  <g transform="translate(45, 185)">
+    <rect x="0" y="0" width="870" height="74" rx="12" fill="#18181b" stroke="#fbbf24" stroke-width="1.5" filter="url(#rough-edge)" />
+    
+    <!-- Step Badge -->
+    <rect x="16" y="16" width="130" height="42" rx="21" fill="#451a03" stroke="#fbbf24" stroke-width="1.2" />
+    <text x="81" y="37" font-size="14" font-weight="700" fill="#fef3c7">Timer Loop</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 155 37 L 205 37" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)" />
+
+    <!-- Action 1: Scatter-Gather -->
+    <rect x="215" y="16" width="180" height="42" rx="8" fill="#291e0a" stroke="#fbbf24" stroke-width="1" />
+    <text x="305" y="30" font-size="13" font-weight="700" fill="#fde68a">MGET shard:0..15</text>
+    <text x="305" y="46" font-size="11" font-weight="400" fill="#fef3c7">Scatter-Gather Sum</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 405 37 L 455 37" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)" />
+
+    <!-- Action 2: Update Total -->
+    <rect x="465" y="16" width="200" height="42" rx="8" fill="#451a03" fill-opacity="0.4" stroke="#fbbf24" stroke-width="1" />
+    <text x="565" y="30" font-size="13" font-weight="700" fill="#fbbf24">SET counter:{id}:total</text>
+    <text x="565" y="46" font-size="11" font-weight="400" fill="#fef3c7">Flush Total Cache</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 675 37 L 725 37" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow-amber)" />
+
+    <!-- Status Box -->
+    <rect x="735" y="16" width="120" height="42" rx="8" fill="#1e1e1e" stroke="#fbbf24" stroke-width="1" />
+    <text x="795" y="30" font-size="13" font-weight="700" fill="#fde68a">Sync Complete</text>
+    <text x="795" y="46" font-size="11" font-weight="600" fill="#fbbf24">Runs Every 1s</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- PATH 3: Fast Cached Read Path (GET /counter/:id)                      -->
+  <!-- ===================================================================== -->
+  <g transform="translate(45, 275)">
+    <rect x="0" y="0" width="870" height="74" rx="12" fill="#18181b" stroke="#34d399" stroke-width="1.5" filter="url(#rough-edge)" />
+    
+    <!-- Step Badge -->
+    <rect x="16" y="16" width="130" height="42" rx="21" fill="#064e3b" stroke="#34d399" stroke-width="1.2" />
+    <text x="81" y="37" font-size="14" font-weight="700" fill="#ecfdf5">GET /counter</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 155 37 L 205 37" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" class="flow-green" />
+
+    <!-- Action 1: Single Key Read -->
+    <rect x="215" y="16" width="180" height="42" rx="8" fill="#064e3b" fill-opacity="0.4" stroke="#34d399" stroke-width="1" />
+    <text x="305" y="30" font-size="13" font-weight="700" fill="#6ee7b7">GET total</text>
+    <text x="305" y="46" font-size="11" font-weight="400" fill="#a7f3d0">Single Key Query</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 405 37 L 455 37" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" class="flow-green" />
+
+    <!-- Action 2: In-Memory JSON -->
+    <rect x="465" y="16" width="200" height="42" rx="8" fill="#1e293b" />
+    <text x="565" y="30" font-size="13" font-weight="700" fill="#e2e8f0">{ source: 'rollup_cache' }</text>
+    <text x="565" y="46" font-size="11" font-weight="400" fill="#94a3b8">Zero Fan-Out</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 675 37 L 725 37" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" />
+
+    <!-- Response Box -->
+    <rect x="735" y="16" width="120" height="42" rx="8" fill="#064e3b" stroke="#34d399" stroke-width="1" />
+    <text x="795" y="30" font-size="13" font-weight="700" fill="#a7f3d0">200 OK</text>
+    <text x="795" y="46" font-size="11" font-weight="600" fill="#6ee7b7">&lt; 0.5ms Read</text>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- PATH 4: Exact Audit Read Path (GET /counter/:id/exact)                -->
+  <!-- ===================================================================== -->
+  <g transform="translate(45, 365)">
+    <rect x="0" y="0" width="870" height="74" rx="12" fill="#18181b" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="6 4" />
+    
+    <!-- Step Badge -->
+    <rect x="16" y="16" width="130" height="42" rx="21" fill="#2e1065" stroke="#a78bfa" stroke-width="1.2" />
+    <text x="81" y="37" font-size="14" font-weight="700" fill="#ede9fe">GET /exact</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 155 37 L 205 37" fill="none" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrow-purple)" />
+
+    <!-- Action 1: On-Demand Scatter-Gather -->
+    <rect x="215" y="16" width="180" height="42" rx="8" fill="#1e1b4b" stroke="#a78bfa" stroke-width="1" />
+    <text x="305" y="30" font-size="13" font-weight="700" fill="#c4b5fd">Direct MGET</text>
+    <text x="305" y="46" font-size="11" font-weight="400" fill="#ddd6fe">Immediate Shard Sum</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 405 37 L 455 37" fill="none" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrow-purple)" />
+
+    <!-- Action 2: Audit Response -->
+    <rect x="465" y="16" width="200" height="42" rx="8" fill="#1e293b" />
+    <text x="565" y="30" font-size="13" font-weight="700" fill="#e2e8f0">{ source: 'exact_scatter_gather' }</text>
+    <text x="565" y="46" font-size="11" font-weight="400" fill="#94a3b8">Diagnostic Audit</text>
+
+    <!-- Flow Arrow -->
+    <path d="M 675 37 L 725 37" fill="none" stroke="#a78bfa" stroke-width="2" marker-end="url(#arrow-purple)" />
+
+    <!-- Response Box -->
+    <rect x="735" y="16" width="120" height="42" rx="8" fill="#1e1e1e" stroke="#a78bfa" stroke-width="1" />
+    <text x="795" y="30" font-size="13" font-weight="700" fill="#c4b5fd">200 OK</text>
+    <text x="795" y="46" font-size="11" font-weight="600" fill="#a78bfa">Exact Sum</text>
+  </g>
+
+</svg>
