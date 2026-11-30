@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .header-title { font-family: 'Caveat', cursive; font-size: 19px; font-weight: 700; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 16px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; }
+      .badge-text { font-family: 'Caveat', cursive; font-size: 13px; font-weight: 700; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="960" height="410" fill="#121212" />
+  <rect x="10" y="10" width="940" height="390" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="36" class="title-text"># Fleet Operations: Vector Addition Merge and Bitwise Time-Decay Aging</text>
+
+  <!-- ==================== LANE 1: FLEET MERGE ==================== -->
+  <!-- Lane 1 Header with Server Icon -->
+  <g filter="url(#hand-drawn)" transform="translate(40, 52)">
+    <rect x="0" y="0" width="20" height="6" rx="2" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+    <circle cx="3.5" cy="3" r="0.8" fill="#93c5fd" />
+    <rect x="0" y="8" width="20" height="6" rx="2" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+    <circle cx="3.5" cy="11" r="0.8" fill="#93c5fd" />
+  </g>
+  <text x="70" y="66" fill="#93c5fd" class="header-title">Fleet Merge: Element-Wise Addition</text>
+
+  <!-- Node A Chip -->
+  <g filter="url(#hand-drawn)">
+    <rect x="70" y="85" width="210" height="38" rx="8" fill="#16202e" stroke="#60a5fa" stroke-width="1.4" />
+  </g>
+  <text x="85" y="109" fill="#93c5fd" class="node-title">Node A</text>
+  <text x="265" y="109" text-anchor="end" fill="#ffffff" class="code-font">[ 12, 45, 75k ]</text>
+
+  <!-- Node B Chip -->
+  <g filter="url(#hand-drawn)">
+    <rect x="70" y="135" width="210" height="38" rx="8" fill="#16202e" stroke="#60a5fa" stroke-width="1.4" />
+  </g>
+  <text x="85" y="159" fill="#93c5fd" class="node-title">Node B</text>
+  <text x="265" y="159" text-anchor="end" fill="#ffffff" class="code-font">[  8, 15, 2.5k ]</text>
+
+  <!-- Addition Gate (+) -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="370" cy="129" r="22" fill="#142c1c" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="370" y="137" text-anchor="middle" fill="#86efac" class="header-title" font-size="22">+</text>
+
+  <!-- Connectors: Nodes -> Addition -->
+  <path d="M 280 104 Q 325 104, 348 120" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  <path d="M 280 154 Q 325 154, 348 138" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  <path d="M 280 104 Q 325 104, 348 120" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <path d="M 280 154 Q 325 154, 348 138" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+
+  <!-- Connector: Addition -> Merged -->
+  <path d="M 392 129 L 490 129" fill="none" stroke="#a1a1aa" stroke-width="1.8" />
+  <path d="M 480 123 L 492 129 L 480 135" fill="none" stroke="#a1a1aa" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M 392 129 L 490 129" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Merged Matrix Chip -->
+  <g filter="url(#hand-drawn)">
+    <rect x="495" y="105" width="395" height="48" rx="10" fill="#132319" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="515" y="135" fill="#86efac" class="node-title">Merged Fleet Matrix</text>
+  <text x="870" y="135" text-anchor="end" fill="#86efac" class="code-font">[ 20, 60, 77.5k, ... ]</text>
+
+  <!-- Lane 1 Caption -->
+  <text x="480" y="190" text-anchor="middle" fill="#94a3b8" class="node-sub">Vector Addition: O(w &#215; d) in &lt; 2 ms  |  Zero raw logs shipped across network</text>
+
+  <!-- Lane Divider -->
+  <line x1="40" y1="210" x2="920" y2="210" stroke="#262626" stroke-width="1.2" stroke-dasharray="6 6" />
+
+  <!-- ==================== LANE 2: TIME-DECAY AGING ==================== -->
+  <!-- Lane 2 Header with Clock Dial Icon -->
+  <g filter="url(#hand-drawn)" transform="translate(40, 226)">
+    <circle cx="8" cy="8" r="7" fill="none" stroke="#fef08a" stroke-width="1.4" />
+    <line x1="8" y1="8" x2="8" y2="4" stroke="#fef08a" stroke-width="1.2" />
+    <line x1="8" y1="8" x2="12" y2="8" stroke="#fef08a" stroke-width="1.2" />
+  </g>
+  <text x="70" y="240" fill="#fef08a" class="header-title">Time-Decay Aging: Bitwise Right Shift</text>
+
+  <!-- Saturated Counter Chip -->
+  <g filter="url(#hand-drawn)">
+    <rect x="100" y="260" width="180" height="60" rx="10" fill="#251c14" stroke="#facc15" stroke-width="1.4" />
+  </g>
+  <text x="190" y="284" text-anchor="middle" fill="#fef08a" class="node-title">Saturated Cell</text>
+  <text x="190" y="307" text-anchor="middle" fill="#fca5a5" class="code-font">75,000</text>
+
+  <!-- Connector: Saturated -> Shift -->
+  <path d="M 280 290 L 390 290" fill="none" stroke="#a1a1aa" stroke-width="1.8" />
+  <path d="M 380 284 L 392 290 L 380 296" fill="none" stroke="#a1a1aa" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M 280 290 L 390 290" fill="none" stroke="#facc15" stroke-width="2" class="flow-line" />
+
+  <!-- CPU Bitwise Chip with Pin Legs -->
+  <g filter="url(#hand-drawn)">
+    <!-- Pin legs top -->
+    <line x1="420" y1="260" x2="420" y2="254" stroke="#4ade80" stroke-width="1.5" />
+    <line x1="450" y1="260" x2="450" y2="254" stroke="#4ade80" stroke-width="1.5" />
+    <line x1="480" y1="260" x2="480" y2="254" stroke="#4ade80" stroke-width="1.5" />
+    <line x1="510" y1="260" x2="510" y2="254" stroke="#4ade80" stroke-width="1.5" />
+    <!-- Pin legs bottom -->
+    <line x1="420" y1="320" x2="420" y2="326" stroke="#4ade80" stroke-width="1.5" />
+    <line x1="450" y1="320" x2="450" y2="326" stroke="#4ade80" stroke-width="1.5" />
+    <line x1="480" y1="320" x2="480" y2="326" stroke="#4ade80" stroke-width="1.5" />
+    <line x1="510" y1="320" x2="510" y2="326" stroke="#4ade80" stroke-width="1.5" />
+    <!-- Chip body -->
+    <rect x="395" y="260" width="160" height="60" rx="10" fill="#142c1c" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="475" y="286" text-anchor="middle" fill="#86efac" class="header-title">&gt;&gt;&gt; 1 (Halve)</text>
+  <text x="475" y="307" text-anchor="middle" fill="#cbd5e1" class="node-sub">1 CPU Cycle</text>
+
+  <!-- Connector: Shift -> Decayed -->
+  <path d="M 555 290 L 670 290" fill="none" stroke="#a1a1aa" stroke-width="1.8" />
+  <path d="M 660 284 L 672 290 L 660 296" fill="none" stroke="#a1a1aa" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M 555 290 L 670 290" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Decayed Counter Chip -->
+  <g filter="url(#hand-drawn)">
+    <rect x="675" y="260" width="180" height="60" rx="10" fill="#132319" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="765" y="284" text-anchor="middle" fill="#86efac" class="node-title">Decayed Cell</text>
+  <text x="765" y="307" text-anchor="middle" fill="#86efac" class="code-font">37,500</text>
+
+  <!-- Lane 2 Caption -->
+  <text x="480" y="365" text-anchor="middle" fill="#94a3b8" class="node-sub">Single-Pass Halving: Restores 32-bit headroom while preserving relative ranks</text>
+
+</svg>

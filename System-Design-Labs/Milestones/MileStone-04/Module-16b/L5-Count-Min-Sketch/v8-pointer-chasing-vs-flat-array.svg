@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 480" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .header-title { font-family: 'Caveat', cursive; font-size: 21px; font-weight: 700; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 18px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 14px; fill: #d4d4d8; font-weight: 600; }
+      .badge-text { font-family: 'Caveat', cursive; font-size: 13px; font-weight: 700; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1150" height="480" fill="#121212" />
+  <rect x="10" y="10" width="1130" height="460" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="38" class="title-text"># Memory Architecture: V8 Pointer Chasing vs Contiguous Cache Lines</text>
+
+  <!-- ==================== LEFT PANEL: NAIVE NESTED ARRAY ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="40" y="70" width="510" height="380" rx="18" fill="#1a1414" stroke="none" />
+    <path d="M 58 70 Q 295 68, 532 70 Q 550 70, 550 88 Q 552 260, 550 432 Q 532 434, 295 432 Q 40 432, 40 414 Q 38 260, 40 88 Q 40 70, 58 70 Z" fill="none" stroke="#f87171" stroke-width="1.6" stroke-dasharray="6 4" />
+  </g>
+
+  <!-- Left Header Icon: Warning Triangle -->
+  <g filter="url(#hand-drawn)" transform="translate(60, 88)">
+    <polygon points="12,0 24,20 0,20" fill="none" stroke="#fca5a5" stroke-width="1.8" />
+    <line x1="12" y1="7" x2="12" y2="13" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" />
+    <circle cx="12" cy="17" r="1.2" fill="#f87171" />
+  </g>
+  <text x="95" y="105" fill="#fca5a5" class="header-title">Naive Nested Array (V8 Heap)</text>
+  <text x="530" y="105" text-anchor="end" fill="#71717a" class="code-font">d Objects</text>
+
+  <!-- Outer Array Root Box -->
+  <g filter="url(#hand-drawn)">
+    <rect x="65" y="170" width="135" height="75" rx="10" fill="#2d1515" stroke="#f87171" stroke-width="1.6" />
+  </g>
+  <text x="132" y="202" text-anchor="middle" fill="#fca5a5" class="node-title">Outer Array</text>
+  <text x="132" y="226" text-anchor="middle" fill="#cbd5e1" class="code-font">[ p0, p1, p2, .. ]</text>
+
+  <!-- Floating Disjoint Sub-Array 0 -->
+  <g filter="url(#hand-drawn)">
+    <rect x="330" y="130" width="180" height="48" rx="8" fill="#241919" stroke="#71717a" stroke-width="1.2" />
+  </g>
+  <text x="345" y="160" fill="#cbd5e1" class="node-sub">Sub-Array 0 (Heap)</text>
+
+  <!-- Floating Disjoint Sub-Array 1 -->
+  <g filter="url(#hand-drawn)">
+    <rect x="350" y="210" width="160" height="48" rx="8" fill="#241919" stroke="#71717a" stroke-width="1.2" />
+  </g>
+  <text x="365" y="240" fill="#cbd5e1" class="node-sub">Sub-Array 1 (Heap)</text>
+
+  <!-- Floating Disjoint Sub-Array 4 -->
+  <g filter="url(#hand-drawn)">
+    <rect x="310" y="290" width="200" height="48" rx="8" fill="#241919" stroke="#71717a" stroke-width="1.2" />
+  </g>
+  <text x="325" y="320" fill="#cbd5e1" class="node-sub">Sub-Array 4 (Heap)</text>
+
+  <!-- Red Zigzag Pointer Chasing Lines -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 200 190 Q 265 150, 330 155" fill="none" stroke="#f87171" stroke-width="1.8" />
+    <path d="M 200 207 Q 275 225, 350 230" fill="none" stroke="#f87171" stroke-width="1.8" />
+    <path d="M 200 225 Q 255 305, 310 315" fill="none" stroke="#f87171" stroke-width="1.8" />
+  </g>
+  <text x="260" y="170" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">Pointer Hop</text>
+  <text x="270" y="285" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">L1 Cache Miss</text>
+
+  <!-- Bottom Penalty Tag -->
+  <g filter="url(#hand-drawn)">
+    <rect x="65" y="375" width="460" height="50" rx="10" fill="#361616" stroke="#f87171" stroke-width="1.4" />
+  </g>
+  <text x="295" y="407" text-anchor="middle" fill="#fca5a5" class="node-title">&#9888; GC Nursery Churn (~2,500 ns / write)</text>
+
+  <!-- ==================== RIGHT PANEL: CONTIGUOUS UINT32ARRAY ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="600" y="70" width="510" height="380" rx="18" fill="#131e17" stroke="none" />
+    <path d="M 618 70 Q 855 68, 1092 70 Q 1110 70, 1110 88 Q 1112 260, 1110 432 Q 1092 434, 855 432 Q 600 432, 600 414 Q 598 260, 600 88 Q 600 70, 618 70 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+
+  <!-- Right Header Icon: Checkmark -->
+  <g filter="url(#hand-drawn)" transform="translate(620, 88)">
+    <circle cx="10" cy="10" r="10" fill="none" stroke="#86efac" stroke-width="1.8" />
+    <path d="M 6 10 L 9 13 L 14 7" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" />
+  </g>
+  <text x="650" y="105" fill="#86efac" class="header-title">Flat Uint32Array (Contiguous Buffer)</text>
+  <text x="1090" y="105" text-anchor="end" fill="#71717a" class="code-font">53.11 KB</text>
+
+  <!-- Direct Address Math Box -->
+  <g filter="url(#hand-drawn)">
+    <rect x="625" y="135" width="460" height="45" rx="8" fill="#18271e" stroke="#4ade80" stroke-width="1.4" />
+  </g>
+  <text x="855" y="163" text-anchor="middle" fill="#86efac" class="node-title">Direct Index: offset = (row * w) + col</text>
+
+  <!-- 64-Byte Cache Line Bracket Header -->
+  <text x="855" y="218" text-anchor="middle" fill="#7dd3fc" class="header-title">64-Byte CPU Cache Line</text>
+  <text x="855" y="240" text-anchor="middle" fill="#cbd5e1" class="node-sub">Fetches 16 Counters / Single Memory Cycle</text>
+
+  <!-- Contiguous Memory Tape -->
+  <g filter="url(#hand-drawn)">
+    <rect x="625" y="260" width="460" height="60" rx="8" fill="#182533" stroke="#38bdf8" stroke-width="1.6" />
+    <line x1="700" y1="260" x2="700" y2="320" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3" />
+    <line x1="775" y1="260" x2="775" y2="320" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3" />
+    <line x1="850" y1="260" x2="850" y2="320" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3" />
+    <line x1="925" y1="260" x2="925" y2="320" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3" />
+    <line x1="1000" y1="260" x2="1000" y2="320" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="3 3" />
+  </g>
+  <text x="662" y="296" text-anchor="middle" fill="#ffffff" class="code-font">Slot 0</text>
+  <text x="737" y="296" text-anchor="middle" fill="#ffffff" class="code-font">Slot 1</text>
+  <text x="812" y="296" text-anchor="middle" fill="#ffffff" class="code-font">Slot 2</text>
+  <text x="887" y="296" text-anchor="middle" fill="#ffffff" class="code-font">Slot 3</text>
+  <text x="962" y="296" text-anchor="middle" fill="#71717a" class="node-title">...</text>
+  <text x="1040" y="296" text-anchor="middle" fill="#86efac" class="code-font">Slot 13594</text>
+
+  <!-- Bottom Fast Advantage Tag -->
+  <g filter="url(#hand-drawn)">
+    <rect x="625" y="375" width="460" height="50" rx="10" fill="#162e20" stroke="#4ade80" stroke-width="1.6" />
+  </g>
+  <text x="855" y="407" text-anchor="middle" fill="#86efac" class="node-title">&#10003; Zero GC Pauses: ~480 ns / write</text>
+
+</svg>

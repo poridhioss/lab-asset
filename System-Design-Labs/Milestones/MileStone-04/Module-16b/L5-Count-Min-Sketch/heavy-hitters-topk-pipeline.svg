@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 480" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .header-title { font-family: 'Caveat', cursive; font-size: 21px; font-weight: 700; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 18px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 14px; fill: #d4d4d8; font-weight: 600; }
+      .badge-text { font-family: 'Caveat', cursive; font-size: 13px; font-weight: 700; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1180" height="480" fill="#121212" />
+  <rect x="10" y="10" width="1160" height="460" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="38" class="title-text"># Streaming Heavy Hitters: Coupling Count-Min Sketch with a Bounded Min-Heap</text>
+
+  <!-- ==================== 1. STREAM EVENT & SKETCH (LEFT) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="40" y="130" width="220" height="230" rx="18" fill="#1e293b" opacity="0.3" stroke="none" />
+    <path d="M 58 130 Q 150 128, 242 130 Q 260 130, 260 148 Q 262 245, 260 342 Q 242 344, 150 342 Q 40 342, 40 324 Q 38 245, 40 148 Q 40 130, 58 130 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  </g>
+
+  <!-- Event Box -->
+  <g filter="url(#hand-drawn)">
+    <rect x="55" y="150" width="190" height="55" rx="8" fill="#182533" stroke="#60a5fa" stroke-width="1.4" />
+  </g>
+  <text x="150" y="174" text-anchor="middle" fill="#93c5fd" class="node-title">Stream Arrival</text>
+  <text x="150" y="195" text-anchor="middle" fill="#ffffff" class="code-font">&quot;item_4&quot; (+1)</text>
+
+  <!-- Sketch Estimate Box -->
+  <g filter="url(#hand-drawn)">
+    <rect x="55" y="225" width="190" height="65" rx="8" fill="#132319" stroke="#4ade80" stroke-width="1.4" />
+  </g>
+  <text x="150" y="250" text-anchor="middle" fill="#86efac" class="node-sub">Point Query Estimate</text>
+  <text x="150" y="276" text-anchor="middle" fill="#ffffff" class="header-title">est = 20,180</text>
+
+  <text x="150" y="330" text-anchor="middle" fill="#71717a" class="badge-text">O(1) Matrix Lookup</text>
+
+  <!-- ==================== 2. ROOT THRESHOLD DECISION (CENTER-LEFT) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <!-- Decision Diamond -->
+    <polygon points="390,155 470,240 390,325 310,240" fill="#1e241c" stroke="#facc15" stroke-width="2" />
+  </g>
+  <text x="390" y="230" text-anchor="middle" fill="#fef08a" class="node-title">est &gt; root?</text>
+  <text x="390" y="252" text-anchor="middle" fill="#cbd5e1" class="code-font">20,180 &gt; 8,437</text>
+  <text x="390" y="275" text-anchor="middle" fill="#facc15" class="badge-text">&#10003; True!</text>
+
+  <!-- Connector: Sketch -> Decision -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 260 240 L 310 240" fill="none" stroke="#a1a1aa" stroke-width="1.8" />
+  </g>
+  <path d="M 260 240 L 310 240" fill="none" stroke="#facc15" stroke-width="2" class="flow-line" />
+
+  <!-- Decision Branch: False (Below) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 390 325 L 390 390 Q 390 405, 350 405 L 310 405" fill="none" stroke="#71717a" stroke-width="1.4" stroke-dasharray="4 3" />
+  </g>
+  <text x="390" y="425" text-anchor="middle" fill="#71717a" class="badge-text">False: O(1) No-Op (Drop)</text>
+
+  <!-- ==================== 3. BOUNDED MIN-HEAP (CENTER-RIGHT) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="525" y="70" width="380" height="380" rx="18" fill="#1c1913" stroke="none" />
+    <path d="M 543 70 Q 715 68, 887 70 Q 905 70, 905 88 Q 907 260, 905 432 Q 887 434, 715 432 Q 525 432, 525 414 Q 523 260, 525 88 Q 525 70, 543 70 Z" fill="none" stroke="#facc15" stroke-width="1.8" />
+  </g>
+
+  <text x="715" y="102" text-anchor="middle" fill="#fef08a" class="header-title">Bounded Min-Heap (K = 10)</text>
+
+  <!-- Root Element Box -->
+  <g filter="url(#hand-drawn)">
+    <rect x="620" y="120" width="190" height="50" rx="8" fill="#362d14" stroke="#facc15" stroke-width="2" />
+  </g>
+  <text x="715" y="142" text-anchor="middle" fill="#fef08a" class="node-title">Root: item_10</text>
+  <text x="715" y="162" text-anchor="middle" fill="#cbd5e1" class="code-font">count = 8,437 (10th place)</text>
+
+  <!-- Internal Tree Nodes -->
+  <g filter="url(#hand-drawn)">
+    <rect x="550" y="195" width="150" height="42" rx="6" fill="#242018" stroke="#71717a" stroke-width="1.2" />
+    <rect x="730" y="195" width="150" height="42" rx="6" fill="#242018" stroke="#71717a" stroke-width="1.2" />
+  </g>
+  <text x="625" y="222" text-anchor="middle" fill="#cbd5e1" class="code-font">item_8: 10,202</text>
+  <text x="805" y="222" text-anchor="middle" fill="#cbd5e1" class="code-font">item_6: 13,678</text>
+
+  <!-- Leaf Tree Nodes -->
+  <g filter="url(#hand-drawn)">
+    <rect x="550" y="260" width="150" height="42" rx="6" fill="#18271e" stroke="#4ade80" stroke-width="1.4" />
+    <rect x="730" y="260" width="150" height="42" rx="6" fill="#18271e" stroke="#4ade80" stroke-width="1.4" />
+  </g>
+  <text x="625" y="287" text-anchor="middle" fill="#86efac" class="code-font">item_4: 20,180 &#9650;</text>
+  <text x="805" y="287" text-anchor="middle" fill="#86efac" class="code-font">item_1: 75,031</text>
+
+  <!-- Tree Lines -->
+  <g filter="url(#hand-drawn)">
+    <line x1="665" y1="170" x2="625" y2="195" stroke="#facc15" stroke-width="1.4" />
+    <line x1="765" y1="170" x2="805" y2="195" stroke="#facc15" stroke-width="1.4" />
+    <line x1="625" y1="237" x2="625" y2="260" stroke="#71717a" stroke-width="1.2" />
+    <line x1="805" y1="237" x2="805" y2="260" stroke="#71717a" stroke-width="1.2" />
+  </g>
+
+  <!-- Hash Map Index Box -->
+  <g filter="url(#hand-drawn)">
+    <rect x="550" y="330" width="330" height="50" rx="8" fill="#1e1824" stroke="#c084fc" stroke-width="1.4" />
+  </g>
+  <text x="715" y="354" text-anchor="middle" fill="#e9d5ff" class="node-title">itemToIdx Map</text>
+  <text x="715" y="372" text-anchor="middle" fill="#cbd5e1" class="code-font">item_4 &#8594; index 3 | O(log K) Sift</text>
+
+  <text x="715" y="415" text-anchor="middle" fill="#4ade80" class="badge-text">&#10003; Decouples Estimation from Extraction</text>
+
+  <!-- Connector: Decision -> Heap -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 470 240 L 525 240" fill="none" stroke="#a1a1aa" stroke-width="1.8" />
+  </g>
+  <path d="M 470 240 L 525 240" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- ==================== 4. LIVE TOP-K DASHBOARD (RIGHT) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="940" y="70" width="200" height="380" rx="18" fill="#1e293b" opacity="0.3" stroke="none" />
+    <path d="M 958 70 Q 1040 68, 1122 70 Q 1140 70, 1140 88 Q 1142 260, 1140 432 Q 1122 434, 1040 432 Q 940 432, 940 414 Q 938 260, 940 88 Q 940 70, 958 70 Z" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="6 4" />
+  </g>
+
+  <text x="1040" y="102" text-anchor="middle" fill="#7dd3fc" class="header-title">Live Top-10</text>
+
+  <!-- Items list -->
+  <text x="960" y="135" fill="#86efac" class="code-font">1. item_1 : 75,031</text>
+  <text x="960" y="165" fill="#86efac" class="code-font">2. item_2 : 38,282</text>
+  <text x="960" y="195" fill="#86efac" class="code-font">3. item_3 : 26,344</text>
+  <text x="960" y="225" fill="#fef08a" class="code-font">4. item_4 : 20,180</text>
+  <text x="960" y="255" fill="#cbd5e1" class="code-font">5. item_5 : 16,368</text>
+  <text x="960" y="285" fill="#cbd5e1" class="code-font">6. item_6 : 13,678</text>
+  <text x="960" y="315" fill="#cbd5e1" class="code-font">7. item_7 : 11,612</text>
+  <text x="960" y="345" fill="#cbd5e1" class="code-font">8. item_8 : 10,202</text>
+  <text x="960" y="375" fill="#cbd5e1" class="code-font">9. item_9 :  9,256</text>
+  <text x="960" y="405" fill="#f87171" class="code-font">10. item_10: 8,437</text>
+
+  <text x="1040" y="435" text-anchor="middle" fill="#4ade80" class="badge-text">&#10003; 100% Recall</text>
+
+  <!-- Connector: Heap -> Dashboard -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 905 240 L 940 240" fill="none" stroke="#a1a1aa" stroke-width="1.8" />
+  </g>
+  <path d="M 905 240 L 940 240" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" />
+
+</svg>

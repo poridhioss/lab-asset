@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .header-title { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 700; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 17px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; }
+      .badge-text { font-family: 'Caveat', cursive; font-size: 13px; font-weight: 700; }
+      .footer-text { font-family: 'Caveat', cursive; font-size: 15px; font-weight: 600; fill: #a1a1aa; }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="960" height="420" fill="#121212" />
+  <rect x="10" y="10" width="940" height="400" fill="none" stroke="#2e2e2e" stroke-width="1.2" rx="6" />
+  <text x="30" y="38" class="title-text"># Conservative Update: Only Shallow Buckets Rise Above Waterline</text>
+
+  <!-- Top Ingress Pill -->
+  <g filter="url(#hand-drawn)">
+    <rect x="300" y="55" width="360" height="36" rx="10" fill="#182230" stroke="#38bdf8" stroke-width="1.4" />
+  </g>
+  <text x="480" y="78" text-anchor="middle" fill="#7dd3fc" class="code-font">Incoming Key: [ 1, 75k, 1, 3 ] &#8594; min = 1</text>
+
+  <!-- CYAN HORIZONTAL WATERLINE (Baseline y=310, Waterline at y=270) -->
+  <line x1="90" y1="270" x2="820" y2="270" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 4" />
+  <text x="830" y="274" fill="#7dd3fc" class="badge-text">Waterline (min = 1)</text>
+
+  <!-- ==================== 4 BUCKET COLUMNS ==================== -->
+
+  <!-- Col 0: Row 0 (At Waterline: 1 -> 2) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="150" y="270" width="80" height="40" rx="6" fill="#162e20" stroke="#4ade80" stroke-width="1.6" />
+    <path d="M 190 262 L 190 250 M 186 254 L 190 250 L 194 254" fill="none" stroke="#86efac" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <text x="190" y="244" text-anchor="middle" fill="#86efac" class="code-font">+1</text>
+  <text x="190" y="295" text-anchor="middle" fill="#ffffff" class="code-font">1 &#8594; 2</text>
+  <text x="190" y="335" text-anchor="middle" fill="#94a3b8" class="node-title">Row 0</text>
+  <text x="190" y="355" text-anchor="middle" fill="#4ade80" class="badge-text">+1 Fill</text>
+
+  <!-- Col 1: Row 1 (VIRAL SKYSCRAPER BAR: SHIELDED!) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="350" y="110" width="100" height="200" rx="8" fill="#132319" stroke="#4ade80" stroke-width="2.2" />
+  </g>
+  <!-- Shield Icon -->
+  <g filter="url(#hand-drawn)" transform="translate(388, 125)">
+    <path d="M 12 2 L 22 5 L 22 13 Q 22 21, 12 26 Q 2 21, 2 13 L 2 5 Z" fill="none" stroke="#86efac" stroke-width="1.6" />
+    <path d="M 7 13 L 10 16 L 17 9" fill="none" stroke="#4ade80" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <text x="400" y="175" text-anchor="middle" fill="#fef08a" class="node-title">Viral Bar</text>
+  <text x="400" y="200" text-anchor="middle" fill="#86efac" class="code-font">75,000</text>
+  <text x="400" y="235" text-anchor="middle" fill="#7dd3fc" class="badge-text">Shielded</text>
+  <text x="400" y="255" text-anchor="middle" fill="#64748b" class="code-font">0 noise</text>
+  <text x="400" y="335" text-anchor="middle" fill="#86efac" class="node-title">Row 1 (Hot)</text>
+  <text x="400" y="355" text-anchor="middle" fill="#7dd3fc" class="badge-text">Untouched</text>
+
+  <!-- Col 2: Row 2 (At Waterline: 1 -> 2) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="570" y="270" width="80" height="40" rx="6" fill="#162e20" stroke="#4ade80" stroke-width="1.6" />
+    <path d="M 610 262 L 610 250 M 606 254 L 610 250 L 614 254" fill="none" stroke="#86efac" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+  <text x="610" y="244" text-anchor="middle" fill="#86efac" class="code-font">+1</text>
+  <text x="610" y="295" text-anchor="middle" fill="#ffffff" class="code-font">1 &#8594; 2</text>
+  <text x="610" y="335" text-anchor="middle" fill="#94a3b8" class="node-title">Row 2</text>
+  <text x="610" y="355" text-anchor="middle" fill="#4ade80" class="badge-text">+1 Fill</text>
+
+  <!-- Col 3: Row 3 (Above Waterline: 3 > 1 -> Skipped) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="740" y="230" width="80" height="80" rx="6" fill="#1c1917" stroke="#71717a" stroke-width="1.4" />
+  </g>
+  <text x="780" y="260" text-anchor="middle" fill="#cbd5e1" class="code-font">3</text>
+  <text x="780" y="285" text-anchor="middle" fill="#a1a1aa" class="badge-text">Skip</text>
+  <text x="780" y="335" text-anchor="middle" fill="#94a3b8" class="node-title">Row 3</text>
+  <text x="780" y="355" text-anchor="middle" fill="#71717a" class="badge-text">3 &gt; min</text>
+
+  <!-- Bottom Comparison Footer -->
+  <text x="480" y="392" text-anchor="middle" class="footer-text">Standard CMS: Floods all 4 rows (+1 to 75k)  |  Conservative: Fills only min() buckets (0 noise)</text>
+
+</svg>
