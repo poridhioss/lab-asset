@@ -116,7 +116,7 @@
   <g transform="translate(530, 95)">
     <!-- Redis Container Boundary -->
     <rect x="0" y="0" width="390" height="340" rx="20" fill="#18181b" stroke="#3f3f46" stroke-width="1.5" stroke-dasharray="6 4" />
-    <text x="195" y="24" font-size="16" font-weight="700" fill="#e4e4e7">Poridhi Managed Redis DB</text>
+    <text x="195" y="24" font-size="16" font-weight="700" fill="#e4e4e7">Distributed Redis Database</text>
 
     <!-- 3D Cylinders for Redis Shards -->
     <!-- Shard 0 -->
@@ -184,12 +184,12 @@
   <path d="M 190 162 L 258 190" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
 
   <!-- Write Flow: Express API -> Redis Shards -->
-  <path d="M 450 210 C 490 210, 490 115, 558 115" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
-  <path d="M 450 220 C 480 220, 500 170, 558 170" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
-  <path d="M 450 230 C 490 230, 490 310, 558 310" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+  <path d="M 450 205 C 485 205, 505 160, 558 160" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+  <path d="M 450 225 C 485 225, 505 225, 558 225" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
+  <path d="M 450 245 C 485 245, 505 310, 558 310" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow-cyan)" class="flow-cyan" />
 
   <!-- Read Flow: Total Cylinder -> Express API -> Readers -->
-  <path d="M 810 240 C 780 380, 520 280, 450 280" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" class="flow-green" />
+  <path d="M 810 260 C 790 390, 530 380, 450 295" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" class="flow-green" />
   <path d="M 260 290 L 192 325" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-green)" class="flow-green" />
 
 </svg>

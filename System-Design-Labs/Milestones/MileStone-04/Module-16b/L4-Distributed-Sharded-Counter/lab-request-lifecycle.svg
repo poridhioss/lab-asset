@@ -52,7 +52,7 @@
 
   <!-- Header -->
   <text x="480" y="42" font-size="28" font-weight="700" fill="#f3f4f6">Microservice Request Execution Lifecycle</text>
-  <text x="480" y="70" font-size="16" font-weight="400" fill="#9ca3af">Express API on Port 3001 | Direct Poridhi Redis Operations</text>
+  <text x="480" y="70" font-size="16" font-weight="400" fill="#9ca3af">Express API on Port 3001 | Direct Redis Operations</text>
 
   <!-- ===================================================================== -->
   <!-- PATH 1: Fast Write Path (POST /counter/:id/hit)                       -->
