@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 370" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.9" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 18px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 15px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1100" height="370" fill="#121212" />
+  <rect x="12" y="12" width="1076" height="346" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># Duplicate Immunity: Addition vs Max Streak</text>
+
+  <!-- ==================== TOP TRACK: ADDITIVE COUNTER (FRAGILE) ==================== -->
+  <!-- Source Capsule -->
+  <g filter="url(#hand-drawn)">
+    <rect x="52" y="84" width="175" height="62" rx="31" fill="#fb923c" opacity="0.12" stroke="none" />
+    <path d="M 83 84 Q 140 82, 196 84 Q 227 84, 227 115 Q 227 146, 196 146 Q 140 148, 83 146 Q 52 146, 52 115 Q 52 84, 83 84 Z" fill="none" stroke="#fb923c" stroke-width="1.8" />
+    <!-- Browser Dots Icon -->
+    <rect x="68" y="102" width="22" height="24" rx="3" fill="none" stroke="#fdba74" stroke-width="1.4" />
+    <line x1="68" y1="109" x2="90" y2="109" stroke="#fdba74" stroke-width="1.1" />
+  </g>
+  <text x="152" y="111" text-anchor="middle" fill="#fdba74" class="node-title">Alice x 10k</text>
+  <text x="152" y="131" text-anchor="middle" fill="#cbd5e1" class="node-sub">Repeat Refreshes</text>
+
+  <!-- Arrow -> Additive Counter -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 232 115 L 490 115" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 480 109 L 492 115 L 480 121" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 232 115 L 490 115" fill="none" stroke="#fb923c" stroke-width="2" class="flow-line" />
+  <text x="360" y="110" text-anchor="middle" class="edge-text" fill="#fdba74" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">counter += 1</text>
+
+  <!-- Additive Bucket Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 498 92 A 76 14 0 0 1 650 92 L 650 138 A 76 14 0 0 1 498 138 Z" fill="#fb923c" opacity="0.12" stroke="none" />
+    <ellipse cx="574" cy="92" rx="76" ry="14" fill="#231812" stroke="#fb923c" stroke-width="1.8" />
+    <path d="M 498 92 L 498 138 Q 574 156, 650 138 L 650 92" fill="none" stroke="#fb923c" stroke-width="1.8" />
+  </g>
+  <text x="574" y="122" text-anchor="middle" fill="#fdba74" class="node-title">Additive Matrix</text>
+  <text x="574" y="140" text-anchor="middle" fill="#cbd5e1" class="code-font">+= 10,000</text>
+
+  <!-- Arrow -> Inflated Result -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 656 115 L 870 115" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 860 109 L 872 115 L 860 121" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 656 115 L 870 115" fill="none" stroke="#f87171" stroke-width="2" class="flow-line" />
+
+  <!-- Inflated Output Pill -->
+  <g filter="url(#hand-drawn)">
+    <rect x="878" y="84" width="168" height="62" rx="31" fill="#f87171" opacity="0.12" stroke="none" />
+    <path d="M 909 84 Q 962 82, 1015 84 Q 1046 84, 1046 115 Q 1046 146, 1015 146 Q 962 148, 909 146 Q 878 146, 878 115 Q 878 84, 909 84 Z" fill="none" stroke="#f87171" stroke-width="1.8" />
+    <!-- Sketched X Icon -->
+    <path d="M 898 106 L 914 122 M 914 106 L 898 122" fill="none" stroke="#fca5a5" stroke-width="2" stroke-linecap="round" />
+  </g>
+  <text x="978" y="111" text-anchor="middle" fill="#fca5a5" class="node-title">10,000 Hits</text>
+  <text x="978" y="131" text-anchor="middle" fill="#cbd5e1" class="node-sub">Not Unique</text>
+
+  <!-- Subtle Horizontal Divider -->
+  <line x1="60" y1="184" x2="1040" y2="184" stroke="#262626" stroke-width="1.2" stroke-dasharray="6 6" />
+
+  <!-- ==================== BOTTOM TRACK: HYPERLOGLOG IDEMPOTENCE ==================== -->
+  <!-- Source Capsule -->
+  <g filter="url(#hand-drawn)">
+    <rect x="52" y="228" width="175" height="62" rx="31" fill="#60a5fa" opacity="0.12" stroke="none" />
+    <path d="M 83 228 Q 140 226, 196 228 Q 227 228, 227 259 Q 227 290, 196 290 Q 140 292, 83 290 Q 52 290, 52 259 Q 52 228, 83 228 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+    <!-- Browser Icon -->
+    <rect x="68" y="246" width="22" height="24" rx="3" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+    <line x1="68" y1="253" x2="90" y2="253" stroke="#93c5fd" stroke-width="1.1" />
+  </g>
+  <text x="152" y="255" text-anchor="middle" fill="#93c5fd" class="node-title">Alice x 10k</text>
+  <text x="152" y="275" text-anchor="middle" fill="#cbd5e1" class="node-sub">Same UUID</text>
+
+  <!-- Arrow -> Hash Chip -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 232 259 L 336 259" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 326 253 L 338 259 L 326 265" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 232 259 L 336 259" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <text x="285" y="252" text-anchor="middle" class="edge-text" fill="#93c5fd" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">Murmur3</text>
+
+  <!-- Hash & Coin Streak Chip (Hexagon) -->
+  <g filter="url(#hand-drawn)">
+    <polygon points="362,223 508,223 530,259 508,295 362,295 340,259" fill="#38bdf8" opacity="0.12" stroke="none" />
+    <path d="M 362 223 L 508 223 L 530 259 L 508 295 L 362 295 L 340 259 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+    <!-- Mini Coin Flip Sequence Circles -->
+    <circle cx="403" cy="280" r="6" fill="none" stroke="#facc15" stroke-width="1.2" />
+    <circle cx="419" cy="280" r="6" fill="none" stroke="#facc15" stroke-width="1.2" />
+    <circle cx="435" cy="280" r="6" fill="none" stroke="#facc15" stroke-width="1.2" />
+    <circle cx="451" cy="280" r="6" fill="none" stroke="#facc15" stroke-width="1.2" />
+    <circle cx="467" cy="280" r="6" fill="#4ade80" opacity="0.4" stroke="#4ade80" stroke-width="1.2" />
+  </g>
+  <text x="435" y="246" text-anchor="middle" fill="#7dd3fc" class="code-font">00001...</text>
+  <text x="435" y="264" text-anchor="middle" fill="#f8fafc" class="node-sub">Always rho = 5</text>
+
+  <!-- Arrow -> Register Circle -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 534 259 L 642 259" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 632 253 L 644 259 L 632 265" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 534 259 L 642 259" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <text x="588" y="252" text-anchor="middle" class="edge-text" fill="#86efac" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">max(5, 5)</text>
+
+  <!-- Register Circle -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="694" cy="259" r="44" fill="#4ade80" opacity="0.13" stroke="none" />
+    <circle cx="694" cy="259" r="44" fill="none" stroke="#4ade80" stroke-width="1.9" />
+  </g>
+  <text x="694" y="253" text-anchor="middle" fill="#86efac" class="node-title">Slot = 5</text>
+  <text x="694" y="273" text-anchor="middle" fill="#cbd5e1" class="node-sub">Locked Max</text>
+
+  <!-- Arrow -> Output Pill -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 744 259 L 870 259" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 860 253 L 872 259 L 860 265" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 744 259 L 870 259" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Zero Inflation Output Pill -->
+  <g filter="url(#hand-drawn)">
+    <rect x="878" y="228" width="168" height="62" rx="31" fill="#4ade80" opacity="0.13" stroke="none" />
+    <path d="M 909 228 Q 962 226, 1015 228 Q 1046 228, 1046 259 Q 1046 290, 1015 290 Q 962 292, 909 290 Q 878 290, 878 259 Q 878 228, 909 228 Z" fill="none" stroke="#4ade80" stroke-width="1.9" />
+    <!-- Sketched Checkmark Icon -->
+    <path d="M 896 259 L 903 266 L 916 251" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <text x="978" y="255" text-anchor="middle" fill="#86efac" class="node-title">Zero Inflation</text>
+  <text x="978" y="275" text-anchor="middle" fill="#cbd5e1" class="node-sub">Exact Stability</text>
+</svg>

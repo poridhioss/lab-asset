@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.9" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 19px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 15px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 16px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.14; }
+        50% { opacity: 0.30; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+      .pulse-node {
+        animation: pulse-glow 2.5s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1100" height="400" fill="#121212" />
+  <rect x="12" y="12" width="1076" height="376" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># 64-Bit Hash Split &amp; Register Update</text>
+
+  <!-- ==================== TOP: 64-BIT STRIP ==================== -->
+  <!-- Left 14 Bits (Bucket) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="140" y="68" width="220" height="64" rx="10" fill="#60a5fa" opacity="0.14" stroke="none" />
+    <path d="M 150 68 Q 250 66, 350 68 Q 360 68, 360 78 L 360 122 Q 360 132, 350 132 Q 250 134, 150 132 Q 140 132, 140 122 L 140 78 Q 140 68, 150 68 Z" fill="none" stroke="#60a5fa" stroke-width="1.9" />
+  </g>
+  <text x="250" y="96" text-anchor="middle" fill="#93c5fd" class="node-title">14 Bucket Bits</text>
+  <text x="250" y="118" text-anchor="middle" fill="#cbd5e1" class="code-font">0 .. 16,383</text>
+
+  <!-- Right 50 Bits (Leading Zeros) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="368" y="68" width="592" height="64" rx="10" fill="#facc15" opacity="0.13" stroke="none" />
+    <path d="M 378 68 Q 664 66, 950 68 Q 960 68, 960 78 L 960 122 Q 960 132, 950 132 Q 664 134, 378 132 Q 368 132, 368 122 L 368 78 Q 368 68, 378 68 Z" fill="none" stroke="#facc15" stroke-width="1.9" />
+  </g>
+  <text x="664" y="96" text-anchor="middle" fill="#fef08a" class="node-title">50 Remaining Bits (Coin Tosses)</text>
+  <text x="664" y="118" text-anchor="middle" fill="#f8fafc" class="code-font">0001011001011101...</text>
+
+  <!-- ==================== FLOW PATHS ==================== -->
+  <!-- Left Branch: Bucket Selection Arrow -> Slot 4092 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 250 134 Q 250 226, 424 276" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 413 277 L 426 277 L 418 267" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 250 134 Q 250 226, 424 276" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <text x="275" y="202" text-anchor="middle" class="edge-text" fill="#93c5fd" paint-order="stroke" stroke="#121212" stroke-width="7px" stroke-linejoin="round">h1 &gt;&gt;&gt; 18 = 4092</text>
+
+  <!-- Right Branch: Bits -> CPU Chip -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 664 134 L 664 172" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 658 162 L 664 174 L 670 162" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 664 134 L 664 172" fill="none" stroke="#facc15" stroke-width="2" class="flow-line" />
+
+  <!-- Hardware CLZ CPU Chip -->
+  <g filter="url(#hand-drawn)">
+    <!-- Chip Pins Left & Right -->
+    <line x1="572" y1="194" x2="580" y2="194" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="572" y1="212" x2="580" y2="212" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="748" y1="194" x2="756" y2="194" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="748" y1="212" x2="756" y2="212" stroke="#38bdf8" stroke-width="1.8" />
+
+    <rect x="580" y="176" width="168" height="54" rx="10" fill="#38bdf8" opacity="0.14" stroke="none" />
+    <path d="M 590 176 Q 664 174, 738 176 Q 748 176, 748 186 L 748 220 Q 748 230, 738 230 Q 664 232, 590 230 Q 580 230, 580 220 L 580 186 Q 580 176, 590 176 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+  </g>
+  <text x="664" y="198" text-anchor="middle" fill="#7dd3fc" class="code-font">Math.clz32()</text>
+  <text x="664" y="216" text-anchor="middle" fill="#f8fafc" class="node-sub">3 Zeros (rho=4)</text>
+
+  <!-- Chip -> Target Slot 4092 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 576 205 Q 515 215, 488 276" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 484 265 L 487 278 L 496 270" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 576 205 Q 515 215, 488 276" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <text x="530" y="232" text-anchor="middle" class="edge-text" fill="#86efac" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">max(old, 4)</text>
+
+  <!-- ==================== BOTTOM: 16 KB CONTIGUOUS REGISTER TAPE ==================== -->
+  <g filter="url(#hand-drawn)">
+    <!-- Outer Register Strip -->
+    <rect x="200" y="282" width="600" height="58" rx="8" fill="#1e293b" opacity="0.28" stroke="none" />
+    <path d="M 208 282 Q 500 280, 792 282 Q 800 282, 800 290 L 800 332 Q 800 340, 792 340 Q 500 342, 208 340 Q 200 340, 200 332 L 200 290 Q 200 282, 208 282 Z" fill="none" stroke="#64748b" stroke-width="1.6" />
+    <!-- Cell dividers -->
+    <line x1="275" y1="282" x2="275" y2="340" stroke="#334155" stroke-width="1.4" />
+    <line x1="350" y1="282" x2="350" y2="340" stroke="#334155" stroke-width="1.4" />
+    <line x1="415" y1="282" x2="415" y2="340" stroke="#4ade80" stroke-width="1.6" />
+    <line x1="510" y1="282" x2="510" y2="340" stroke="#4ade80" stroke-width="1.6" />
+    <line x1="650" y1="282" x2="650" y2="340" stroke="#334155" stroke-width="1.4" />
+    <line x1="725" y1="282" x2="725" y2="340" stroke="#334155" stroke-width="1.4" />
+
+    <!-- Highlighted Slot 4092 -->
+    <rect x="415" y="282" width="95" height="58" fill="#4ade80" class="pulse-node" stroke="none" />
+  </g>
+
+  <text x="237" y="316" text-anchor="middle" fill="#94a3b8" class="code-font">0</text>
+  <text x="312" y="316" text-anchor="middle" fill="#94a3b8" class="code-font">1</text>
+  <text x="382" y="316" text-anchor="middle" fill="#64748b" class="code-font">...</text>
+  <text x="462" y="305" text-anchor="middle" fill="#86efac" class="code-font">[4092]</text>
+  <text x="462" y="327" text-anchor="middle" fill="#ffffff" class="code-font">val = 4</text>
+  <text x="580" y="316" text-anchor="middle" fill="#64748b" class="code-font">...</text>
+  <text x="687" y="316" text-anchor="middle" fill="#94a3b8" class="code-font">16,382</text>
+  <text x="762" y="316" text-anchor="middle" fill="#94a3b8" class="code-font">16,383</text>
+
+  <!-- Side Annotation -->
+  <text x="890" y="306" text-anchor="middle" fill="#86efac" class="node-title">Uint8Array</text>
+  <text x="890" y="328" text-anchor="middle" fill="#94a3b8" class="code-font">16.0 KB Flat</text>
+</svg>

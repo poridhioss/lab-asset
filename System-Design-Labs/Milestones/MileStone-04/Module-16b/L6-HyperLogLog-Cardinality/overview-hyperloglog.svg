@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 19px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 15px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 15px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.12; }
+        50% { opacity: 0.25; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+      .pulse-node {
+        animation: pulse-glow 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="430" fill="#121212" />
+  <rect x="12" y="12" width="1176" height="406" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># HyperLogLog Global Architecture</text>
+
+  <!-- ==================== ZONE 1: STREAM INGRESS (CAPSULES) ==================== -->
+  <!-- Top Capsule: Human Traffic -->
+  <g filter="url(#hand-drawn)">
+    <rect x="42" y="122" width="165" height="64" rx="32" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <path d="M 74 122 Q 124 120, 175 122 Q 207 122, 207 154 Q 207 186, 175 186 Q 124 188, 74 186 Q 42 186, 42 154 Q 42 122, 74 122 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+    <path d="M 76 124 Q 125 121, 173 123 Q 205 124, 205 154 Q 206 184, 173 185 Q 124 186, 75 184 Q 44 184, 44 154 Q 44 124, 76 124 Z" fill="none" stroke="#60a5fa" stroke-width="1.2" opacity="0.65" />
+    <!-- Smartphone Icon -->
+    <rect x="55" y="139" width="14" height="28" rx="3" fill="none" stroke="#93c5fd" stroke-width="1.5" />
+    <line x1="58" y1="143" x2="66" y2="143" stroke="#93c5fd" stroke-width="1.1" />
+    <circle cx="62" cy="163" r="1.2" fill="#93c5fd" />
+  </g>
+  <text x="142" y="149" text-anchor="middle" fill="#93c5fd" class="node-title">Human Traffic</text>
+  <text x="142" y="169" text-anchor="middle" fill="#cbd5e1" class="node-sub">Unique Visitors</text>
+
+  <!-- Bottom Capsule: Bot Repeats -->
+  <g filter="url(#hand-drawn)">
+    <rect x="42" y="244" width="165" height="64" rx="32" fill="#fb923c" opacity="0.13" stroke="none" />
+    <path d="M 74 244 Q 124 242, 175 244 Q 207 244, 207 276 Q 207 308, 175 308 Q 124 310, 74 308 Q 42 308, 42 276 Q 42 244, 74 244 Z" fill="none" stroke="#fb923c" stroke-width="1.8" />
+    <path d="M 76 246 Q 125 243, 173 245 Q 205 246, 205 276 Q 206 306, 173 307 Q 124 308, 75 306 Q 44 306, 44 276 Q 44 246, 76 246 Z" fill="none" stroke="#fb923c" stroke-width="1.2" opacity="0.65" />
+    <!-- Repeat Loop Icon -->
+    <path d="M 60 272 Q 67 262, 74 272 Q 67 282, 60 272 Z" fill="none" stroke="#fdba74" stroke-width="1.5" />
+    <path d="M 71 267 L 75 272 L 70 274" fill="none" stroke="#fdba74" stroke-width="1.4" />
+  </g>
+  <text x="136" y="271" text-anchor="middle" fill="#fdba74" class="node-title">Bot Repeats</text>
+  <text x="136" y="291" text-anchor="middle" fill="#cbd5e1" class="node-sub">Same Identity</text>
+
+  <!-- Flow Arrows: Zone 1 -> Zone 2 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 207 154 Q 252 154, 290 202" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 280 198 L 292 204 L 285 191" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M 207 276 Q 252 276, 290 228" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 285 239 L 292 226 L 280 232" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 207 154 Q 252 154, 290 202" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <path d="M 207 276 Q 252 276, 290 228" fill="none" stroke="#fb923c" stroke-width="2" class="flow-line" />
+  <text x="234" y="220" text-anchor="middle" class="edge-text" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">UUID / IP</text>
+
+  <!-- ==================== ZONE 2: MURMURHASH3 HEXAGON CHIP ==================== -->
+  <g filter="url(#hand-drawn)">
+    <!-- Metallic Pin Legs Top & Bottom -->
+    <line x1="335" y1="150" x2="335" y2="158" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="360" y1="150" x2="360" y2="158" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="385" y1="150" x2="385" y2="158" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="335" y1="272" x2="335" y2="280" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="360" y1="272" x2="360" y2="280" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="385" y1="272" x2="385" y2="280" stroke="#38bdf8" stroke-width="1.8" />
+
+    <!-- Hexagon Fill & Double-Pass Outline -->
+    <polygon points="306,154 414,154 440,215 414,276 306,276 280,215" fill="#38bdf8" opacity="0.13" stroke="none" />
+    <path d="M 306 154 Q 360 152, 414 154 L 440 215 L 414 276 Q 360 278, 306 276 L 280 215 Z" fill="none" stroke="#38bdf8" stroke-width="1.9" />
+    <path d="M 308 156 Q 360 154, 412 156 L 438 215 L 412 274 Q 360 276, 308 274 L 282 215 Z" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.65" />
+  </g>
+  <text x="360" y="204" text-anchor="middle" fill="#7dd3fc" class="node-title">MurmurHash3</text>
+  <text x="360" y="226" text-anchor="middle" fill="#f8fafc" class="node-sub">64-Bit Chip</text>
+  <text x="360" y="246" text-anchor="middle" fill="#38bdf8" class="code-font">[h1, h2]</text>
+
+  <!-- Split Bit Arrows: Zone 2 -> Zone 3 -->
+  <g filter="url(#hand-drawn)">
+    <!-- Upper Path: Bucket Bits -->
+    <path d="M 432 186 Q 488 142, 545 170" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 534 170 L 547 171 L 540 160" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+    <!-- Lower Path: Value Bits -->
+    <path d="M 432 244 Q 488 288, 545 260" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 540 270 L 547 259 L 534 260" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 432 186 Q 488 142, 545 170" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <path d="M 432 244 Q 488 288, 545 260" fill="none" stroke="#facc15" stroke-width="2" class="flow-line" />
+  <text x="485" y="142" text-anchor="middle" class="edge-text" fill="#93c5fd" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">14b Index</text>
+  <text x="485" y="294" text-anchor="middle" class="edge-text" fill="#fef08a" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">50b clz32()</text>
+
+  <!-- ==================== ZONE 3: 16 KB L1 CACHE CYLINDER ==================== -->
+  <g filter="url(#hand-drawn)">
+    <!-- Cylinder Body Fill (Pulsing Emerald) -->
+    <path d="M 550 152 A 82 20 0 0 1 714 152 L 714 278 A 82 20 0 0 1 550 278 Z" fill="#4ade80" class="pulse-node" stroke="none" />
+    <!-- Top Ellipse (Double Pass) -->
+    <ellipse cx="632" cy="152" rx="82" ry="20" fill="#13251b" stroke="#4ade80" stroke-width="1.9" />
+    <ellipse cx="632" cy="153" rx="80" ry="18" fill="none" stroke="#4ade80" stroke-width="1.1" opacity="0.65" />
+    <!-- Sides & Bottom Arc -->
+    <path d="M 550 152 L 550 278 Q 632 302, 714 278 L 714 152" fill="none" stroke="#4ade80" stroke-width="1.9" />
+    <path d="M 552 154 L 552 276 Q 632 299, 712 276 L 712 154" fill="none" stroke="#4ade80" stroke-width="1.1" opacity="0.65" />
+    <!-- Inner Register Groove -->
+    <path d="M 550 212 Q 632 232, 714 212" fill="none" stroke="#4ade80" stroke-width="1.4" stroke-dasharray="5 4" />
+  </g>
+  <text x="632" y="196" text-anchor="middle" fill="#86efac" class="node-title">16 KB Registers</text>
+  <text x="632" y="246" text-anchor="middle" fill="#f8fafc" class="node-sub">L1 Cache Pinned</text>
+  <text x="632" y="268" text-anchor="middle" fill="#4ade80" class="code-font">max(M[j], rho)</text>
+
+  <!-- Fixed Footprint Caption Below Cylinder -->
+  <text x="632" y="330" text-anchor="middle" fill="#94a3b8" class="edge-text">Fixed Memory: 16 KB</text>
+
+  <!-- Adaptive Estimator Arrows: Zone 3 -> Zone 4 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 714 190 Q 760 154, 805 154" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 795 148 L 807 154 L 795 160" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M 714 240 Q 760 276, 805 276" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 795 270 L 807 276 L 795 282" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 714 190 Q 760 154, 805 154" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <path d="M 714 240 Q 760 276, 805 276" fill="none" stroke="#facc15" stroke-width="2" class="flow-line" />
+  <text x="758" y="148" text-anchor="middle" class="edge-text" fill="#86efac" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">Dense</text>
+  <text x="758" y="284" text-anchor="middle" class="edge-text" fill="#fef08a" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">V &gt; 0</text>
+
+  <!-- ==================== ZONE 4: ADAPTIVE ESTIMATORS ==================== -->
+  <!-- Top Estimator Pill: Harmonic Mean -->
+  <g filter="url(#hand-drawn)">
+    <rect x="810" y="124" width="150" height="60" rx="14" fill="#4ade80" opacity="0.13" stroke="none" />
+    <path d="M 824 124 Q 885 122, 946 124 Q 960 124, 960 138 Q 962 154, 960 170 Q 960 184, 946 184 Q 885 186, 824 184 Q 810 184, 810 170 Q 808 154, 810 138 Q 810 124, 824 124 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="885" y="149" text-anchor="middle" fill="#86efac" class="node-title">Harmonic Mean</text>
+  <text x="885" y="170" text-anchor="middle" fill="#cbd5e1" class="node-sub">Neutralizes Flukes</text>
+
+  <!-- Bottom Estimator Pill: LinearCounting -->
+  <g filter="url(#hand-drawn)">
+    <rect x="810" y="246" width="150" height="60" rx="14" fill="#facc15" opacity="0.13" stroke="none" />
+    <path d="M 824 246 Q 885 244, 946 246 Q 960 246, 960 260 Q 962 276, 960 292 Q 960 306, 946 306 Q 885 308, 824 306 Q 810 306, 810 292 Q 808 276, 810 260 Q 810 246, 824 246 Z" fill="none" stroke="#facc15" stroke-width="1.8" />
+  </g>
+  <text x="885" y="271" text-anchor="middle" fill="#fef08a" class="node-title">LinearCounting</text>
+  <text x="885" y="292" text-anchor="middle" fill="#cbd5e1" class="node-sub">Empty Bins Rescue</text>
+
+  <!-- Output Arrows: Zone 4 -> Zone 5 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 960 154 Q 995 154, 1022 194" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 1013 189 L 1024 196 L 1020 183" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+    <path d="M 960 276 Q 995 276, 1022 236" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 1020 247 L 1024 234 L 1013 241" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 960 154 Q 995 154, 1022 194" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <path d="M 960 276 Q 995 276, 1022 236" fill="none" stroke="#facc15" stroke-width="2" class="flow-line" />
+
+  <!-- ==================== ZONE 5: UNIQUE COUNT OUTPUT CIRCLE ==================== -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="1090" cy="215" r="64" fill="#4ade80" class="pulse-node" stroke="none" />
+    <circle cx="1090" cy="215" r="64" fill="none" stroke="#4ade80" stroke-width="2.0" />
+    <circle cx="1090" cy="215" r="61" fill="none" stroke="#86efac" stroke-width="1.1" opacity="0.6" />
+  </g>
+  <text x="1090" y="206" text-anchor="middle" fill="#86efac" class="node-title">Unique Count</text>
+  <text x="1090" y="229" text-anchor="middle" fill="#f8fafc" class="code-font">~0.81% Error</text>
+</svg>

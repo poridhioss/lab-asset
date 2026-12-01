@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 390" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.9" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .header-title { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 700; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 18px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 15px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1120" height="390" fill="#121212" />
+  <rect x="12" y="12" width="1096" height="366" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># Adaptive Estimator: Outlier Shield vs Low Traffic</text>
+
+  <!-- ==================== LEFT HALF: HARMONIC MEAN ==================== -->
+  <text x="285" y="74" text-anchor="middle" fill="#86efac" class="header-title">Harmonic Shock Absorber</text>
+
+  <!-- Fluke Input Pill -->
+  <g filter="url(#hand-drawn)">
+    <rect x="42" y="106" width="144" height="56" rx="28" fill="#fb923c" opacity="0.13" stroke="none" />
+    <path d="M 70 106 Q 114 104, 158 106 Q 186 106, 186 134 Q 186 162, 158 162 Q 114 164, 70 162 Q 42 162, 42 134 Q 42 106, 70 106 Z" fill="none" stroke="#fb923c" stroke-width="1.8" />
+  </g>
+  <text x="114" y="130" text-anchor="middle" fill="#fdba74" class="node-title">Fluke #42</text>
+  <text x="114" y="150" text-anchor="middle" fill="#cbd5e1" class="code-font">rho = 28</text>
+
+  <!-- Broken Arithmetic Arrow -> Failed Mean Pill -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 190 134 L 296 134" fill="none" stroke="#f87171" stroke-width="1.5" stroke-dasharray="4 4" />
+    <path d="M 286 128 L 298 134 L 286 140" fill="none" stroke="#f87171" stroke-width="1.5" stroke-linecap="round" />
+  </g>
+  <text x="242" y="124" text-anchor="middle" fill="#fca5a5" class="code-font">2^28</text>
+
+  <g filter="url(#hand-drawn)">
+    <rect x="304" y="106" width="150" height="56" rx="28" fill="#f87171" opacity="0.12" stroke="none" />
+    <path d="M 332 106 Q 379 104, 426 106 Q 454 106, 454 134 Q 454 162, 426 162 Q 379 164, 332 162 Q 304 162, 304 134 Q 304 106, 332 106 Z" fill="none" stroke="#f87171" stroke-width="1.8" />
+    <!-- X Mark -->
+    <path d="M 322 126 L 336 140 M 336 126 L 322 140" fill="none" stroke="#fca5a5" stroke-width="1.9" stroke-linecap="round" />
+  </g>
+  <text x="394" y="130" text-anchor="middle" fill="#fca5a5" class="node-title">Mean: 268M</text>
+  <text x="394" y="150" text-anchor="middle" fill="#cbd5e1" class="node-sub">Skewed Estimate</text>
+
+  <!-- Safe Reciprocal Curve: Fluke #42 -> Harmonic Circle -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 164 156 Q 210 218, 278 242" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 268 244 L 280 243 L 272 233" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 164 156 Q 210 218, 278 242" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <text x="225" y="198" text-anchor="middle" class="edge-text" fill="#86efac" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">2^-28 ~ 0</text>
+
+  <!-- Normal Clerks Pill -->
+  <g filter="url(#hand-drawn)">
+    <rect x="42" y="236" width="144" height="56" rx="28" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <path d="M 70 236 Q 114 234, 158 236 Q 186 236, 186 264 Q 186 292, 158 292 Q 114 294, 70 292 Q 42 292, 42 264 Q 42 236, 70 236 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  </g>
+  <text x="114" y="260" text-anchor="middle" fill="#93c5fd" class="node-title">Normal Clerks</text>
+  <text x="114" y="280" text-anchor="middle" fill="#cbd5e1" class="code-font">rho ~ 8</text>
+
+  <!-- Normal Clerks -> Harmonic Circle -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 190 264 L 268 264" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 258 258 L 270 264 L 258 270" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 190 264 L 268 264" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+
+  <!-- Harmonic Sum Circle -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="322" cy="264" r="52" fill="#4ade80" opacity="0.14" stroke="none" />
+    <circle cx="322" cy="264" r="52" fill="none" stroke="#4ade80" stroke-width="1.9" />
+  </g>
+  <text x="322" y="256" text-anchor="middle" fill="#86efac" class="node-title">Reciprocal</text>
+  <text x="322" y="277" text-anchor="middle" fill="#f8fafc" class="code-font">alpha*m^2*Z</text>
+
+  <!-- Arrow -> Stable Pill -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 378 264 L 418 264" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 408 258 L 420 264 L 408 270" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 378 264 L 418 264" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Stable Output Pill -->
+  <g filter="url(#hand-drawn)">
+    <rect x="424" y="236" width="122" height="56" rx="28" fill="#4ade80" opacity="0.13" stroke="none" />
+    <path d="M 452 236 Q 485 234, 518 236 Q 546 236, 546 264 Q 546 292, 518 292 Q 485 294, 452 292 Q 424 292, 424 264 Q 424 236, 452 236 Z" fill="none" stroke="#4ade80" stroke-width="1.9" />
+  </g>
+  <text x="485" y="260" text-anchor="middle" fill="#86efac" class="node-title">Calm Total</text>
+  <text x="485" y="280" text-anchor="middle" fill="#cbd5e1" class="node-sub">Shielded</text>
+
+  <!-- Center Vertical Divider -->
+  <line x1="572" y1="68" x2="572" y2="342" stroke="#262626" stroke-width="1.4" stroke-dasharray="6 6" />
+
+  <!-- ==================== RIGHT HALF: LINEARCOUNTING ==================== -->
+  <text x="840" y="74" text-anchor="middle" fill="#fef08a" class="header-title">Low-Traffic Safety Net</text>
+
+  <!-- Sparse Array Strip -->
+  <g filter="url(#hand-drawn)">
+    <rect x="615" y="106" width="245" height="56" rx="10" fill="#1e293b" opacity="0.28" stroke="none" />
+    <path d="M 625 106 Q 737 104, 850 106 Q 860 106, 860 116 L 860 152 Q 860 162, 850 162 Q 737 164, 625 162 Q 615 162, 615 152 L 615 116 Q 615 106, 625 106 Z" fill="none" stroke="#94a3b8" stroke-width="1.8" />
+    <!-- Mini Visual Slots (Mostly Empty) -->
+    <circle cx="645" cy="146" r="3" fill="#4ade80" />
+    <circle cx="665" cy="146" r="3" fill="#334155" />
+    <circle cx="685" cy="146" r="3" fill="#334155" />
+    <circle cx="705" cy="146" r="3" fill="#334155" />
+    <circle cx="725" cy="146" r="3" fill="#4ade80" />
+    <circle cx="745" cy="146" r="3" fill="#334155" />
+    <circle cx="765" cy="146" r="3" fill="#334155" />
+    <circle cx="785" cy="146" r="3" fill="#334155" />
+    <circle cx="805" cy="146" r="3" fill="#334155" />
+    <circle cx="825" cy="146" r="3" fill="#334155" />
+  </g>
+  <text x="737" y="128" text-anchor="middle" fill="#e2e8f0" class="node-title">Sparse Buffer (16,334 Zeros)</text>
+
+  <!-- Down Arrow -> Coupon Bin -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 737 166 L 737 224" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 731 214 L 737 226 L 743 214" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 737 166 L 737 224" fill="none" stroke="#facc15" stroke-width="2" class="flow-line" />
+  <text x="737" y="196" text-anchor="middle" class="edge-text" fill="#fef08a" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">E &lt;= 2.5m</text>
+
+  <!-- Open Bin Bucket -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 652 232 L 822 232 L 806 296 Q 737 306, 668 296 Z" fill="#facc15" opacity="0.13" stroke="none" />
+    <path d="M 652 232 L 822 232 L 806 296 Q 737 306, 668 296 Z" fill="none" stroke="#facc15" stroke-width="1.9" />
+  </g>
+  <text x="737" y="256" text-anchor="middle" fill="#fef08a" class="node-title">LinearCounting</text>
+  <text x="737" y="278" text-anchor="middle" fill="#f8fafc" class="code-font">m * ln(m / V)</text>
+
+  <!-- Arrow Right -> Output Circle -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 824 264 L 928 264" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 918 258 L 930 264 L 918 270" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 824 264 L 928 264" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Small Range Exact Output Circle -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="988" cy="264" r="52" fill="#4ade80" opacity="0.14" stroke="none" />
+    <circle cx="988" cy="264" r="52" fill="none" stroke="#4ade80" stroke-width="1.9" />
+  </g>
+  <text x="988" y="257" text-anchor="middle" fill="#86efac" class="node-title">Exact: 50</text>
+  <text x="988" y="278" text-anchor="middle" fill="#cbd5e1" class="code-font">&lt; 1% Error</text>
+</svg>
