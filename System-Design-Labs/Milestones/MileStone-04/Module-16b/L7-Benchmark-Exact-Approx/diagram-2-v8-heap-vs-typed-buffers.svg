@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .header-title { font-family: 'Caveat', cursive; font-size: 20px; font-weight: 700; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 18px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 14px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 14px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.12; }
+        50% { opacity: 0.25; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+      .pulse-node {
+        animation: pulse-glow 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="450" fill="#121212" />
+  <rect x="12" y="12" width="1176" height="426" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># V8 Boxed Heap vs Typed Buffers</text>
+
+  <!-- ==================== LEFT PANEL: TRACK 1 LINEAR HEAP ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="40" y="68" width="465" height="352" rx="18" fill="#fb923c" opacity="0.06" stroke="none" />
+    <path d="M 58 68 Q 272 66, 487 68 Q 505 68, 505 86 Q 507 244, 505 402 Q 505 420, 487 420 Q 272 422, 58 420 Q 40 420, 40 402 Q 38 244, 40 86 Q 40 68, 58 68 Z" fill="none" stroke="#fb923c" stroke-width="1.7" stroke-dasharray="6 4" />
+  </g>
+  <text x="64" y="100" fill="#fdba74" class="header-title">Track 1: V8 Heap</text>
+  <text x="480" y="100" text-anchor="end" fill="#94a3b8" class="code-font">O(U + V)</text>
+
+  <!-- Hexagon Map + Set Root -->
+  <g filter="url(#hand-drawn)">
+    <polygon points="84,174 176,174 198,218 176,262 84,262 62,218" fill="#fb923c" opacity="0.14" stroke="none" />
+    <path d="M 84 174 L 176 174 L 198 218 L 176 262 L 84 262 L 62 218 Z" fill="none" stroke="#fb923c" stroke-width="1.8" />
+  </g>
+  <text x="130" y="212" text-anchor="middle" fill="#fdba74" class="node-title">Map + Set</text>
+  <text x="130" y="234" text-anchor="middle" fill="#cbd5e1" class="node-sub">Dynamic Keys</text>
+
+  <!-- 3 Scattered Pointer Target Circles -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="412" cy="142" r="30" fill="#f87171" opacity="0.13" stroke="none" />
+    <circle cx="412" cy="142" r="30" fill="none" stroke="#f87171" stroke-width="1.7" />
+    <circle cx="428" cy="222" r="30" fill="#f87171" opacity="0.13" stroke="none" />
+    <circle cx="428" cy="222" r="30" fill="none" stroke="#f87171" stroke-width="1.7" />
+    <circle cx="402" cy="300" r="30" fill="#f87171" opacity="0.13" stroke="none" />
+    <circle cx="402" cy="300" r="30" fill="none" stroke="#f87171" stroke-width="1.7" />
+  </g>
+  <text x="412" y="139" text-anchor="middle" fill="#fca5a5" class="node-sub">14,947</text>
+  <text x="412" y="155" text-anchor="middle" fill="#cbd5e1" class="code-font">URLs</text>
+  <text x="428" y="219" text-anchor="middle" fill="#fca5a5" class="node-sub">222,734</text>
+  <text x="428" y="235" text-anchor="middle" fill="#cbd5e1" class="code-font">IPs</text>
+  <text x="402" y="297" text-anchor="middle" fill="#fca5a5" class="node-sub">Hash</text>
+  <text x="402" y="313" text-anchor="middle" fill="#cbd5e1" class="code-font">Buckets</text>
+
+  <!-- Pointer Hop Curves -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 196 202 Q 285 142, 378 144" fill="none" stroke="#f87171" stroke-width="1.6" stroke-dasharray="5 4" />
+    <path d="M 200 218 Q 296 218, 394 222" fill="none" stroke="#f87171" stroke-width="1.6" stroke-dasharray="5 4" />
+    <path d="M 194 236 Q 280 302, 368 298" fill="none" stroke="#f87171" stroke-width="1.6" stroke-dasharray="5 4" />
+  </g>
+  <text x="290" y="198" text-anchor="middle" class="edge-text" fill="#fca5a5" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">Pointer Hops</text>
+
+  <!-- Bottom Track 1 Summary Pill + Analog Clock -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="92" cy="374" r="18" fill="none" stroke="#fdba74" stroke-width="1.6" />
+    <line x1="92" y1="358" x2="92" y2="362" stroke="#fdba74" stroke-width="1.2" />
+    <line x1="92" y1="386" x2="92" y2="390" stroke="#fdba74" stroke-width="1.2" />
+    <line x1="92" y1="374" x2="92" y2="365" stroke="#fdba74" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="92" y1="374" x2="100" y2="378" stroke="#fdba74" stroke-width="1.5" stroke-linecap="round" />
+
+    <rect x="128" y="348" width="346" height="52" rx="26" fill="#fb923c" opacity="0.14" stroke="none" />
+    <path d="M 154 348 Q 301 346, 448 348 Q 474 348, 474 374 Q 474 400, 448 400 Q 301 402, 154 400 Q 128 400, 128 374 Q 128 348, 154 348 Z" fill="none" stroke="#fb923c" stroke-width="1.7" />
+  </g>
+  <text x="301" y="370" text-anchor="middle" fill="#fdba74" class="node-title">18.36 MB Retained</text>
+  <text x="301" y="390" text-anchor="middle" fill="#cbd5e1" class="code-font">1,875 ms (GC Pauses)</text>
+
+  <!-- ==================== CENTER RATIO CIRCLE ==================== -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="590" cy="244" r="54" fill="#4ade80" opacity="0.13" stroke="none" />
+    <circle cx="590" cy="244" r="54" fill="none" stroke="#4ade80" stroke-width="1.9" />
+    <circle cx="590" cy="244" r="51" fill="none" stroke="#4ade80" stroke-width="1.0" opacity="0.6" />
+  </g>
+  <text x="590" y="238" text-anchor="middle" fill="#86efac" class="node-title">272x RAM</text>
+  <text x="590" y="260" text-anchor="middle" fill="#cbd5e1" class="node-sub">Saved</text>
+
+  <!-- ==================== RIGHT PANEL: TRACK 2 CONTIGUOUS BUFFERS ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="675" y="68" width="485" height="352" rx="18" fill="#4ade80" opacity="0.06" stroke="none" />
+    <path d="M 693 68 Q 917 66, 1142 68 Q 1160 68, 1160 86 Q 1162 244, 1160 402 Q 1160 420, 1142 420 Q 917 422, 693 420 Q 675 420, 675 402 Q 673 244, 675 86 Q 675 68, 693 68 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="700" y="100" fill="#86efac" class="header-title">Track 2: Contiguous Typed Arrays</text>
+  <text x="1136" y="100" text-anchor="end" fill="#4ade80" class="code-font">O(1)</text>
+
+  <!-- 3D Buffer Cylinder 1: CountMin -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 716 134 A 200 15 0 0 1 1116 134 L 1116 196 A 200 15 0 0 1 716 196 Z" fill="#38bdf8" opacity="0.12" stroke="none" />
+    <ellipse cx="916" cy="134" rx="200" ry="15" fill="#16212c" stroke="#38bdf8" stroke-width="1.7" />
+    <path d="M 716 134 L 716 196 Q 916 214, 1116 196 L 1116 134" fill="none" stroke="#38bdf8" stroke-width="1.7" />
+    <line x1="776" y1="147" x2="776" y2="201" stroke="#38bdf8" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.6" />
+    <line x1="1056" y1="147" x2="1056" y2="201" stroke="#38bdf8" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.6" />
+  </g>
+  <text x="916" y="168" text-anchor="middle" fill="#7dd3fc" class="node-title">CountMin Matrix</text>
+  <text x="916" y="190" text-anchor="middle" fill="#f8fafc" class="code-font">Uint32Array (53.11 KB)</text>
+
+  <!-- 3D Buffer Cylinder 2: HyperLogLog -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 716 240 A 200 15 0 0 1 1116 240 L 1116 302 A 200 15 0 0 1 716 302 Z" fill="#4ade80" class="pulse-node" stroke="none" />
+    <ellipse cx="916" cy="240" rx="200" ry="15" fill="#13251b" stroke="#4ade80" stroke-width="1.7" />
+    <path d="M 716 240 L 716 302 Q 916 320, 1116 302 L 1116 240" fill="none" stroke="#4ade80" stroke-width="1.7" />
+    <line x1="776" y1="253" x2="776" y2="307" stroke="#4ade80" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.6" />
+    <line x1="1056" y1="253" x2="1056" y2="307" stroke="#4ade80" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.6" />
+  </g>
+  <text x="916" y="274" text-anchor="middle" fill="#86efac" class="node-title">HyperLogLog Registers</text>
+  <text x="916" y="296" text-anchor="middle" fill="#f8fafc" class="code-font">Uint8Array (16.00 KB)</text>
+
+  <!-- Bottom Track 2 Silicon Chip + Analog Clock -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="728" cy="374" r="18" fill="none" stroke="#4ade80" stroke-width="1.6" />
+    <line x1="728" y1="358" x2="728" y2="362" stroke="#4ade80" stroke-width="1.2" />
+    <line x1="728" y1="386" x2="728" y2="390" stroke="#4ade80" stroke-width="1.2" />
+    <line x1="728" y1="374" x2="728" y2="364" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="728" y1="374" x2="736" y2="372" stroke="#4ade80" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Silicon Chip Pins -->
+    <line x1="840" y1="336" x2="840" y2="348" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="940" y1="336" x2="940" y2="348" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="1040" y1="336" x2="1040" y2="348" stroke="#4ade80" stroke-width="1.8" />
+
+    <rect x="766" y="348" width="352" height="52" rx="14" fill="#4ade80" opacity="0.14" stroke="none" />
+    <path d="M 780 348 Q 942 346, 1104 348 Q 1118 348, 1118 362 Q 1120 374, 1118 386 Q 1118 400, 1104 400 Q 942 402, 780 400 Q 766 400, 766 386 Q 764 374, 766 362 Q 766 348, 780 348 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="942" y="370" text-anchor="middle" fill="#86efac" class="node-title">69.11 KB Fixed</text>
+  <text x="942" y="390" text-anchor="middle" fill="#cbd5e1" class="code-font">1,529 ms (345 ms Faster)</text>
+</svg>

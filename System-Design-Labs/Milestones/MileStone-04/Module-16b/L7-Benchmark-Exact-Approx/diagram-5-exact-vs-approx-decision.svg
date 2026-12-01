@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 19px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 15px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 15px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.12; }
+        50% { opacity: 0.25; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+      .pulse-node {
+        animation: pulse-glow 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="450" fill="#121212" />
+  <rect x="12" y="12" width="1176" height="426" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># Exact Ledgers vs Sketch Telemetry</text>
+
+  <!-- ==================== ZONE 1: INGRESS CIRCLE (SMARTPHONE ICON) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="118" cy="230" r="66" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <circle cx="118" cy="230" r="66" fill="none" stroke="#60a5fa" stroke-width="1.9" />
+    <circle cx="118" cy="230" r="63" fill="none" stroke="#60a5fa" stroke-width="1.0" opacity="0.6" />
+    <!-- Mini Smartphone -->
+    <rect x="110" y="182" width="16" height="28" rx="3" fill="none" stroke="#93c5fd" stroke-width="1.5" />
+    <circle cx="118" cy="205" r="1.2" fill="#93c5fd" />
+  </g>
+  <text x="118" y="232" text-anchor="middle" fill="#93c5fd" class="node-title">Live Flood</text>
+  <text x="118" y="254" text-anchor="middle" fill="#cbd5e1" class="code-font">500k+ Clicks</text>
+
+  <!-- Arrow 1 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 186 230 L 246 230" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 236 224 L 248 230 L 236 236" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 186 230 L 246 230" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+
+  <!-- ==================== ZONE 2: EVENT ROUTER HEXAGON CHIP ==================== -->
+  <g filter="url(#hand-drawn)">
+    <line x1="306" y1="170" x2="306" y2="178" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="334" y1="170" x2="334" y2="178" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="362" y1="170" x2="362" y2="178" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="306" y1="282" x2="306" y2="290" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="334" y1="282" x2="334" y2="290" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="362" y1="282" x2="362" y2="290" stroke="#38bdf8" stroke-width="1.8" />
+
+    <polygon points="274,178 394,178 416,230 394,282 274,282 252,230" fill="#38bdf8" opacity="0.13" stroke="none" />
+    <path d="M 274 178 Q 334 176, 394 178 L 416 230 L 394 282 Q 334 284, 274 282 L 252 230 Z" fill="none" stroke="#38bdf8" stroke-width="1.9" />
+  </g>
+  <text x="334" y="224" text-anchor="middle" fill="#7dd3fc" class="node-title">Dual Ingress</text>
+  <text x="334" y="246" text-anchor="middle" fill="#cbd5e1" class="node-sub">Split Pipeline</text>
+
+  <!-- ==================== FORK BRANCHES ==================== -->
+  <!-- Top Branch -> Exact Tier -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 408 198 Q 466 122, 550 122" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 540 116 L 552 122 L 540 128" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 408 198 Q 466 122, 550 122" fill="none" stroke="#fb923c" stroke-width="2" class="flow-line" />
+  <text x="466" y="138" text-anchor="middle" class="edge-text" fill="#fdba74" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">0% Drift Allowed</text>
+
+  <!-- Bottom Branch -> Telemetry Tier -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 408 262 Q 466 338, 550 338" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 540 332 L 552 338 L 540 344" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 408 262 Q 466 338, 550 338" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <text x="466" y="330" text-anchor="middle" class="edge-text" fill="#86efac" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">~1% Drift Safe</text>
+
+  <!-- ==================== TOP TIER: EXACT FINANCIAL LEDGERS ==================== -->
+  <!-- Contract Document Pill -->
+  <g filter="url(#hand-drawn)">
+    <rect x="556" y="84" width="234" height="76" rx="38" fill="#fb923c" opacity="0.13" stroke="none" />
+    <path d="M 594 84 Q 673 82, 752 84 Q 790 84, 790 122 Q 790 160, 752 160 Q 673 162, 594 160 Q 556 160, 556 122 Q 556 84, 594 84 Z" fill="none" stroke="#fb923c" stroke-width="1.8" />
+    <!-- Lock Glyph -->
+    <rect x="580" y="118" width="16" height="14" rx="2" fill="none" stroke="#fdba74" stroke-width="1.5" />
+    <path d="M 584 118 L 584 113 A 4 4 0 0 1 592 113 L 592 118" fill="none" stroke="#fdba74" stroke-width="1.5" />
+  </g>
+  <text x="692" y="116" text-anchor="middle" fill="#fdba74" class="node-title">Billing Ledger</text>
+  <text x="692" y="138" text-anchor="middle" fill="#cbd5e1" class="node-sub">Invoices &amp; Quotas</text>
+
+  <!-- Arrow Top -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 792 122 L 870 122" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 860 116 L 872 122 L 860 128" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 792 122 L 870 122" fill="none" stroke="#fb923c" stroke-width="2" class="flow-line" />
+
+  <!-- 3D SQL Database Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 876 78 A 140 15 0 0 1 1156 78 L 1156 160 A 140 15 0 0 1 876 160 Z" fill="#fb923c" opacity="0.12" stroke="none" />
+    <ellipse cx="1016" cy="78" rx="140" ry="15" fill="#231914" stroke="#fb923c" stroke-width="1.8" />
+    <path d="M 876 78 L 876 160 Q 1016 178, 1156 160 L 1156 78" fill="none" stroke="#fb923c" stroke-width="1.8" />
+    <path d="M 876 126 Q 1016 142, 1156 126" fill="none" stroke="#fb923c" stroke-width="1.2" stroke-dasharray="5 4" />
+  </g>
+  <text x="1016" y="112" text-anchor="middle" fill="#fdba74" class="node-title">Kafka + Exact SQL</text>
+  <text x="1016" y="152" text-anchor="middle" fill="#f8fafc" class="code-font">100% Auditable Truth</text>
+
+  <!-- ==================== BOTTOM TIER: APPROXIMATE TELEMETRY ==================== -->
+  <!-- Local Sketch Chip -->
+  <g filter="url(#hand-drawn)">
+    <rect x="556" y="300" width="166" height="76" rx="16" fill="#4ade80" opacity="0.13" stroke="none" />
+    <path d="M 572 300 Q 639 298, 706 300 Q 722 300, 722 316 Q 724 338, 722 360 Q 722 376, 706 376 Q 639 378, 572 376 Q 556 376, 556 360 Q 554 338, 556 316 Q 556 300, 572 300 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="639" y="332" text-anchor="middle" fill="#86efac" class="node-title">Local Sketches</text>
+  <text x="639" y="354" text-anchor="middle" fill="#f8fafc" class="code-font">69.11 KB Fixed</text>
+
+  <!-- Arrow Bottom 1 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 724 338 L 774 338" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 764 332 L 776 338 L 764 344" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 724 338 L 774 338" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Cloud Redis 3D Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 780 300 A 84 14 0 0 1 948 300 L 948 370 A 84 14 0 0 1 780 370 Z" fill="#4ade80" class="pulse-node" stroke="none" />
+    <ellipse cx="864" cy="300" rx="84" ry="14" fill="#13251b" stroke="#4ade80" stroke-width="1.8" />
+    <path d="M 780 300 L 780 370 Q 864 388, 948 370 L 948 300" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="864" y="334" text-anchor="middle" fill="#86efac" class="node-title">Redis PFADD</text>
+  <text x="864" y="358" text-anchor="middle" fill="#f8fafc" class="code-font">14.07 KB</text>
+
+  <!-- Arrow Bottom 2 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 950 338 L 998 338" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 988 332 L 1000 338 L 988 344" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 950 338 L 998 338" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Browser Window Card (Live Dashboards) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="1004" y="300" width="154" height="76" rx="14" fill="#38bdf8" opacity="0.13" stroke="none" />
+    <path d="M 1018 300 Q 1081 298, 1144 300 Q 1158 300, 1158 314 Q 1160 338, 1158 362 Q 1158 376, 1144 376 Q 1081 378, 1018 376 Q 1004 376, 1004 362 Q 1002 338, 1004 314 Q 1004 300, 1018 300 Z" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="1004" y1="320" x2="1158" y2="320" stroke="#38bdf8" stroke-width="1.2" />
+    <circle cx="1016" cy="310" r="2" fill="#f87171" />
+    <circle cx="1024" cy="310" r="2" fill="#facc15" />
+    <circle cx="1032" cy="310" r="2" fill="#4ade80" />
+  </g>
+  <text x="1081" y="344" text-anchor="middle" fill="#7dd3fc" class="node-title">Dashboards</text>
+  <text x="1081" y="365" text-anchor="middle" fill="#cbd5e1" class="node-sub">Top-K + Alerts</text>
+</svg>

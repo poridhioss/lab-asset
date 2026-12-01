@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 19px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 15px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 15px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.12; }
+        50% { opacity: 0.25; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+      .pulse-node {
+        animation: pulse-glow 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="420" fill="#121212" />
+  <rect x="12" y="12" width="1176" height="396" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># Frequency Counting vs Unique Reach</text>
+
+  <!-- ==================== INGRESS CIRCLE: SINGLE CRAWLER ==================== -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="132" cy="218" r="70" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <circle cx="132" cy="218" r="70" fill="none" stroke="#60a5fa" stroke-width="1.9" />
+    <circle cx="132" cy="218" r="67" fill="none" stroke="#60a5fa" stroke-width="1.1" opacity="0.6" />
+    <!-- Bot Loop Glyph -->
+    <path d="M 122 176 Q 132 164, 142 176 Q 132 188, 122 176 Z" fill="none" stroke="#fdba74" stroke-width="1.5" />
+    <path d="M 139 171 L 143 176 L 138 179" fill="none" stroke="#fdba74" stroke-width="1.3" />
+  </g>
+  <text x="132" y="210" text-anchor="middle" fill="#93c5fd" class="node-title">1 Bot Stream</text>
+  <text x="132" y="232" text-anchor="middle" fill="#cbd5e1" class="code-font">50k x /feed</text>
+  <text x="132" y="253" text-anchor="middle" fill="#fef08a" class="node-sub">Same Visitor IP</text>
+
+  <!-- ==================== SPLIT FORK ARROWS ==================== -->
+  <!-- Upper Curve: Frequency Path -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 198 188 Q 272 118, 358 118" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 348 112 L 360 118 L 348 124" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 198 188 Q 272 118, 358 118" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <text x="272" y="128" text-anchor="middle" class="edge-text" fill="#93c5fd" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">Count URL Hits</text>
+
+  <!-- Lower Curve: Cardinality Path -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 198 248 Q 272 318, 358 318" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 348 312 L 360 318 L 348 324" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 198 248 Q 272 318, 358 318" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <text x="272" y="310" text-anchor="middle" class="edge-text" fill="#86efac" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">Dedupe Unique IP</text>
+
+  <!-- ==================== TOP PATH: ADDITIVE CMS + MIN-HEAP ==================== -->
+  <!-- Hexagon Chip -->
+  <g filter="url(#hand-drawn)">
+    <line x1="435" y1="68" x2="435" y2="76" stroke="#60a5fa" stroke-width="1.8" />
+    <line x1="470" y1="68" x2="470" y2="76" stroke="#60a5fa" stroke-width="1.8" />
+    <line x1="505" y1="68" x2="505" y2="76" stroke="#60a5fa" stroke-width="1.8" />
+    <line x1="435" y1="160" x2="435" y2="168" stroke="#60a5fa" stroke-width="1.8" />
+    <line x1="470" y1="160" x2="470" y2="168" stroke="#60a5fa" stroke-width="1.8" />
+    <line x1="505" y1="160" x2="505" y2="168" stroke="#60a5fa" stroke-width="1.8" />
+
+    <polygon points="384,76 556,76 580,118 556,160 384,160 360,118" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <path d="M 384 76 Q 470 74, 556 76 L 580 118 L 556 160 Q 470 162, 384 160 L 360 118 Z" fill="none" stroke="#60a5fa" stroke-width="1.9" />
+  </g>
+  <text x="470" y="110" text-anchor="middle" fill="#93c5fd" class="node-title">CountMin + Heap</text>
+  <text x="470" y="132" text-anchor="middle" fill="#cbd5e1" class="code-font">53.11 KB Matrix</text>
+
+  <!-- Arrow Top -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 584 118 L 700 118" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 690 112 L 702 118 L 690 124" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 584 118 L 700 118" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+  <text x="642" y="106" text-anchor="middle" class="code-font" fill="#93c5fd" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">+1 / event</text>
+
+  <!-- Top Result Capsule -->
+  <g filter="url(#hand-drawn)">
+    <rect x="706" y="80" width="244" height="76" rx="38" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <path d="M 744 80 Q 828 78, 912 80 Q 950 80, 950 118 Q 950 156, 912 156 Q 828 158, 744 156 Q 706 156, 706 118 Q 706 80, 744 80 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+    <!-- Bar Chart Glyph -->
+    <rect x="730" y="120" width="5" height="12" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+    <rect x="739" y="112" width="5" height="20" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+    <rect x="748" y="103" width="5" height="29" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+  </g>
+  <text x="844" y="112" text-anchor="middle" fill="#93c5fd" class="node-title">Rank 1: 50,000</text>
+  <text x="844" y="135" text-anchor="middle" fill="#cbd5e1" class="node-sub">Total URL Hits</text>
+
+  <!-- ==================== BOTTOM PATH: IDEMPOTENT HYPERLOGLOG ==================== -->
+  <!-- 3D Platter Register Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 362 276 A 108 14 0 0 1 578 276 L 578 360 A 108 14 0 0 1 362 360 Z" fill="#4ade80" opacity="0.13" stroke="none" />
+    <ellipse cx="470" cy="276" rx="108" ry="14" fill="#13251b" stroke="#4ade80" stroke-width="1.9" />
+    <path d="M 362 276 L 362 360 Q 470 378, 578 360 L 578 276" fill="none" stroke="#4ade80" stroke-width="1.9" />
+    <path d="M 362 324 Q 470 338, 578 324" fill="none" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="5 4" />
+  </g>
+  <text x="470" y="310" text-anchor="middle" fill="#86efac" class="node-title">HyperLogLog(14)</text>
+  <text x="470" y="350" text-anchor="middle" fill="#cbd5e1" class="code-font">16.00 KB Array</text>
+
+  <!-- Arrow Bottom -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 584 318 L 700 318" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 690 312 L 702 318 L 690 324" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 584 318 L 700 318" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <text x="642" y="306" text-anchor="middle" class="code-font" fill="#86efac" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">max(M[j], rho)</text>
+
+  <!-- Bottom Result Pulsing Capsule -->
+  <g filter="url(#hand-drawn)">
+    <rect x="706" y="280" width="244" height="76" rx="38" fill="#4ade80" class="pulse-node" stroke="none" />
+    <path d="M 744 280 Q 828 278, 912 280 Q 950 280, 950 318 Q 950 356, 912 356 Q 828 358, 744 356 Q 706 356, 706 318 Q 706 280, 744 280 Z" fill="none" stroke="#4ade80" stroke-width="1.9" />
+    <!-- Lock / Idempotent Icon -->
+    <rect x="731" y="314" width="16" height="14" rx="2" fill="none" stroke="#86efac" stroke-width="1.5" />
+    <path d="M 735 314 L 735 309 A 4 4 0 0 1 743 309 L 743 314" fill="none" stroke="#86efac" stroke-width="1.5" />
+  </g>
+  <text x="844" y="312" text-anchor="middle" fill="#86efac" class="node-title">Reach: 1 Visitor</text>
+  <text x="844" y="335" text-anchor="middle" fill="#cbd5e1" class="node-sub">49,999 Ignored</text>
+
+  <!-- ==================== RIGHT SYNTHESIS CIRCLE ==================== -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 952 118 Q 1020 118, 1068 164" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4" />
+    <path d="M 952 318 Q 1020 318, 1068 272" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4" />
+    <circle cx="1090" cy="218" r="64" fill="#94a3b8" opacity="0.1" stroke="none" />
+    <circle cx="1090" cy="218" r="64" fill="none" stroke="#94a3b8" stroke-width="1.7" stroke-dasharray="5 4" />
+  </g>
+  <text x="1090" y="212" text-anchor="middle" fill="#f8fafc" class="node-title">2 Questions</text>
+  <text x="1090" y="234" text-anchor="middle" fill="#94a3b8" class="node-sub">Same Stream</text>
+</svg>

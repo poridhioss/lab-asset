@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 19px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 15px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 15px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.12; }
+        50% { opacity: 0.25; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+      .pulse-node {
+        animation: pulse-glow 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="440" fill="#121212" />
+  <rect x="12" y="12" width="1176" height="416" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># 3-Way Streaming Analytics Pipeline</text>
+
+  <!-- ==================== ZONE 1: NDJSON STREAM INGRESS (CAPSULE) ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="34" y="192" width="184" height="76" rx="38" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <path d="M 72 192 Q 126 190, 180 192 Q 218 192, 218 230 Q 218 268, 180 268 Q 126 270, 72 268 Q 34 268, 34 230 Q 34 192, 72 192 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+    <path d="M 74 194 Q 126 192, 178 194 Q 215 194, 215 230 Q 215 266, 178 266 Q 126 268, 74 266 Q 37 266, 37 230 Q 37 194, 74 194 Z" fill="none" stroke="#60a5fa" stroke-width="1.1" opacity="0.6" />
+    <!-- NDJSON Log Sheet Icon -->
+    <path d="M 52 213 L 66 213 L 71 218 L 71 247 L 52 247 Z" fill="none" stroke="#93c5fd" stroke-width="1.5" />
+    <line x1="56" y1="224" x2="67" y2="224" stroke="#93c5fd" stroke-width="1.2" />
+    <line x1="56" y1="231" x2="67" y2="231" stroke="#93c5fd" stroke-width="1.2" />
+    <line x1="56" y1="238" x2="64" y2="238" stroke="#93c5fd" stroke-width="1.2" />
+  </g>
+  <text x="142" y="224" text-anchor="middle" fill="#93c5fd" class="node-title">500k NDJSON</text>
+  <text x="142" y="247" text-anchor="middle" fill="#cbd5e1" class="code-font">42.64 MB Log</text>
+
+  <!-- Arrow: Ingress -> LogStreamer -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 220 230 L 274 230" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 264 224 L 276 230 L 264 236" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 220 230 L 274 230" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+
+  <!-- ==================== ZONE 2: LOGSTREAMER HEXAGON CHIP ==================== -->
+  <g filter="url(#hand-drawn)">
+    <!-- Pin Legs -->
+    <line x1="322" y1="168" x2="322" y2="176" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="348" y1="168" x2="348" y2="176" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="374" y1="168" x2="374" y2="176" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="322" y1="284" x2="322" y2="292" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="348" y1="284" x2="348" y2="292" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="374" y1="284" x2="374" y2="292" stroke="#38bdf8" stroke-width="1.8" />
+
+    <polygon points="300,176 396,176 418,230 396,284 300,284 278,230" fill="#38bdf8" opacity="0.13" stroke="none" />
+    <path d="M 300 176 Q 348 174, 396 176 L 418 230 L 396 284 Q 348 286, 300 284 L 278 230 Z" fill="none" stroke="#38bdf8" stroke-width="1.9" />
+    <path d="M 302 178 Q 348 176, 394 178 L 416 230 L 394 282 Q 348 284, 302 282 L 280 230 Z" fill="none" stroke="#38bdf8" stroke-width="1.1" opacity="0.65" />
+  </g>
+  <text x="348" y="223" text-anchor="middle" fill="#7dd3fc" class="node-title">LogStreamer</text>
+  <text x="348" y="246" text-anchor="middle" fill="#cbd5e1" class="node-sub">64 KB Chunks</text>
+
+  <!-- ==================== FAN-OUT TO 3 TRACKS ==================== -->
+  <!-- Branch 1 -> Track 1 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 408 198 Q 454 112, 514 112" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 504 106 L 516 112 L 504 118" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 408 198 Q 454 112, 514 112" fill="none" stroke="#fb923c" stroke-width="2" class="flow-line" />
+  <text x="444" y="138" text-anchor="middle" class="edge-text" fill="#fdba74" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">Linear O(N)</text>
+
+  <!-- Branch 2 -> Track 2 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 420 230 L 534 230" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 524 224 L 536 230 L 524 236" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 420 230 L 534 230" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Branch 3 -> Track 3 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 408 262 Q 454 348, 514 348" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 504 342 L 516 348 L 504 354" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 408 262 Q 454 348, 514 348" fill="none" stroke="#38bdf8" stroke-width="2" class="flow-line" />
+  <text x="444" y="328" text-anchor="middle" class="edge-text" fill="#7dd3fc" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">100 Batches</text>
+
+  <!-- ==================== ZONE 3: THE 3 ARCHITECTURES ==================== -->
+  <!-- Track 1: Dashed Amber Pill (Naive Exact Baseline) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="520" y="76" width="248" height="72" rx="36" fill="#fb923c" opacity="0.12" stroke="none" />
+    <path d="M 556 76 Q 644 74, 732 76 Q 768 76, 768 112 Q 768 148, 732 148 Q 644 150, 556 148 Q 520 148, 520 112 Q 520 76, 556 76 Z" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-dasharray="6 4" />
+    <!-- Boxed Heap Scatter Glyph -->
+    <circle cx="548" cy="103" r="4" fill="none" stroke="#fdba74" stroke-width="1.4" />
+    <circle cx="566" cy="121" r="4" fill="none" stroke="#fdba74" stroke-width="1.4" />
+    <line x1="551" y1="106" x2="563" y2="118" stroke="#fdba74" stroke-width="1.3" />
+  </g>
+  <text x="660" y="106" text-anchor="middle" fill="#fdba74" class="node-title">Track 1: Exact</text>
+  <text x="660" y="128" text-anchor="middle" fill="#cbd5e1" class="code-font">18.36 MB Heap</text>
+
+  <!-- Track 2: Emerald Silicon Pin Chip (Local Sketches) -->
+  <g filter="url(#hand-drawn)">
+    <line x1="585" y1="180" x2="585" y2="188" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="625" y1="180" x2="625" y2="188" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="665" y1="180" x2="665" y2="188" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="705" y1="180" x2="705" y2="188" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="585" y1="272" x2="585" y2="280" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="625" y1="272" x2="625" y2="280" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="665" y1="272" x2="665" y2="280" stroke="#4ade80" stroke-width="1.8" />
+    <line x1="705" y1="272" x2="705" y2="280" stroke="#4ade80" stroke-width="1.8" />
+
+    <rect x="540" y="188" width="212" height="84" rx="16" fill="#4ade80" opacity="0.14" stroke="none" />
+    <path d="M 556 188 Q 646 186, 736 188 Q 752 188, 752 204 Q 754 230, 752 256 Q 752 272, 736 272 Q 646 274, 556 272 Q 540 272, 540 256 Q 538 230, 540 204 Q 540 188, 556 188 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+    <path d="M 558 190 Q 646 188, 734 190 Q 750 190, 750 204 Q 751 230, 750 256 Q 750 270, 734 270 Q 646 272, 558 270 Q 542 270, 542 256 Q 541 230, 542 204 Q 542 190, 558 190 Z" fill="none" stroke="#4ade80" stroke-width="1.1" opacity="0.65" />
+    <!-- Tiny Array Grid Icon -->
+    <rect x="556" y="216" width="20" height="26" rx="3" fill="none" stroke="#86efac" stroke-width="1.4" />
+    <line x1="556" y1="225" x2="576" y2="225" stroke="#86efac" stroke-width="1.1" />
+    <line x1="556" y1="234" x2="576" y2="234" stroke="#86efac" stroke-width="1.1" />
+  </g>
+  <text x="662" y="223" text-anchor="middle" fill="#86efac" class="node-title">Track 2: Sketches</text>
+  <text x="662" y="246" text-anchor="middle" fill="#f8fafc" class="code-font">69.11 KB Fixed</text>
+
+  <!-- Track 3: Cloud Silhouette + Pulsing 3D Redis Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 526 306 A 118 16 0 0 1 762 306 L 762 394 A 118 16 0 0 1 526 394 Z" fill="#4ade80" class="pulse-node" stroke="none" />
+    <ellipse cx="644" cy="306" rx="118" ry="16" fill="#13251b" stroke="#4ade80" stroke-width="1.8" />
+    <ellipse cx="644" cy="307" rx="115" ry="14" fill="none" stroke="#4ade80" stroke-width="1.0" opacity="0.6" />
+    <path d="M 526 306 L 526 394 Q 644 414, 762 394 L 762 306" fill="none" stroke="#4ade80" stroke-width="1.8" />
+    <path d="M 526 358 Q 644 374, 762 358" fill="none" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="5 4" />
+    <!-- Mini Cloud Icon -->
+    <path d="M 544 342 Q 544 334, 552 335 Q 556 328, 565 332 Q 572 333, 571 342 Z" fill="none" stroke="#7dd3fc" stroke-width="1.4" />
+  </g>
+  <text x="658" y="344" text-anchor="middle" fill="#86efac" class="node-title">Track 3: Cloud Redis</text>
+  <text x="644" y="384" text-anchor="middle" fill="#f8fafc" class="code-font">PFADD: 14.07 KB</text>
+
+  <!-- ==================== ZONE 4: EXPRESS API CHASSIS ==================== -->
+  <!-- Converging Connectors -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 768 112 Q 832 112, 888 196" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 5" />
+    <path d="M 880 193 L 890 198 L 887 187" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-linecap="round" />
+
+    <path d="M 754 230 L 886 230" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 876 224 L 888 230 L 876 236" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+
+    <path d="M 764 348 Q 832 348, 888 264" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 887 273 L 890 262 L 880 267" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 754 230 L 886 230" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+  <path d="M 764 348 Q 832 348, 888 264" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Right Server Chassis Box -->
+  <g filter="url(#hand-drawn)">
+    <rect x="894" y="160" width="260" height="140" rx="18" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <path d="M 912 160 Q 1024 158, 1136 160 Q 1154 160, 1154 178 Q 1156 230, 1154 282 Q 1154 300, 1136 300 Q 1024 302, 912 300 Q 894 300, 894 282 Q 892 230, 894 178 Q 894 160, 912 160 Z" fill="none" stroke="#60a5fa" stroke-width="1.9" />
+    <path d="M 914 162 Q 1024 160, 1134 162 Q 1151 162, 1151 178 Q 1152 230, 1151 282 Q 1151 298, 1134 298 Q 1024 300, 914 298 Q 897 298, 897 282 Q 896 230, 897 178 Q 897 162, 914 162 Z" fill="none" stroke="#60a5fa" stroke-width="1.1" opacity="0.6" />
+    <!-- 3-Bay Server Rack Icon -->
+    <rect x="914" y="198" width="24" height="10" rx="2" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+    <rect x="914" y="214" width="24" height="10" rx="2" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+    <rect x="914" y="230" width="24" height="10" rx="2" fill="none" stroke="#93c5fd" stroke-width="1.4" />
+    <circle cx="920" cy="203" r="1.3" fill="#4ade80" />
+    <circle cx="920" cy="219" r="1.3" fill="#4ade80" />
+    <circle cx="920" cy="235" r="1.3" fill="#38bdf8" />
+  </g>
+  <text x="1044" y="206" text-anchor="middle" fill="#93c5fd" class="node-title">Analytics API</text>
+  <text x="1044" y="232" text-anchor="middle" fill="#cbd5e1" class="node-sub">Top-K + Compare</text>
+  <text x="1044" y="258" text-anchor="middle" fill="#86efac" class="code-font">823x Shared RAM</text>
+</svg>

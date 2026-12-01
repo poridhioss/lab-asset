@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&amp;display=swap');
+      .title-text { font-family: 'Caveat', cursive; font-size: 18px; fill: #71717a; font-weight: 600; }
+      .node-title { font-family: 'Caveat', cursive; font-size: 19px; font-weight: 700; }
+      .node-sub { font-family: 'Caveat', cursive; font-size: 15px; font-weight: 600; }
+      .edge-text { font-family: 'Caveat', cursive; font-size: 15px; fill: #e4e4e7; font-weight: 600; }
+      .code-font { font-family: ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 600; }
+
+      @keyframes flow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.12; }
+        50% { opacity: 0.25; }
+      }
+      .flow-line {
+        stroke-dasharray: 8 6;
+        animation: flow 1.2s linear infinite;
+      }
+      .pulse-node {
+        animation: pulse-glow 3s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="440" fill="#121212" />
+  <rect x="12" y="12" width="1176" height="416" rx="10" fill="none" stroke="#262626" stroke-width="1.2" />
+  <text x="32" y="38" class="title-text"># 16 KB Byte Arrays vs 12 KB Packed Redis</text>
+
+  <!-- ==================== TOP TIER: NODE.JS BYTE-ALIGNED ==================== -->
+  <!-- Hexagon Hash Chip -->
+  <g filter="url(#hand-drawn)">
+    <polygon points="74,84 216,84 240,124 216,164 74,164 50,124" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <path d="M 74 84 L 216 84 L 240 124 L 216 164 L 74 164 L 50 124 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  </g>
+  <text x="145" y="117" text-anchor="middle" fill="#93c5fd" class="node-title">murmur3_64</text>
+  <text x="145" y="140" text-anchor="middle" fill="#cbd5e1" class="node-sub">Node.js HLL(14)</text>
+
+  <!-- Arrow 1 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 244 124 L 326 124" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 316 118 L 328 124 L 316 130" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 244 124 L 326 124" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+
+  <!-- Segmented Flat Uint8Array Tray -->
+  <g filter="url(#hand-drawn)">
+    <rect x="332" y="84" width="350" height="80" rx="14" fill="#60a5fa" opacity="0.12" stroke="none" />
+    <path d="M 346 84 Q 507 82, 668 84 Q 682 84, 682 98 Q 684 124, 682 150 Q 682 164, 668 164 Q 507 166, 346 164 Q 332 164, 332 150 Q 330 124, 332 98 Q 332 84, 346 84 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+    <line x1="418" y1="84" x2="418" y2="164" stroke="#60a5fa" stroke-width="1.2" stroke-dasharray="4 3" />
+    <line x1="507" y1="84" x2="507" y2="164" stroke="#60a5fa" stroke-width="1.2" stroke-dasharray="4 3" />
+    <line x1="595" y1="84" x2="595" y2="164" stroke="#60a5fa" stroke-width="1.2" stroke-dasharray="4 3" />
+  </g>
+  <text x="507" y="114" text-anchor="middle" fill="#93c5fd" class="node-title" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">1 Byte / Bucket</text>
+  <text x="507" y="142" text-anchor="middle" fill="#f8fafc" class="code-font" paint-order="stroke" stroke="#121212" stroke-width="6px" stroke-linejoin="round">Uint8Array (Zero Bit-Mask)</text>
+
+  <!-- Arrow 2 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 686 124 L 766 124" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 756 118 L 768 124 L 756 130" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 686 124 L 766 124" fill="none" stroke="#60a5fa" stroke-width="2" class="flow-line" />
+
+  <!-- Top Size Capsule -->
+  <g filter="url(#hand-drawn)">
+    <rect x="772" y="88" width="202" height="72" rx="36" fill="#60a5fa" opacity="0.13" stroke="none" />
+    <path d="M 808 88 Q 873 86, 938 88 Q 974 88, 974 124 Q 974 160, 938 160 Q 873 162, 808 160 Q 772 160, 772 124 Q 772 88, 808 88 Z" fill="none" stroke="#60a5fa" stroke-width="1.8" />
+  </g>
+  <text x="873" y="118" text-anchor="middle" fill="#93c5fd" class="node-title">16.00 KB RAM</text>
+  <text x="873" y="140" text-anchor="middle" fill="#cbd5e1" class="code-font">225,156 (1.087%)</text>
+
+  <!-- ==================== BOTTOM TIER: REDIS 6-BIT BIT-PACKED ==================== -->
+  <!-- Hexagon Hash Chip -->
+  <g filter="url(#hand-drawn)">
+    <polygon points="74,274 216,274 240,314 216,354 74,354 50,314" fill="#4ade80" opacity="0.13" stroke="none" />
+    <path d="M 74 274 L 216 274 L 240 314 L 216 354 L 74 354 L 50 314 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="145" y="307" text-anchor="middle" fill="#86efac" class="node-title">MurmurHash64A</text>
+  <text x="145" y="330" text-anchor="middle" fill="#cbd5e1" class="node-sub">Redis PFADD</text>
+
+  <!-- Arrow 3 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 244 314 L 326 314" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 316 308 L 328 314 L 316 320" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 244 314 L 326 314" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Cloud + Tight 3D Register Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 332 268 A 175 15 0 0 1 682 268 L 682 358 A 175 15 0 0 1 332 358 Z" fill="#4ade80" class="pulse-node" stroke="none" />
+    <ellipse cx="507" cy="268" rx="175" ry="15" fill="#13251b" stroke="#4ade80" stroke-width="1.9" />
+    <path d="M 332 268 L 332 358 Q 507 376, 682 358 L 682 268" fill="none" stroke="#4ade80" stroke-width="1.9" />
+    <path d="M 332 320 Q 507 336, 682 320" fill="none" stroke="#4ade80" stroke-width="1.2" stroke-dasharray="5 4" />
+    <!-- Mini Cloud -->
+    <path d="M 358 304 Q 358 296, 366 297 Q 370 290, 378 294 Q 385 295, 384 304 Z" fill="none" stroke="#7dd3fc" stroke-width="1.4" />
+  </g>
+  <text x="514" y="305" text-anchor="middle" fill="#86efac" class="node-title">6-Bit Dense Pack</text>
+  <text x="507" y="348" text-anchor="middle" fill="#f8fafc" class="code-font">12,288 B + 16 B Header</text>
+
+  <!-- Arrow 4 -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 686 314 L 766 314" fill="none" stroke="#a1a1aa" stroke-width="1.6" />
+    <path d="M 756 308 L 768 314 L 756 320" fill="none" stroke="#a1a1aa" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <path d="M 686 314 L 766 314" fill="none" stroke="#4ade80" stroke-width="2" class="flow-line" />
+
+  <!-- Bottom Size Pulsing Capsule -->
+  <g filter="url(#hand-drawn)">
+    <rect x="772" y="278" width="202" height="72" rx="36" fill="#4ade80" opacity="0.14" stroke="none" />
+    <path d="M 808 278 Q 873 276, 938 278 Q 974 278, 974 314 Q 974 350, 938 350 Q 873 352, 808 350 Q 772 350, 772 314 Q 772 278, 808 278 Z" fill="none" stroke="#4ade80" stroke-width="1.9" />
+  </g>
+  <text x="873" y="308" text-anchor="middle" fill="#86efac" class="node-title">12.02 KB Payload</text>
+  <text x="873" y="331" text-anchor="middle" fill="#f8fafc" class="code-font">14.07 KB RAM (823x)</text>
+
+  <!-- ==================== RIGHT CONVERGENCE PARITY CIRCLE ==================== -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 976 124 Q 1034 124, 1068 164" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4" />
+    <path d="M 976 314 Q 1034 314, 1068 274" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 4" />
+    <circle cx="1096" cy="219" r="64" fill="#facc15" opacity="0.11" stroke="none" />
+    <circle cx="1096" cy="219" r="64" fill="none" stroke="#facc15" stroke-width="1.7" stroke-dasharray="5 4" />
+  </g>
+  <text x="1096" y="211" text-anchor="middle" fill="#fef08a" class="node-title">0.813% SE</text>
+  <text x="1096" y="234" text-anchor="middle" fill="#cbd5e1" class="code-font">Delta: 1.184%</text>
+</svg>
