@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;display=swap');
+      .title { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 32px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 21px; font-weight: 500; fill: #94a3b8; }
+      .label-lg { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 24px; font-weight: 700; fill: #f1f5f9; }
+      .label-sm { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 19px; font-weight: 500; fill: #cbd5e1; }
+      .code-sm { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; font-weight: 600; fill: #e2e8f0; }
+      .halo { paint-order: stroke; stroke: #121212; stroke-width: 6px; stroke-linejoin: round; }
+      .flow-line { stroke-dasharray: 8 6; animation: flow 1.2s linear infinite; }
+      @keyframes flow {
+        to { stroke-dashoffset: -28; }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="440" rx="18" fill="#121212" />
+  <rect x="14" y="14" width="1172" height="412" rx="14" fill="none" stroke="#262626" stroke-width="2" filter="url(#hand-drawn)" />
+
+  <!-- Title -->
+  <text x="600" y="54" text-anchor="middle" class="title halo">V8 Slot Clearing</text>
+  <text x="600" y="82" text-anchor="middle" class="subtitle halo">Freeing Heap for GC</text>
+
+  <!-- LEFT ISLAND: Un-nulled Leak -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 184 134 Q 184 114 300 114 Q 416 114 416 134 Q 416 154 300 154 Q 184 154 184 134 Z" fill="#281619" stroke="#f87171" stroke-width="2.2" />
+    <!-- Bowed backing track -->
+    <path d="M 108 188 L 492 188 Q 512 188 512 214 Q 512 240 492 240 L 108 240 Q 88 240 88 214 Q 88 188 108 188 Z" fill="#1f1517" stroke="#f87171" stroke-width="2.2" />
+    <!-- 4 Stale Pinned Nodes -->
+    <circle cx="152" cy="214" r="18" fill="#3a1c20" stroke="#fb923c" stroke-width="2" />
+    <circle cx="246" cy="214" r="18" fill="#3a1c20" stroke="#fb923c" stroke-width="2" />
+    <circle cx="340" cy="214" r="18" fill="#3a1c20" stroke="#fb923c" stroke-width="2" />
+    <circle cx="448" cy="214" r="18" fill="#17242e" stroke="#38bdf8" stroke-width="2" />
+    <!-- Tether lines pinning heap -->
+    <path d="M 152 232 Q 190 278 244 306" fill="none" stroke="#f87171" stroke-width="2.2" />
+    <path d="M 246 232 Q 266 272 280 304" fill="none" stroke="#f87171" stroke-width="2.2" />
+    <path d="M 340 232 Q 332 272 316 304" fill="none" stroke="#f87171" stroke-width="2.2" />
+    <!-- 3D Old-Gen Heap Cylinder -->
+    <path d="M 218 320 L 218 372 A 82 18 0 0 0 382 372 L 382 320" fill="#261617" stroke="#f87171" stroke-width="2.4" />
+    <ellipse cx="300" cy="320" rx="82" ry="18" fill="#311a1c" stroke="#f87171" stroke-width="2.4" />
+  </g>
+  <text x="300" y="140" text-anchor="middle" class="label-sm halo" style="fill:#fca5a5;">Cursor Move Only</text>
+  <text x="152" y="219" text-anchor="middle" class="code-sm halo">obj0</text>
+  <text x="246" y="219" text-anchor="middle" class="code-sm halo">obj1</text>
+  <text x="340" y="219" text-anchor="middle" class="code-sm halo">obj2</text>
+  <text x="448" y="219" text-anchor="middle" class="code-sm halo">live</text>
+  <text x="300" y="362" text-anchor="middle" class="code-sm halo" style="fill:#fca5a5;">4,096 Pinned</text>
+  <text x="300" y="410" text-anchor="middle" class="label-lg halo" style="fill:#f87171;">Old-Gen Retention</text>
+
+  <!-- Vertical Dotted Separator -->
+  <line x1="600" y1="115" x2="600" y2="405" stroke="#262626" stroke-width="2" stroke-dasharray="10 8" filter="url(#hand-drawn)" />
+
+  <!-- RIGHT ISLAND: Explicit Undefined Clearing -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 780 134 Q 780 114 900 114 Q 1020 114 1020 134 Q 1020 154 900 154 Q 780 154 780 134 Z" fill="#13261d" stroke="#4ade80" stroke-width="2.2" />
+    <!-- Bowed clean track -->
+    <path d="M 708 188 L 1092 188 Q 1112 188 1112 214 Q 1112 240 1092 240 L 708 240 Q 688 240 688 214 Q 688 188 708 188 Z" fill="#13201b" stroke="#4ade80" stroke-width="2.2" />
+    <!-- 3 Cleared Undefined Circles + 1 Live -->
+    <circle cx="752" cy="214" r="18" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-dasharray="4 4" />
+    <circle cx="846" cy="214" r="18" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-dasharray="4 4" />
+    <circle cx="940" cy="214" r="18" fill="none" stroke="#4ade80" stroke-width="1.8" stroke-dasharray="4 4" />
+    <circle cx="1048" cy="214" r="18" fill="#17242e" stroke="#38bdf8" stroke-width="2" />
+    <!-- Clean sweep lines -->
+    <path d="M 846 244 Q 872 276 900 296" fill="none" stroke="#4ade80" stroke-width="2.4" class="flow-line" />
+    <!-- V8 GC Hexagon Chip -->
+    <polygon points="846,304 954,304 980,342 954,380 846,380 820,342" fill="#13261d" stroke="#4ade80" stroke-width="2.4" />
+  </g>
+  <text x="900" y="140" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">Explicit undefined</text>
+  <text x="752" y="219" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">undef</text>
+  <text x="846" y="219" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">undef</text>
+  <text x="940" y="219" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">undef</text>
+  <text x="1048" y="219" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">live</text>
+  <text x="900" y="338" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">4,095 Freed</text>
+  <text x="900" y="360" text-anchor="middle" class="label-sm halo" style="fill:#cbd5e1;">Minor GC</text>
+  <text x="900" y="410" text-anchor="middle" class="label-lg halo" style="fill:#4ade80;">Instant Reclaim</text>
+</svg>

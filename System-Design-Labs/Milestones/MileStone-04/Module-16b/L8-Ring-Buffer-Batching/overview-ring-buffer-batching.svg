@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;display=swap');
+      .title { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 32px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 21px; font-weight: 500; fill: #94a3b8; }
+      .label-lg { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 24px; font-weight: 700; fill: #f1f5f9; }
+      .label-sm { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 19px; font-weight: 500; fill: #cbd5e1; }
+      .code-sm { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; font-weight: 600; fill: #e2e8f0; }
+      .halo { paint-order: stroke; stroke: #121212; stroke-width: 6px; stroke-linejoin: round; }
+      .flow-line { stroke-dasharray: 8 6; animation: flow 1.2s linear infinite; }
+      .flow-fast { stroke-dasharray: 6 5; animation: flow 0.85s linear infinite; }
+      @keyframes flow {
+        to { stroke-dashoffset: -28; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.9; }
+      }
+      .pulse { animation: pulse-glow 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="440" rx="18" fill="#121212" />
+  <rect x="14" y="14" width="1172" height="412" rx="14" fill="none" stroke="#262626" stroke-width="2" filter="url(#hand-drawn)" />
+
+  <!-- Title -->
+  <text x="600" y="54" text-anchor="middle" class="title halo">Async Click Batching</text>
+  <text x="600" y="82" text-anchor="middle" class="subtitle halo">Fast Redirects, Async Writes</text>
+
+  <!-- 1. Browser Client Icon + Pill (Left) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 78 205 Q 76 192 90 192 L 174 192 Q 188 192 187 206 L 186 282 Q 186 295 172 295 L 91 295 Q 78 295 78 282 Z" fill="#17202e" stroke="#60a5fa" stroke-width="2.4" />
+    <path d="M 80 214 L 185 214" stroke="#60a5fa" stroke-width="1.8" opacity="0.7" />
+    <circle cx="94" cy="203" r="3" fill="#f87171" />
+    <circle cx="106" cy="203" r="3" fill="#fb923c" />
+    <circle cx="118" cy="203" r="3" fill="#4ade80" />
+    <path d="M 126 236 L 126 268 L 136 260 L 146 274 L 152 270 L 142 256 L 154 254 Z" fill="#93c5fd" stroke="#f8fafc" stroke-width="1.5" />
+    <rect x="66" y="307" width="132" height="28" rx="14" fill="#15222e" stroke="#60a5fa" stroke-width="2" />
+  </g>
+  <text x="132" y="326" text-anchor="middle" class="code-sm halo" style="fill:#93c5fd;">GET /c/xyz</text>
+  <text x="132" y="366" text-anchor="middle" class="label-lg halo">HTTP Clients</text>
+
+  <!-- Fast 302 Return Curved Arc -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 366 184 Q 268 122 174 182" fill="none" stroke="#4ade80" stroke-width="2.6" class="flow-fast" />
+    <path d="M 184 169 L 172 183 L 190 186" fill="none" stroke="#4ade80" stroke-width="2.6" stroke-linecap="round" />
+    <rect x="184" y="108" width="184" height="36" rx="18" fill="#13261d" stroke="#4ade80" stroke-width="2" />
+  </g>
+  <text x="276" y="132" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">302 Immediately</text>
+
+  <!-- Flow: Client -> RingBuffer -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 196 248 Q 268 264 338 248" fill="none" stroke="#38bdf8" stroke-width="2.8" class="flow-line" />
+    <path d="M 326 240 L 341 248 L 327 257" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+  <text x="268" y="280" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">0.81 us avg</text>
+
+  <!-- 2. Circular Ring Buffer Wheel (Center-Left) -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="440" cy="245" r="88" fill="#141e2b" stroke="#38bdf8" stroke-width="2.8" />
+    <circle cx="440" cy="245" r="85" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.35" />
+    <circle cx="440" cy="245" r="44" fill="#121212" stroke="#475569" stroke-width="2" />
+    <line x1="440" y1="157" x2="440" y2="201" stroke="#334155" stroke-width="2" />
+    <line x1="502" y1="183" x2="471" y2="214" stroke="#334155" stroke-width="2" />
+    <line x1="528" y1="245" x2="484" y2="245" stroke="#334155" stroke-width="2" />
+    <line x1="502" y1="307" x2="471" y2="276" stroke="#334155" stroke-width="2" />
+    <line x1="440" y1="333" x2="440" y2="289" stroke="#334155" stroke-width="2" />
+    <line x1="378" y1="307" x2="409" y2="276" stroke="#334155" stroke-width="2" />
+    <line x1="352" y1="245" x2="396" y2="245" stroke="#334155" stroke-width="2" />
+    <line x1="378" y1="183" x2="409" y2="214" stroke="#334155" stroke-width="2" />
+    <circle cx="466" cy="184" r="8" fill="#38bdf8" class="pulse" />
+    <circle cx="500" cy="218" r="8" fill="#38bdf8" class="pulse" />
+    <circle cx="500" cy="272" r="8" fill="#4ade80" />
+    <circle cx="466" cy="306" r="8" fill="#4ade80" />
+  </g>
+  <text x="440" y="250" text-anchor="middle" class="code-sm halo" style="fill:#e2e8f0;">O(1)</text>
+  <text x="440" y="366" text-anchor="middle" class="label-lg halo">Ring Buffer</text>
+  <text x="440" y="392" text-anchor="middle" class="label-sm halo" style="fill:#7dd3fc;">Bounded Slots</text>
+
+  <!-- Flow: Ring -> EventBatcher -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 540 245 Q 598 228 654 245" fill="none" stroke="#4ade80" stroke-width="2.8" class="flow-line" />
+    <path d="M 642 236 L 657 245 L 642 254" fill="none" stroke="#4ade80" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+  <text x="598" y="216" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">drainBatch()</text>
+
+  <!-- 3. EventBatcher Silicon Chip + Linger Clock (Center-Right) -->
+  <g filter="url(#hand-drawn)">
+    <line x1="698" y1="182" x2="698" y2="196" stroke="#94a3b8" stroke-width="3" />
+    <line x1="728" y1="182" x2="728" y2="196" stroke="#94a3b8" stroke-width="3" />
+    <line x1="758" y1="182" x2="758" y2="196" stroke="#94a3b8" stroke-width="3" />
+    <line x1="698" y1="294" x2="698" y2="308" stroke="#94a3b8" stroke-width="3" />
+    <line x1="728" y1="294" x2="728" y2="308" stroke="#94a3b8" stroke-width="3" />
+    <line x1="758" y1="294" x2="758" y2="308" stroke="#94a3b8" stroke-width="3" />
+    <polygon points="688,196 768,196 794,245 768,294 688,294 662,245" fill="#172420" stroke="#4ade80" stroke-width="2.8" />
+    <polygon points="693,204 763,204 784,245 763,286 693,286 672,245" fill="none" stroke="#4ade80" stroke-width="1" opacity="0.35" />
+    <!-- Mini clock icon top-right -->
+    <circle cx="790" cy="186" r="22" fill="#1f1812" stroke="#fb923c" stroke-width="2.2" />
+    <path d="M 790 174 L 790 186 L 799 191" fill="none" stroke="#fdba74" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+  <text x="728" y="242" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">200 Max</text>
+  <text x="728" y="264" text-anchor="middle" class="code-sm halo" style="fill:#fdba74;">50ms Timer</text>
+  <text x="728" y="366" text-anchor="middle" class="label-lg halo">Event Batcher</text>
+  <text x="728" y="392" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">Dual Triggers</text>
+
+  <!-- Flow: Batcher -> 3D Sink (Generous 180px open corridor) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 804 245 Q 886 260 966 245" fill="none" stroke="#fb923c" stroke-width="2.8" class="flow-line" />
+    <path d="M 954 237 L 969 245 L 955 254" fill="none" stroke="#fb923c" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+  <text x="886" y="218" text-anchor="middle" class="code-sm halo" style="fill:#fdba74;">50 Batches</text>
+  <text x="886" y="286" text-anchor="middle" class="label-sm halo" style="fill:#fdba74;">99.5% Fewer Calls</text>
+
+  <!-- 4. 3D Disk Cylinder Sink (Right) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 992 196 L 992 286 A 64 20 0 0 0 1120 286 L 1120 196" fill="#211812" stroke="#fb923c" stroke-width="2.6" />
+    <ellipse cx="1056" cy="196" rx="64" ry="20" fill="#291d15" stroke="#fb923c" stroke-width="2.6" />
+    <path d="M 992 227 A 64 20 0 0 0 1120 227" fill="none" stroke="#fb923c" stroke-width="1.6" opacity="0.65" />
+    <path d="M 992 257 A 64 20 0 0 0 1120 257" fill="none" stroke="#fb923c" stroke-width="1.6" opacity="0.65" />
+  </g>
+  <text x="1056" y="366" text-anchor="middle" class="label-lg halo">Analytics Sink</text>
+  <text x="1056" y="392" text-anchor="middle" class="label-sm halo" style="fill:#fdba74;">2ms Async RTT</text>
+</svg>
