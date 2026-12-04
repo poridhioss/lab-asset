@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;display=swap');
+      .title { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 32px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 21px; font-weight: 500; fill: #94a3b8; }
+      .label-lg { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 24px; font-weight: 700; fill: #f1f5f9; }
+      .label-sm { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 19px; font-weight: 500; fill: #cbd5e1; }
+      .code-sm { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 600; fill: #e2e8f0; }
+      .halo { paint-order: stroke; stroke: #121212; stroke-width: 6px; stroke-linejoin: round; }
+      .flow-line { stroke-dasharray: 8 6; animation: flow 1.2s linear infinite; }
+      .flow-fast { stroke-dasharray: 6 5; animation: flow 0.85s linear infinite; }
+      @keyframes flow {
+        to { stroke-dashoffset: -28; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.92; }
+      }
+      .pulse { animation: pulse-glow 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="460" rx="18" fill="#121212" />
+  <rect x="14" y="14" width="1172" height="432" rx="14" fill="none" stroke="#262626" stroke-width="2" filter="url(#hand-drawn)" />
+
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" class="title halo">URL Shortener Gateway</text>
+  <text x="600" y="78" text-anchor="middle" class="subtitle halo">Fast Redirects, Flat Sketches</text>
+
+  <!-- 1. Browser Client Icon + Pill (Left) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 74 206 Q 72 194 86 194 L 168 194 Q 182 194 181 208 L 180 282 Q 180 294 166 294 L 87 294 Q 74 294 74 282 Z" fill="#17202e" stroke="#60a5fa" stroke-width="2.4" />
+    <path d="M 76 216 L 179 216" stroke="#60a5fa" stroke-width="1.8" opacity="0.7" />
+    <circle cx="90" cy="205" r="3" fill="#f87171" />
+    <circle cx="102" cy="205" r="3" fill="#fb923c" />
+    <circle cx="114" cy="205" r="3" fill="#4ade80" />
+    <path d="M 122 238 L 122 268 L 132 260 L 142 274 L 148 270 L 138 256 L 150 254 Z" fill="#93c5fd" stroke="#f8fafc" stroke-width="1.5" />
+    <rect x="58" y="308" width="138" height="28" rx="14" fill="#15222e" stroke="#60a5fa" stroke-width="2" />
+  </g>
+  <text x="127" y="327" text-anchor="middle" class="code-sm halo" style="fill:#93c5fd;">GET /sys-des3</text>
+  <text x="127" y="376" text-anchor="middle" class="label-lg halo">Visitors</text>
+
+  <!-- Fast 302 Return Curved Arc -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 352 192 Q 254 126 164 190" fill="none" stroke="#4ade80" stroke-width="2.6" class="flow-fast" />
+    <path d="M 174 176 L 162 191 L 180 194" fill="none" stroke="#4ade80" stroke-width="2.6" stroke-linecap="round" />
+    <rect x="172" y="106" width="176" height="36" rx="18" fill="#13261d" stroke="#4ade80" stroke-width="2" />
+  </g>
+  <text x="260" y="130" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">302 No-Store</text>
+
+  <!-- Flow: Browser -> Redirect Gateway -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 192 252 Q 248 266 300 252" fill="none" stroke="#38bdf8" stroke-width="2.6" class="flow-line" />
+    <path d="M 288 244 L 303 252 L 289 260" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <!-- 2. Redirect Gateway Silicon Hexagon (Center-Left) -->
+  <g filter="url(#hand-drawn)">
+    <line x1="362" y1="184" x2="362" y2="198" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="394" y1="184" x2="394" y2="198" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="426" y1="184" x2="426" y2="198" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="362" y1="306" x2="362" y2="320" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="394" y1="306" x2="394" y2="320" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="426" y1="306" x2="426" y2="320" stroke="#94a3b8" stroke-width="2.8" />
+    <polygon points="336,198 452,198 480,252 452,306 336,306 308,252" fill="#14222c" stroke="#38bdf8" stroke-width="2.6" />
+    <polygon points="341,206 447,206 471,252 447,298 341,298 317,252" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.35" />
+  </g>
+  <text x="394" y="246" text-anchor="middle" class="label-lg halo" style="fill:#7dd3fc;">L1 Cache</text>
+  <text x="394" y="270" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">0.02ms Hit</text>
+  <text x="394" y="376" text-anchor="middle" class="label-lg halo">Gateway Node</text>
+
+  <!-- Upper Branch: Gateway -> PG + Redis L2 Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 464 218 Q 544 152 634 162" fill="none" stroke="#60a5fa" stroke-width="2.4" stroke-dasharray="6 4" />
+    <path d="M 622 153 L 637 162 L 621 170" fill="none" stroke="#60a5fa" stroke-width="2.3" stroke-linecap="round" />
+    <path d="M 652 130 L 652 204 A 78 16 0 0 0 808 204 L 808 130" fill="#17202e" stroke="#60a5fa" stroke-width="2.4" />
+    <ellipse cx="730" cy="130" rx="78" ry="16" fill="#1d283a" stroke="#60a5fa" stroke-width="2.4" />
+    <path d="M 652 162 A 78 16 0 0 0 808 162" fill="none" stroke="#60a5fa" stroke-width="1.3" opacity="0.55" />
+  </g>
+  <text x="536" y="154" text-anchor="middle" class="code-sm halo" style="fill:#93c5fd;">Miss Fill</text>
+  <text x="730" y="160" text-anchor="middle" class="label-sm halo" style="fill:#93c5fd;">PG + Redis L2</text>
+  <text x="730" y="190" text-anchor="middle" class="code-sm halo" style="fill:#e2e8f0;">Snowflake DB</text>
+
+  <!-- Right Badge on Top Branch: RTT Saved -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 822 166 L 914 166" fill="none" stroke="#4ade80" stroke-width="2.2" class="flow-line" />
+    <path d="M 902 159 L 917 166 L 902 173" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round" />
+    <rect x="928" y="132" width="208" height="68" rx="34" fill="#14231b" stroke="#4ade80" stroke-width="2.2" />
+  </g>
+  <text x="1032" y="162" text-anchor="middle" class="label-lg halo" style="fill:#86efac;">16-Shard Pool</text>
+  <text x="1032" y="186" text-anchor="middle" class="code-sm halo" style="fill:#cbd5e1;">99.84% RTT Saved</text>
+
+  <!-- Lower Branch: Gateway -> Ring Buffer Wheel -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 468 278 Q 554 334 646 322" fill="none" stroke="#38bdf8" stroke-width="2.6" class="flow-line" />
+    <path d="M 634 314 L 649 322 L 635 331" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+  <text x="556" y="346" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">&lt; 1 us</text>
+
+  <!-- 3. Circular Ring Buffer Wheel (Lower-Center) -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="718" cy="322" r="58" fill="#141e2b" stroke="#38bdf8" stroke-width="2.6" />
+    <circle cx="718" cy="322" r="28" fill="#121212" stroke="#475569" stroke-width="1.8" />
+    <line x1="718" y1="264" x2="718" y2="294" stroke="#334155" stroke-width="1.8" />
+    <line x1="776" y1="322" x2="746" y2="322" stroke="#334155" stroke-width="1.8" />
+    <line x1="718" y1="380" x2="718" y2="350" stroke="#334155" stroke-width="1.8" />
+    <line x1="660" y1="322" x2="690" y2="322" stroke="#334155" stroke-width="1.8" />
+    <circle cx="745" cy="288" r="7" fill="#38bdf8" class="pulse" />
+    <circle cx="745" cy="356" r="7" fill="#4ade80" />
+  </g>
+  <text x="718" y="327" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">4096</text>
+  <text x="718" y="418" text-anchor="middle" class="label-lg halo">Ring Buffer</text>
+
+  <!-- Flow: Ring Buffer -> Async Telemetry Chip -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 784 322 Q 860 306 934 322" fill="none" stroke="#4ade80" stroke-width="2.6" class="flow-line" />
+    <path d="M 922 314 L 937 322 L 922 330" fill="none" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+  <text x="860" y="294" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">1 RTT Flush</text>
+
+  <!-- 4. Async Telemetry + Clock (Lower-Right) -->
+  <g filter="url(#hand-drawn)">
+    <line x1="992" y1="262" x2="992" y2="274" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="1030" y1="262" x2="1030" y2="274" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="1068" y1="262" x2="1068" y2="274" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="992" y1="370" x2="992" y2="382" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="1030" y1="370" x2="1030" y2="382" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="1068" y1="370" x2="1068" y2="382" stroke="#94a3b8" stroke-width="2.8" />
+    <polygon points="972,274 1088,274 1114,322 1088,370 972,370 946,322" fill="#16241f" stroke="#4ade80" stroke-width="2.6" />
+    <!-- Mini Clock Dial -->
+    <circle cx="1102" cy="264" r="20" fill="#1f1812" stroke="#fb923c" stroke-width="2.2" />
+    <path d="M 1102 252 L 1102 264 L 1111 268" fill="none" stroke="#fdba74" stroke-width="2" stroke-linecap="round" />
+  </g>
+  <text x="1030" y="316" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">CMS + HLL</text>
+  <text x="1030" y="340" text-anchor="middle" class="code-sm halo" style="fill:#f8fafc;">69.11 KB Fixed</text>
+  <text x="1030" y="418" text-anchor="middle" class="label-lg halo">Async Telemetry</text>
+</svg>

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;display=swap');
+      .title { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 32px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 21px; font-weight: 500; fill: #94a3b8; }
+      .label-lg { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 23px; font-weight: 700; fill: #f1f5f9; }
+      .label-sm { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 18px; font-weight: 500; fill: #cbd5e1; }
+      .code-sm { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 600; fill: #e2e8f0; }
+      .halo { paint-order: stroke; stroke: #121212; stroke-width: 6px; stroke-linejoin: round; }
+      .flow-line { stroke-dasharray: 8 6; animation: flow 1.2s linear infinite; }
+      .flow-fast { stroke-dasharray: 6 5; animation: flow 0.85s linear infinite; }
+      @keyframes flow {
+        to { stroke-dashoffset: -28; }
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="460" rx="18" fill="#121212" />
+  <rect x="14" y="14" width="1172" height="432" rx="14" fill="none" stroke="#262626" stroke-width="2" filter="url(#hand-drawn)" />
+
+  <!-- Title -->
+  <text x="600" y="48" text-anchor="middle" class="title halo">Naive vs Production Clicks</text>
+  <text x="600" y="76" text-anchor="middle" class="subtitle halo">Blocking Wait vs Micro-Batch</text>
+
+  <!-- ==================== TOP LANE: NAIVE BLOCKING PATH ==================== -->
+  <!-- Lane Divider -->
+  <path d="M 48 242 L 1152 242" fill="none" stroke="#262626" stroke-width="2" stroke-dasharray="10 8" filter="url(#hand-drawn)" />
+
+  <!-- Top Browser -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 76 124 Q 75 114 87 114 L 155 114 Q 167 114 166 125 L 165 186 Q 165 196 153 196 L 88 196 Q 76 196 76 186 Z" fill="#211618" stroke="#f87171" stroke-width="2.2" />
+    <path d="M 78 133 L 164 133" stroke="#f87171" stroke-width="1.6" opacity="0.7" />
+    <circle cx="90" cy="123" r="2.6" fill="#f87171" />
+    <circle cx="100" cy="123" r="2.6" fill="#fb923c" />
+    <circle cx="110" cy="123" r="2.6" fill="#4ade80" />
+  </g>
+  <text x="121" y="164" text-anchor="middle" class="code-sm halo" style="fill:#fca5a5;">GET /slug</text>
+  <text x="121" y="224" text-anchor="middle" class="label-sm halo" style="fill:#fca5a5;">Naive Mode</text>
+
+  <!-- Naive Arrow 1 -> PG -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 176 155 L 272 155" fill="none" stroke="#fb923c" stroke-width="2.4" class="flow-line" />
+    <path d="M 260 148 L 275 155 L 260 162" fill="none" stroke="#fb923c" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+
+  <!-- Direct PG Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 290 120 L 290 194 A 72 13 0 0 0 434 194 L 434 120" fill="#211812" stroke="#fb923c" stroke-width="2.4" />
+    <ellipse cx="362" cy="120" rx="72" ry="13" fill="#291d15" stroke="#fb923c" stroke-width="2.4" />
+  </g>
+  <text x="362" y="154" text-anchor="middle" class="label-sm halo" style="fill:#fdba74;">Direct PG</text>
+  <text x="362" y="180" text-anchor="middle" class="code-sm halo" style="fill:#f8fafc;">2-25ms</text>
+
+  <!-- Naive Arrow 2 -> Sync Redis -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 446 155 L 542 155" fill="none" stroke="#f87171" stroke-width="2.4" class="flow-line" />
+    <path d="M 530 148 L 545 155 L 530 162" fill="none" stroke="#f87171" stroke-width="2.3" stroke-linecap="round" />
+  </g>
+
+  <!-- 4x Sync Redis Pill + Wait Clock -->
+  <g filter="url(#hand-drawn)">
+    <rect x="556" y="122" width="194" height="66" rx="33" fill="#241517" stroke="#f87171" stroke-width="2.4" />
+    <circle cx="742" cy="118" r="18" fill="#1f1616" stroke="#f87171" stroke-width="2" />
+    <path d="M 742 108 L 742 118 L 750 122" fill="none" stroke="#fca5a5" stroke-width="2" stroke-linecap="round" />
+  </g>
+  <text x="653" y="151" text-anchor="middle" class="label-sm halo" style="fill:#fca5a5;">4x Sync Redis</text>
+  <text x="653" y="173" text-anchor="middle" class="code-sm halo" style="fill:#f8fafc;">8-12ms RTT</text>
+
+  <!-- Naive Arrow 3 -> Slow 302 Pill -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 762 155 L 866 155" fill="none" stroke="#f87171" stroke-width="2.4" class="flow-line" />
+    <path d="M 854 148 L 869 155 L 854 162" fill="none" stroke="#f87171" stroke-width="2.3" stroke-linecap="round" />
+    <rect x="880" y="122" width="246" height="66" rx="18" fill="#241517" stroke="#f87171" stroke-width="2.4" stroke-dasharray="6 4" />
+  </g>
+  <text x="1003" y="150" text-anchor="middle" class="label-lg halo" style="fill:#fca5a5;">302 Slow Wait</text>
+  <text x="1003" y="174" text-anchor="middle" class="code-sm halo" style="fill:#fdba74;">482 req/s (307ms p99)</text>
+
+  <!-- ==================== BOTTOM LANE: PRODUCTION DECOUPLED PATH ==================== -->
+  <!-- Bottom Browser -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 76 322 Q 75 312 87 312 L 155 312 Q 167 312 166 323 L 165 384 Q 165 394 153 394 L 88 394 Q 76 394 76 384 Z" fill="#13222a" stroke="#38bdf8" stroke-width="2.3" />
+    <path d="M 78 331 L 164 331" stroke="#38bdf8" stroke-width="1.6" opacity="0.7" />
+    <circle cx="90" cy="321" r="2.6" fill="#f87171" />
+    <circle cx="100" cy="321" r="2.6" fill="#fb923c" />
+    <circle cx="110" cy="321" r="2.6" fill="#4ade80" />
+  </g>
+  <text x="121" y="362" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">GET /slug</text>
+  <text x="121" y="424" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">Production</text>
+
+  <!-- Prod Arrow 1 -> L1/L2 Chip -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 176 353 L 268 353" fill="none" stroke="#38bdf8" stroke-width="2.5" class="flow-fast" />
+    <path d="M 256 346 L 271 353 L 256 360" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <!-- Production L1 / L2 Cache Hexagon -->
+  <g filter="url(#hand-drawn)">
+    <line x1="336" y1="296" x2="336" y2="306" stroke="#94a3b8" stroke-width="2.6" />
+    <line x1="362" y1="296" x2="362" y2="306" stroke="#94a3b8" stroke-width="2.6" />
+    <line x1="388" y1="296" x2="388" y2="306" stroke="#94a3b8" stroke-width="2.6" />
+    <line x1="336" y1="400" x2="336" y2="410" stroke="#94a3b8" stroke-width="2.6" />
+    <line x1="362" y1="400" x2="362" y2="410" stroke="#94a3b8" stroke-width="2.6" />
+    <line x1="388" y1="400" x2="388" y2="410" stroke="#94a3b8" stroke-width="2.6" />
+    <polygon points="308,306 416,306 442,353 416,400 308,400 282,353" fill="#14231d" stroke="#4ade80" stroke-width="2.5" />
+  </g>
+  <text x="362" y="346" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">L1 / L2 Cache</text>
+  <text x="362" y="370" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">0.02ms Hit</text>
+
+  <!-- Immediate Emerald 302 Return Arc (Center-Left) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 328 302 Q 246 266 164 304" fill="none" stroke="#4ade80" stroke-width="2.6" class="flow-fast" />
+    <path d="M 174 290 L 161 305 L 179 307" fill="none" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" />
+    <rect x="174" y="256" width="166" height="32" rx="16" fill="#13261d" stroke="#4ade80" stroke-width="2" />
+  </g>
+  <text x="257" y="277" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">302: 2,498 req/s</text>
+
+  <!-- Prod Arrow 2 -> Ring Wheel -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 452 353 L 570 353" fill="none" stroke="#38bdf8" stroke-width="2.5" class="flow-line" />
+    <path d="M 558 346 L 573 353 L 558 360" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+  <text x="510" y="334" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">&lt; 1 us</text>
+  <text x="510" y="382" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">5.2x Faster</text>
+
+  <!-- Spoked Ring Wheel -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="645" cy="353" r="54" fill="#141e2b" stroke="#38bdf8" stroke-width="2.5" />
+    <circle cx="645" cy="353" r="24" fill="#121212" stroke="#475569" stroke-width="1.8" />
+    <line x1="645" y1="299" x2="645" y2="329" stroke="#334155" stroke-width="1.8" />
+    <line x1="699" y1="353" x2="669" y2="353" stroke="#334155" stroke-width="1.8" />
+    <line x1="645" y1="407" x2="645" y2="377" stroke="#334155" stroke-width="1.8" />
+    <line x1="591" y1="353" x2="621" y2="353" stroke="#334155" stroke-width="1.8" />
+    <circle cx="672" cy="322" r="7" fill="#38bdf8" />
+    <circle cx="672" cy="384" r="7" fill="#4ade80" />
+  </g>
+  <text x="645" y="358" text-anchor="middle" class="code-sm halo" style="fill:#e2e8f0;">Ring</text>
+
+  <!-- Prod Arrow 3 -> Async Batch Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 710 353 L 868 353" fill="none" stroke="#4ade80" stroke-width="2.5" class="flow-line" />
+    <path d="M 856 346 L 871 353 L 856 360" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+  <text x="790" y="334" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">316 Flushes</text>
+
+  <!-- Batch Sink 3D Cylinder -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 888 322 L 888 390 A 115 16 0 0 0 1118 390 L 1118 322" fill="#14231b" stroke="#4ade80" stroke-width="2.4" />
+    <ellipse cx="1003" cy="322" rx="115" ry="16" fill="#192d23" stroke="#4ade80" stroke-width="2.4" />
+  </g>
+  <text x="1003" y="356" text-anchor="middle" class="label-lg halo" style="fill:#86efac;">Async Pipeline</text>
+  <text x="1003" y="384" text-anchor="middle" class="code-sm halo" style="fill:#f8fafc;">99.84% RTT Saved</text>
+</svg>

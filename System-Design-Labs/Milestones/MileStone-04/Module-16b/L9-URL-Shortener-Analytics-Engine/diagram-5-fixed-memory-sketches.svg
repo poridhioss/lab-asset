@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;display=swap');
+      .title { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 32px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 21px; font-weight: 500; fill: #94a3b8; }
+      .header-title { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 22px; font-weight: 700; }
+      .label-lg { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 21px; font-weight: 700; fill: #f1f5f9; }
+      .label-sm { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 17px; font-weight: 500; fill: #cbd5e1; }
+      .code-sm { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 600; fill: #e2e8f0; }
+      .halo { paint-order: stroke; stroke: #121212; stroke-width: 6px; stroke-linejoin: round; }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.14; }
+        50% { opacity: 0.28; }
+      }
+      .pulse-slab { animation: pulse-glow 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="450" rx="18" fill="#121212" />
+  <rect x="14" y="14" width="1172" height="422" rx="14" fill="none" stroke="#262626" stroke-width="2" filter="url(#hand-drawn)" />
+
+  <!-- Title -->
+  <text x="600" y="48" text-anchor="middle" class="title halo">Fixed 69.11 KB Sketches</text>
+  <text x="600" y="76" text-anchor="middle" class="subtitle halo">245x Smaller Than Exact Maps</text>
+
+  <!-- ==================== LEFT PANEL: EXACT HEAP BLOAT ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="44" y="102" width="436" height="312" rx="18" fill="#fb923c" opacity="0.06" stroke="none" />
+    <path d="M 62 102 Q 262 100, 462 102 Q 480 102, 480 120 Q 482 258, 480 396 Q 480 414, 462 414 Q 262 416, 62 414 Q 44 414, 44 396 Q 42 258, 44 120 Q 44 102, 62 102 Z" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-dasharray="6 4" />
+  </g>
+  <text x="68" y="134" fill="#fdba74" class="header-title halo">Exact Baseline</text>
+  <text x="456" y="134" text-anchor="end" fill="#94a3b8" class="code-sm halo">O(U + V)</text>
+
+  <!-- Hexagon Map + Set Root -->
+  <g filter="url(#hand-drawn)">
+    <polygon points="88,196 178,196 198,238 178,280 88,280 68,238" fill="#fb923c" opacity="0.14" stroke="#fb923c" stroke-width="2" />
+  </g>
+  <text x="133" y="234" text-anchor="middle" class="label-lg halo" style="fill:#fdba74;">Map + Set</text>
+  <text x="133" y="256" text-anchor="middle" class="code-sm halo" style="fill:#cbd5e1;">Heap Bloat</text>
+
+  <!-- 3 Scattered Pointer Target Circles -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="386" cy="176" r="28" fill="#f87171" opacity="0.14" stroke="#f87171" stroke-width="1.8" />
+    <circle cx="404" cy="242" r="28" fill="#f87171" opacity="0.14" stroke="#f87171" stroke-width="1.8" />
+    <circle cx="382" cy="306" r="28" fill="#f87171" opacity="0.14" stroke="#f87171" stroke-width="1.8" />
+    <path d="M 196 222 Q 278 176, 354 176" fill="none" stroke="#f87171" stroke-width="1.6" stroke-dasharray="5 4" />
+    <path d="M 200 238 Q 290 238, 372 242" fill="none" stroke="#f87171" stroke-width="1.6" stroke-dasharray="5 4" />
+    <path d="M 194 256 Q 274 308, 350 306" fill="none" stroke="#f87171" stroke-width="1.6" stroke-dasharray="5 4" />
+  </g>
+  <text x="386" y="175" text-anchor="middle" class="code-sm halo" style="fill:#fca5a5;">199k</text>
+  <text x="386" y="191" text-anchor="middle" class="code-sm halo" style="fill:#cbd5e1;">IPs</text>
+  <text x="404" y="241" text-anchor="middle" class="code-sm halo" style="fill:#fca5a5;">URL</text>
+  <text x="404" y="257" text-anchor="middle" class="code-sm halo" style="fill:#cbd5e1;">Maps</text>
+  <text x="382" y="305" text-anchor="middle" class="code-sm halo" style="fill:#fca5a5;">GC</text>
+  <text x="382" y="321" text-anchor="middle" class="code-sm halo" style="fill:#cbd5e1;">Pauses</text>
+
+  <!-- Bottom Track Summary Pill + Mini Clock -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="92" cy="374" r="17" fill="none" stroke="#fdba74" stroke-width="1.8" />
+    <path d="M 92 365 L 92 374 L 99 378" fill="none" stroke="#fdba74" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="124" y="350" width="332" height="48" rx="24" fill="#fb923c" opacity="0.14" stroke="#fb923c" stroke-width="1.8" />
+  </g>
+  <text x="290" y="372" text-anchor="middle" class="label-lg halo" style="fill:#fdba74;">16.54 MB Retained</text>
+  <text x="290" y="390" text-anchor="middle" class="code-sm halo" style="fill:#cbd5e1;">500,000 Clicks</text>
+
+  <!-- ==================== CENTER RATIO CIRCLE ==================== -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="590" cy="258" r="56" fill="#4ade80" opacity="0.13" stroke="#4ade80" stroke-width="2.2" />
+    <circle cx="590" cy="258" r="52" fill="none" stroke="#4ade80" stroke-width="1" opacity="0.5" />
+  </g>
+  <text x="590" y="252" text-anchor="middle" class="label-lg halo" style="fill:#86efac;">245x RAM</text>
+  <text x="590" y="276" text-anchor="middle" class="code-sm halo" style="fill:#cbd5e1;">100% Top-10</text>
+
+  <!-- ==================== RIGHT PANEL: FIXED CONTIGUOUS BUFFERS ==================== -->
+  <g filter="url(#hand-drawn)">
+    <rect x="702" y="98" width="454" height="320" rx="18" fill="#4ade80" opacity="0.06" stroke="none" />
+    <path d="M 720 98 Q 929 96, 1138 98 Q 1156 98, 1156 116 Q 1158 258, 1156 400 Q 1156 418, 1138 418 Q 929 420, 720 418 Q 702 418, 702 400 Q 700 258, 702 116 Q 702 98, 720 98 Z" fill="none" stroke="#4ade80" stroke-width="1.8" />
+  </g>
+  <text x="726" y="128" fill="#86efac" class="header-title halo">Fixed Typed Arrays</text>
+  <text x="1132" y="128" text-anchor="end" fill="#4ade80" class="code-sm halo">O(1)</text>
+
+  <!-- 3D Buffer Cylinder 1: CountMin -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 744 152 L 744 212 A 185 11 0 0 0 1114 212 L 1114 152" fill="#16212c" stroke="#38bdf8" stroke-width="1.9" />
+    <ellipse cx="929" cy="152" rx="185" ry="11" fill="#1a2938" stroke="#38bdf8" stroke-width="1.9" />
+  </g>
+  <text x="929" y="182" text-anchor="middle" class="label-lg halo" style="fill:#7dd3fc;">CountMin Sketch Matrix</text>
+  <text x="929" y="204" text-anchor="middle" class="code-sm halo" style="fill:#f8fafc;">53.11 KB (Uint32Array)</text>
+
+  <!-- 3D Buffer Cylinder 2: Local HLL -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 744 242 L 744 302 A 185 11 0 0 0 1114 302 L 1114 242" fill="#13251b" class="pulse-slab" stroke="#4ade80" stroke-width="1.9" />
+    <ellipse cx="929" cy="242" rx="185" ry="11" fill="#183022" stroke="#4ade80" stroke-width="1.9" />
+  </g>
+  <text x="929" y="272" text-anchor="middle" class="label-lg halo" style="fill:#86efac;">Local HyperLogLog</text>
+  <text x="929" y="294" text-anchor="middle" class="code-sm halo" style="fill:#f8fafc;">16.00 KB (0.161% err)</text>
+
+  <!-- 3D Buffer Cylinder 3: Cloud Redis HLL -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 744 332 L 744 392 A 185 11 0 0 0 1114 392 L 1114 332" fill="#16212c" stroke="#60a5fa" stroke-width="1.9" />
+    <ellipse cx="929" cy="332" rx="185" ry="11" fill="#1b2a3b" stroke="#60a5fa" stroke-width="1.9" />
+  </g>
+  <text x="929" y="362" text-anchor="middle" class="label-lg halo" style="fill:#93c5fd;">Cloud Redis PFCOUNT</text>
+  <text x="929" y="384" text-anchor="middle" class="code-sm halo" style="fill:#f8fafc;">14.07 KB (0.831% err)</text>
+</svg>

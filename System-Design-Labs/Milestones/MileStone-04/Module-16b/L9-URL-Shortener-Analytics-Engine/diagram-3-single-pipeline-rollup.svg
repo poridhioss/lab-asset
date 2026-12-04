@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%">
+  <defs>
+    <filter id="hand-drawn" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;display=swap');
+      .title { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 32px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 21px; font-weight: 500; fill: #94a3b8; }
+      .label-lg { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 23px; font-weight: 700; fill: #f1f5f9; }
+      .label-sm { font-family: 'Caveat', 'Comic Sans MS', cursive; font-size: 18px; font-weight: 500; fill: #cbd5e1; }
+      .code-sm { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; font-weight: 600; fill: #e2e8f0; }
+      .halo { paint-order: stroke; stroke: #121212; stroke-width: 6px; stroke-linejoin: round; }
+      .flow-line { stroke-dasharray: 8 6; animation: flow 1.2s linear infinite; }
+      @keyframes flow {
+        to { stroke-dashoffset: -28; }
+      }
+      @keyframes pulse-glow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.92; }
+      }
+      .pulse { animation: pulse-glow 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="440" rx="18" fill="#121212" />
+  <rect x="14" y="14" width="1172" height="412" rx="14" fill="none" stroke="#262626" stroke-width="2" filter="url(#hand-drawn)" />
+
+  <!-- Title -->
+  <text x="600" y="48" text-anchor="middle" class="title halo">Single Pipeline &amp; Rollup</text>
+  <text x="600" y="76" text-anchor="middle" class="subtitle halo">200 Events in One RTT</text>
+
+  <!-- 1. Batch Queue Wheel (Left) -->
+  <g filter="url(#hand-drawn)">
+    <circle cx="136" cy="244" r="62" fill="#141e2b" stroke="#38bdf8" stroke-width="2.6" />
+    <circle cx="136" cy="244" r="28" fill="#121212" stroke="#475569" stroke-width="1.8" />
+    <line x1="136" y1="182" x2="136" y2="216" stroke="#334155" stroke-width="1.8" />
+    <line x1="198" y1="244" x2="164" y2="244" stroke="#334155" stroke-width="1.8" />
+    <line x1="136" y1="306" x2="136" y2="272" stroke="#334155" stroke-width="1.8" />
+    <line x1="74" y1="244" x2="108" y2="244" stroke="#334155" stroke-width="1.8" />
+    <circle cx="164" cy="208" r="7" fill="#38bdf8" class="pulse" />
+    <circle cx="164" cy="280" r="7" fill="#4ade80" />
+  </g>
+  <text x="136" y="249" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">200</text>
+  <text x="136" y="346" text-anchor="middle" class="label-lg halo">Batch Queue</text>
+  <text x="136" y="372" text-anchor="middle" class="label-sm halo" style="fill:#7dd3fc;">N Distinct URLs</text>
+
+  <!-- Arrow 1 -> Coalesce Chip -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 208 244 L 284 244" fill="none" stroke="#38bdf8" stroke-width="2.6" class="flow-line" />
+    <path d="M 272 236 L 287 244 L 272 252" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <!-- 2. Coalesce Silicon Hexagon (Center-Left) -->
+  <g filter="url(#hand-drawn)">
+    <line x1="342" y1="176" x2="342" y2="190" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="376" y1="176" x2="376" y2="190" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="410" y1="176" x2="410" y2="190" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="342" y1="298" x2="342" y2="312" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="376" y1="298" x2="376" y2="312" stroke="#94a3b8" stroke-width="2.8" />
+    <line x1="410" y1="298" x2="410" y2="312" stroke="#94a3b8" stroke-width="2.8" />
+    <polygon points="318,190 434,190 462,244 434,298 318,298 290,244" fill="#15241e" stroke="#4ade80" stroke-width="2.6" />
+  </g>
+  <text x="376" y="238" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">shardMap</text>
+  <text x="376" y="262" text-anchor="middle" class="code-sm halo" style="fill:#7dd3fc;">+ IP Sets</text>
+  <text x="376" y="346" text-anchor="middle" class="label-lg halo">Coalesce Pass</text>
+  <text x="376" y="372" text-anchor="middle" class="label-sm halo" style="fill:#86efac;">Fold Shards In RAM</text>
+
+  <!-- Thick Single Pipeline Pipe -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 472 244 L 628 244" fill="none" stroke="#4ade80" stroke-width="3.2" class="flow-line" />
+    <path d="M 616 235 L 631 244 L 616 253" fill="none" stroke="#4ade80" stroke-width="2.8" stroke-linecap="round" />
+  </g>
+  <text x="550" y="218" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">1 pipeline()</text>
+  <text x="550" y="274" text-anchor="middle" class="code-sm halo" style="fill:#fdba74;">84,479 ops/s</text>
+
+  <!-- 3. Cloud Redis 3D Cylinder (Center-Right) -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 644 188 L 644 298 A 86 16 0 0 0 816 298 L 816 188" fill="#211812" stroke="#fb923c" stroke-width="2.6" />
+    <ellipse cx="730" cy="188" rx="86" ry="16" fill="#291d15" stroke="#fb923c" stroke-width="2.6" />
+    <path d="M 644 246 A 86 16 0 0 0 816 246" fill="none" stroke="#fb923c" stroke-width="1.3" opacity="0.55" />
+  </g>
+  <text x="730" y="232" text-anchor="middle" class="code-sm halo" style="fill:#fdba74;">16x INCRBY</text>
+  <text x="730" y="282" text-anchor="middle" class="code-sm halo" style="fill:#86efac;">Global + PFADD</text>
+  <text x="730" y="346" text-anchor="middle" class="label-lg halo">Cloud Redis</text>
+
+  <!-- Rollup Connector + Hardware Clock Dial -->
+  <g filter="url(#hand-drawn)">
+    <path d="M 828 244 L 936 244" fill="none" stroke="#60a5fa" stroke-width="2.5" class="flow-line" />
+    <path d="M 924 236 L 939 244 L 924 252" fill="none" stroke="#60a5fa" stroke-width="2.3" stroke-linecap="round" />
+    <circle cx="882" cy="182" r="24" fill="#17202e" stroke="#60a5fa" stroke-width="2.2" />
+    <path d="M 882 168 L 882 182 L 892 188" fill="none" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" />
+  </g>
+  <text x="882" y="144" text-anchor="middle" class="code-sm halo" style="fill:#93c5fd;">1s dirtyIds</text>
+  <text x="882" y="274" text-anchor="middle" class="code-sm halo" style="fill:#93c5fd;">MGET / SET</text>
+
+  <!-- 4. O(1) Rollup Pill (Right) -->
+  <g filter="url(#hand-drawn)">
+    <rect x="952" y="204" width="192" height="80" rx="40" fill="#14231f" stroke="#4ade80" stroke-width="2.6" />
+  </g>
+  <text x="1048" y="238" text-anchor="middle" class="label-lg halo" style="fill:#86efac;">O(1) Rollup</text>
+  <text x="1048" y="264" text-anchor="middle" class="code-sm halo" style="fill:#cbd5e1;">Cached Totals</text>
+  <text x="1048" y="346" text-anchor="middle" class="label-lg halo">Dashboard Reads</text>
+</svg>
