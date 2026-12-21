@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>The corner test</title>
+<desc>A one kilometer radius excludes the northeast corner of the search box. A driver there is about 1.41 kilometers away.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#faf9f4"/>
+<rect x="116" y="73" width="392" height="392" rx="0" stroke="#152d37" fill="#f7e9df" stroke-width="2"/>
+<circle cx="312" cy="269" r="196" fill="#e2f2ea" stroke="#03785f" stroke-width="3"/>
+<path d="M312 269L496.46446609406723 84.53553390593274" stroke="#b4462c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M495.7573593128807 95.14213562373095L500 81L485.85786437626905 85.24264068711929" stroke="#b4462c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M312 269L312.0 451.0" stroke="#03785f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M305.0 443.0L312 456L319.0 443.0" stroke="#03785f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="312" cy="269" r="9" fill="#152d37" stroke="none" stroke-width="0"/>
+<circle cx="508" cy="73" r="8" fill="#b4462c" stroke="none" stroke-width="0"/>
+<g transform="translate(574 66) scale(1.02)">
+<path d="M-29 10V-2L-22 -9L-16 -21H16L22 -9L29 -2V10Z M-22 -9H22 M-21 0H-15 M15 0H21 M-22 11V17H-15V11 M22 11V17H15V11" stroke="#b4462c" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<text x="249" y="367" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="25" font-weight="600">1 km</text>
+<text x="244" y="261" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="26" font-weight="600">Mina</text>
+<text x="775" y="156" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="31" font-weight="600">Inside box</text>
+<text x="775" y="204" font-family="Arial, sans-serif" text-anchor="middle" fill="#b4462c" font-size="30" font-weight="600">1.41 km</text>
+<path d="M672 264H878" stroke="#cbd6d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="775" y="340" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="31" font-weight="600">Outside radius</text>
+<text x="775" y="388" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="29" font-weight="600">Limit 1 km</text></svg>

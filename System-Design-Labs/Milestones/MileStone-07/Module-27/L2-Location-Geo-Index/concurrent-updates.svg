@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>One winning update</title>
+<desc>Both requests read 814. Redis accepts 816 first. The stale attempt retries and rejects 815.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#fffef9"/>
+<text x="55" y="60" font-family="Georgia,serif" text-anchor="start" fill="#152d37" font-size="40" font-weight="500">One winning update</text>
+<text x="1025" y="53" font-family="Arial, sans-serif" text-anchor="end" fill="#152d37" font-size="23" font-weight="500">Time ↓</text>
+<text x="149" y="123" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="26" font-weight="600">Request A</text>
+<path d="M149 145V490" stroke="#cbd6d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 8"/>
+<text x="540" y="123" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="26" font-weight="600">Redis</text>
+<path d="M540 145V490" stroke="#cbd6d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 8"/>
+<text x="929" y="123" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="26" font-weight="600">Request B</text>
+<path d="M929 145V490" stroke="#cbd6d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="6 8"/>
+<path d="M540 188L154.0 188.0" stroke="#1760b6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M162.0 181.0L149 188L162.0 195.0" stroke="#1760b6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="540" cy="188" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<text x="344.5" y="177" font-family="Arial, sans-serif" text-anchor="middle" fill="#1760b6" font-size="23" font-weight="500">Read 814</text>
+<path d="M540 246L924.0 246.0" stroke="#1760b6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M916.0 253.0L929 246L916.0 239.0" stroke="#1760b6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="540" cy="246" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<text x="734.5" y="235" font-family="Arial, sans-serif" text-anchor="middle" fill="#1760b6" font-size="23" font-weight="500">Read 814</text>
+<path d="M929 304L545.0 304.0" stroke="#03785f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M553.0 297.0L540 304L553.0 311.0" stroke="#03785f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="929" cy="304" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<text x="734.5" y="293" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="23" font-weight="500">Save 816</text>
+<path d="M149 362L535.0 362.0" stroke="#b4462c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M527.0 369.0L540 362L527.0 355.0" stroke="#b4462c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="149" cy="362" r="6" fill="#b4462c" stroke="none" stroke-width="0"/>
+<text x="344.5" y="351" font-family="Arial, sans-serif" text-anchor="middle" fill="#b4462c" font-size="23" font-weight="500">Try 815</text>
+<path d="M540 420L154.0 420.0" stroke="#b4462c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M162.0 413.0L149 420L162.0 427.0" stroke="#b4462c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="540" cy="420" r="6" fill="#b4462c" stroke="none" stroke-width="0"/>
+<text x="344.5" y="409" font-family="Arial, sans-serif" text-anchor="middle" fill="#b4462c" font-size="23" font-weight="500">Retry</text>
+<path d="M540 478L154.0 478.0" stroke="#03785f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M162.0 471.0L149 478L162.0 485.0" stroke="#03785f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="540" cy="478" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<text x="344.5" y="467" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="23" font-weight="500">Read 816</text></svg>

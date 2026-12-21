@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>Nine cells</title>
+<desc>The same three by three area covers a one kilometer radius. A five kilometer radius also reaches a driver four cells east.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#faf9f4"/>
+<rect x="220.5" y="223.5" width="93" height="93" rx="0" stroke="none" fill="#a8d9c5" stroke-width="2"/>
+<path d="M96.5 99.5v341M96.5 99.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M127.5 99.5v341M96.5 130.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M158.5 99.5v341M96.5 161.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M189.5 99.5v341M96.5 192.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M220.5 99.5v341M96.5 223.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M251.5 99.5v341M96.5 254.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M282.5 99.5v341M96.5 285.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M313.5 99.5v341M96.5 316.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M344.5 99.5v341M96.5 347.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M375.5 99.5v341M96.5 378.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M406.5 99.5v341M96.5 409.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M437.5 99.5v341M96.5 440.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="267" cy="270" r="31" fill="none" stroke="#1760b6" stroke-width="3"/>
+<rect x="220.5" y="223.5" width="93" height="93" rx="0" stroke="#03785f" fill="none" stroke-width="3"/>
+<path d="M267 270L267.0 244.0" stroke="#1760b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M274.0 252.0L267 239L260.0 252.0" stroke="#1760b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="267" cy="270" r="7" fill="#152d37" stroke="none" stroke-width="0"/>
+<g transform="translate(391 270) scale(0.64)">
+<path d="M-29 10V-2L-22 -9L-16 -21H16L22 -9L29 -2V10Z M-22 -9H22 M-21 0H-15 M15 0H21 M-22 11V17H-15V11 M22 11V17H15V11" stroke="#9db1c4" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<text x="391" y="240" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="20" font-weight="600">B</text>
+<text x="267" y="59" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="29" font-weight="600">1 km radius</text>
+<text x="267" y="497" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="26" font-weight="600">Full coverage</text>
+<rect x="766.5" y="223.5" width="93" height="93" rx="0" stroke="none" fill="#a8d9c5" stroke-width="2"/>
+<path d="M642.5 99.5v341M642.5 99.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M673.5 99.5v341M642.5 130.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M704.5 99.5v341M642.5 161.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M735.5 99.5v341M642.5 192.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M766.5 99.5v341M642.5 223.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M797.5 99.5v341M642.5 254.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M828.5 99.5v341M642.5 285.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M859.5 99.5v341M642.5 316.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M890.5 99.5v341M642.5 347.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M921.5 99.5v341M642.5 378.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M952.5 99.5v341M642.5 409.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M983.5 99.5v341M642.5 440.5h341" stroke="#cedad8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="813" cy="270" r="155" fill="none" stroke="#1760b6" stroke-width="3"/>
+<rect x="766.5" y="223.5" width="93" height="93" rx="0" stroke="#03785f" fill="none" stroke-width="3"/>
+<path d="M813 270L813.0 120.0" stroke="#1760b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M820.0 128.0L813 115L806.0 128.0" stroke="#1760b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="813" cy="270" r="7" fill="#152d37" stroke="none" stroke-width="0"/>
+<g transform="translate(937 270) scale(0.64)">
+<path d="M-29 10V-2L-22 -9L-16 -21H16L22 -9L29 -2V10Z M-22 -9H22 M-21 0H-15 M15 0H21 M-22 11V17H-15V11 M22 11V17H15V11" stroke="#b4462c" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<text x="937" y="240" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="20" font-weight="600">B</text>
+<text x="813" y="59" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="29" font-weight="600">5 km radius</text>
+<text x="813" y="497" font-family="Arial, sans-serif" text-anchor="middle" fill="#b4462c" font-size="26" font-weight="600">B beyond nine</text></svg>

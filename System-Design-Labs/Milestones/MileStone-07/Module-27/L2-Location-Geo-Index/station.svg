@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>Station pickup</title>
+<desc>Mina waits near a station entrance. Mina sees three cars, but only a fresh report can keep a car eligible.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#121212"/>
+<defs>
+  <filter id="hand-drawn" x="-4%" y="-5%" width="108%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="7" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <style>
+
+    text {font-family:Caveat,'Bradley Hand','Segoe Print','Comic Sans MS',cursive;font-weight:600}
+    .halo {paint-order:stroke;stroke:#121212;stroke-width:8px;stroke-linejoin:round}
+  </style>
+</defs>
+<rect x="8" y="8" width="1064" height="524" rx="18" stroke="#262626" fill="none" stroke-width="3"/>
+<g filter="url(#hand-drawn)">
+<path d="M70 246 Q535 236 1010 249" stroke="#363636" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M70 246 Q535 236 1010 249" stroke="#363636" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M70 367 Q535 357 1010 370" stroke="#363636" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M70 367 Q535 357 1010 370" stroke="#363636" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M340 77Q338 215 344 463" stroke="#333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M340 77Q338 215 344 463" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M718 77Q716 215 722 463" stroke="#333" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M718 77Q716 215 722 463" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M118 241V140L218 75L317 139V241ZM100 147L216 63L332 146M131 158H305M173 240V187H262V240M217 189V239M112 240H320" stroke="#f2eadc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M118 241V140L218 75L317 139V241ZM100 147L216 63L332 146M131 158H305M173 240V187H262V240M217 189V239M112 240H320" stroke="#f2eadc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M135 181h13v28h-13Z" stroke="#f2eadc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M135 181h13v28h-13Z" stroke="#f2eadc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M277 181h13v28h-13Z" stroke="#f2eadc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M277 181h13v28h-13Z" stroke="#f2eadc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<circle cx="217" cy="127" r="20" fill="#121212" stroke="#f2eadc" stroke-width="3"/>
+<path d="M217 115v12l9 5" stroke="#f2eadc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M217 115v12l9 5" stroke="#f2eadc" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M155 264l-8 79" stroke="#3f3f3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M176 264l-8 79" stroke="#3f3f3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M197 264l-8 79" stroke="#3f3f3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M218 264l-8 79" stroke="#3f3f3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M239 264l-8 79" stroke="#3f3f3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M260 264l-8 79" stroke="#3f3f3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M281 264l-8 79" stroke="#3f3f3f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(466 310) scale(1)">
+<path d="M-69 9Q-70 -10 -50 -12L-31 -36Q-16 -42 15 -39L40 -15Q74 -11 70 14L-68 16Z" stroke="#76e6ac" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#121212" />
+<path d="M-69 9Q-70 -10 -50 -12L-31 -36Q-16 -42 15 -39L40 -15Q74 -11 70 14L-68 16Z" stroke="#76e6ac" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M-42 -13L-27 -30H-10V-12ZM0 -31H12L29 -13H0ZM-5 -6V10M2 -3H10M58 -2H67" stroke="#76e6ac" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-42 -13L-27 -30H-10V-12ZM0 -31H12L29 -13H0ZM-5 -6V10M2 -3H10M58 -2H67" stroke="#76e6ac" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<circle cx="-40" cy="16" r="13" fill="#121212" stroke="#76e6ac" stroke-width="3"/>
+<circle cx="-39" cy="15" r="10" fill="none" stroke="#76e6ac" stroke-width="1.4"/>
+<circle cx="-40" cy="16" r="4" fill="#76e6ac" stroke="none" stroke-width="0"/>
+<circle cx="40" cy="16" r="13" fill="#121212" stroke="#76e6ac" stroke-width="3"/>
+<circle cx="41" cy="15" r="10" fill="none" stroke="#76e6ac" stroke-width="1.4"/>
+<circle cx="40" cy="16" r="4" fill="#76e6ac" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(807 183) scale(0.81)">
+<path d="M-69 9Q-70 -10 -50 -12L-31 -36Q-16 -42 15 -39L40 -15Q74 -11 70 14L-68 16Z" stroke="#ffb573" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#121212" />
+<path d="M-69 9Q-70 -10 -50 -12L-31 -36Q-16 -42 15 -39L40 -15Q74 -11 70 14L-68 16Z" stroke="#ffb573" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M-42 -13L-27 -30H-10V-12ZM0 -31H12L29 -13H0ZM-5 -6V10M2 -3H10M58 -2H67" stroke="#ffb573" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-42 -13L-27 -30H-10V-12ZM0 -31H12L29 -13H0ZM-5 -6V10M2 -3H10M58 -2H67" stroke="#ffb573" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<circle cx="-40" cy="16" r="13" fill="#121212" stroke="#ffb573" stroke-width="3"/>
+<circle cx="-39" cy="15" r="10" fill="none" stroke="#ffb573" stroke-width="1.4"/>
+<circle cx="-40" cy="16" r="4" fill="#ffb573" stroke="none" stroke-width="0"/>
+<circle cx="40" cy="16" r="13" fill="#121212" stroke="#ffb573" stroke-width="3"/>
+<circle cx="41" cy="15" r="10" fill="none" stroke="#ffb573" stroke-width="1.4"/>
+<circle cx="40" cy="16" r="4" fill="#ffb573" stroke="none" stroke-width="0"/>
+</g>
+<g transform="translate(860 409) scale(0.86)">
+<path d="M-69 9Q-70 -10 -50 -12L-31 -36Q-16 -42 15 -39L40 -15Q74 -11 70 14L-68 16Z" stroke="#ffb573" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#121212" />
+<path d="M-69 9Q-70 -10 -50 -12L-31 -36Q-16 -42 15 -39L40 -15Q74 -11 70 14L-68 16Z" stroke="#ffb573" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<path d="M-42 -13L-27 -30H-10V-12ZM0 -31H12L29 -13H0ZM-5 -6V10M2 -3H10M58 -2H67" stroke="#ffb573" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M-42 -13L-27 -30H-10V-12ZM0 -31H12L29 -13H0ZM-5 -6V10M2 -3H10M58 -2H67" stroke="#ffb573" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<circle cx="-40" cy="16" r="13" fill="#121212" stroke="#ffb573" stroke-width="3"/>
+<circle cx="-39" cy="15" r="10" fill="none" stroke="#ffb573" stroke-width="1.4"/>
+<circle cx="-40" cy="16" r="4" fill="#ffb573" stroke="none" stroke-width="0"/>
+<circle cx="40" cy="16" r="13" fill="#121212" stroke="#ffb573" stroke-width="3"/>
+<circle cx="41" cy="15" r="10" fill="none" stroke="#ffb573" stroke-width="1.4"/>
+<circle cx="40" cy="16" r="4" fill="#ffb573" stroke="none" stroke-width="0"/>
+</g>
+<path d="M335 310Q295 255 312 230C332 206 372 223 358 256Z" stroke="#70cafa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#121212" />
+<path d="M335 310Q295 255 312 230C332 206 372 223 358 256Z" stroke="#70cafa" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+<circle cx="335" cy="244" r="8" fill="#70cafa" stroke="none" stroke-width="0"/>
+<path d="M396 310L354.0 310.0" stroke="#76e6ac" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M362.0 303.0L349 310L362.0 317.0" stroke="#76e6ac" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M729 182Q685 182 656 268" stroke="#ffb573" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M784 409Q670 405 656 330" stroke="#ffb573" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M649 252l6 18 12 -14M649 345l6 -18 11 14" stroke="#ffb573" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M649 252l6 18 12 -14M649 345l6 -18 11 14" stroke="#ffb573" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity=".56" transform="translate(2 -1.8)"/>
+</g>
+<text x="217" y="47" font-family="Caveat,Bradley Hand,Comic Sans MS,cursive" text-anchor="middle" fill="#f2eadc" font-size="31" font-weight="600">Station</text>
+<text x="337" y="422" font-family="Caveat,Bradley Hand,Comic Sans MS,cursive" text-anchor="middle" fill="#70cafa" font-size="34" font-weight="600">Mina</text>
+<text x="472" y="224" font-family="Caveat,Bradley Hand,Comic Sans MS,cursive" text-anchor="middle" fill="#76e6ac" font-size="34" font-weight="600">Driver B</text>
+<text x="805" y="95" font-family="Caveat,Bradley Hand,Comic Sans MS,cursive" text-anchor="middle" fill="#ffb573" font-size="33" font-weight="600">Last report?</text></svg>

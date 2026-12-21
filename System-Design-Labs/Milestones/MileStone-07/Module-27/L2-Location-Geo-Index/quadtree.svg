@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>Quadtree</title>
+<desc>The same positions occupy four broad regions at first. Only the crowded northeast quadrant subdivides twice.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#faf9f4"/>
+<path d="M102 98v320M102 98h320" stroke="#152d37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M262 98v320M102 258h320" stroke="#152d37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M422 98v320M102 418h320" stroke="#152d37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="142" cy="148" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="210" cy="219" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="197" cy="367" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="400" cy="393" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="322" cy="218" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="311" cy="153" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="384" cy="217" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="378" cy="130" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="392" cy="162" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="398" cy="134" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="412" cy="119" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="407" cy="167" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="364" cy="163" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="359" cy="124" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<text x="262" y="479" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="30" font-weight="600">Four regions</text>
+<path d="M658 98v320M658 98h320" stroke="#152d37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M818 98v320M658 258h320" stroke="#152d37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M978 98v320M658 418h320" stroke="#152d37" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="898" y="98" width="80" height="80" rx="0" stroke="none" fill="#ceede3" stroke-width="2"/>
+<path d="M818 98v160M818 98h160" stroke="#03785f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M898 98v160M818 178h160" stroke="#03785f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M978 98v160M818 258h160" stroke="#03785f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M898 98v80M898 98h80" stroke="#03785f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M938 98v80M898 138h80" stroke="#03785f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M978 98v80M898 178h80" stroke="#03785f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="698" cy="148" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="766" cy="219" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="753" cy="367" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="956" cy="393" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="878" cy="218" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="867" cy="153" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="940" cy="217" r="6" fill="#1760b6" stroke="none" stroke-width="0"/>
+<circle cx="934" cy="130" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="948" cy="162" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="954" cy="134" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="968" cy="119" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="963" cy="167" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="920" cy="163" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<circle cx="915" cy="124" r="6" fill="#03785f" stroke="none" stroke-width="0"/>
+<text x="818" y="479" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="30" font-weight="600">Finer near B</text>
+<path d="M472 258L603.0 258.0" stroke="#03785f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M595.0 265.0L608 258L595.0 251.0" stroke="#03785f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="540" y="225" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="25" font-weight="600">Split</text>
+<text x="820" y="65" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="26" font-weight="600">B</text>
+<path d="M838 55Q878 52 917 116" stroke="#03785f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="915" cy="124" r="11" fill="none" stroke="#03785f" stroke-width="2"/></svg>

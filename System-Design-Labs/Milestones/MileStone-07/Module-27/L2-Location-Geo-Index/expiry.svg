@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>Twelve seconds</title>
+<desc>The raw geographical entry stays. B disappears from eligible results after twelve seconds without a fresh heartbeat.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@keyframes fade{0%,32%,100%{opacity:1}39%,94%{opacity:0}}
+@keyframes appear{0%,39%,94%,100%{opacity:0}46%,87%{opacity:1}}
+.first{opacity:0;animation:fade 7s infinite}
+.last{animation:appear 7s infinite}
+@media(prefers-reduced-motion:reduce){.flow,.first,.last{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#0b1626"/>
+<text x="162" y="71" font-family="Arial, sans-serif" text-anchor="middle" fill="#eef5ff" font-size="29" font-weight="600">Geo index</text>
+<text x="540" y="71" font-family="Arial, sans-serif" text-anchor="middle" fill="#eef5ff" font-size="29" font-weight="600">Live record</text>
+<text x="917" y="71" font-family="Arial, sans-serif" text-anchor="middle" fill="#eef5ff" font-size="29" font-weight="600">Pickup list</text>
+<g transform="translate(162 224) scale(2.2)">
+<path d="M-28 -11L0 -24L28 -11L0 2Z M-28 0L0 13L28 0 M-28 11L0 24L28 11" stroke="#78caff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<text x="162" y="371" font-family="Arial, sans-serif" text-anchor="middle" fill="#78caff" font-size="30" font-weight="600">B stays</text>
+<circle cx="540" cy="223" r="80" fill="none" stroke="#9db1c4" stroke-width="3"/>
+<path d="M607.0 223.0l7.0 0.0" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M598.0237020535574 256.5l6.062177826491071 3.4999999999999996" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M573.5 281.0237020535574l3.500000000000001 6.06217782649107" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M540.0 290.0l4.286263797015736e-16 7.0" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M506.5 281.0237020535574l-3.4999999999999987 6.062177826491071" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M481.9762979464426 256.5l-6.062177826491071 3.4999999999999996" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M473.0 223.0l-7.0 8.572527594031472e-16" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M481.9762979464426 189.5l-6.062177826491071 -3.4999999999999982" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M506.5 164.97629794644263l-3.500000000000003 -6.062177826491069" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M540.0 156.0l-1.2858791391047208e-15 -7.0" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M573.5 164.97629794644263l3.500000000000001 -6.06217782649107" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M598.0237020535574 189.49999999999997l6.062177826491069 -3.500000000000003" stroke="#9db1c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M540 222V174M540 222l34 23" stroke="#ffbc73" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="540" cy="222" r="7" fill="#ffbc73" stroke="none" stroke-width="0"/>
+<path d="M264 223L418.0 223.0" stroke="#78caff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M410.0 230.0L423 223L410.0 216.0" stroke="#78caff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g class="first">
+<text x="540" y="371" font-family="Arial, sans-serif" text-anchor="middle" fill="#60e4c1" font-size="30" font-weight="600">Fresh</text>
+<path d="M653 223L803.0 223.0" stroke="#60e4c1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M795.0 230.0L808 223L795.0 216.0" stroke="#60e4c1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(917 228) scale(2)">
+<path d="M-29 10V-2L-22 -9L-16 -21H16L22 -9L29 -2V10Z M-22 -9H22 M-21 0H-15 M15 0H21 M-22 11V17H-15V11 M22 11V17H15V11" stroke="#60e4c1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<text x="917" y="371" font-family="Arial, sans-serif" text-anchor="middle" fill="#60e4c1" font-size="30" font-weight="600">B eligible</text>
+<text x="540" y="479" font-family="Arial, sans-serif" text-anchor="middle" fill="#eef5ff" font-size="27" font-weight="600">0 seconds</text>
+</g>
+<g class="last">
+<text x="540" y="371" font-family="Arial, sans-serif" text-anchor="middle" fill="#ffbc73" font-size="30" font-weight="600">Expired</text>
+<path d="M653 223H734" stroke="#ffbc73" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M738 205v36" stroke="#ffbc73" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="917" cy="223" r="51" fill="none" stroke="#ffbc73" stroke-width="4"/>
+<path d="M891 223h52" stroke="#ffbc73" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="917" y="371" font-family="Arial, sans-serif" text-anchor="middle" fill="#ffbc73" font-size="30" font-weight="600">No drivers</text>
+<text x="540" y="479" font-family="Arial, sans-serif" text-anchor="middle" fill="#eef5ff" font-size="27" font-weight="600">12 seconds</text>
+</g></svg>

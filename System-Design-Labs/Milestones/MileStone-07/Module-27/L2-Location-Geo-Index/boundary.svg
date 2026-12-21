@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img"><title>Across the street</title><style>
+@keyframes travel { to { stroke-dashoffset: -28; } }
+.stream { stroke-dasharray: 8 6; animation: travel 1.2s linear infinite; }
+@media (prefers-reduced-motion: reduce) { .stream { animation: none; stroke-dasharray: none; } }
+</style><desc>Mina searches 100 meters. Driver B is 40.72 meters away across the cell edge. Searching only Mina’s cell misses B.</desc><rect width="1080" height="540" fill="#121212"/><defs>
+  <filter id="hand-drawn" x="-4%" y="-5%" width="108%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="7" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.0" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <style>
+
+    text {font-family:Caveat,'Bradley Hand','Segoe Print','Comic Sans MS',cursive;font-weight:600}
+    .halo {paint-order:stroke;stroke:#121212;stroke-width:8px;stroke-linejoin:round}
+  </style>
+</defs><rect x="8" y="8" width="1064" height="524" rx="18" stroke="#262626" stroke-width="3" fill="none"/><g filter="url(#hand-drawn)" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M201 93q-5 180 0 355" stroke="#282828" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M450 93q-5 180 0 355" stroke="#282828" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M724 93q-5 180 0 355" stroke="#282828" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M909 93q-5 180 0 355" stroke="#282828" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M82 154Q523 146 992 157" stroke="#282828" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M82 267Q523 259 992 270" stroke="#282828" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M82 380Q523 372 992 383" stroke="#282828" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M487 49q-8 210 0 411" stroke="#f6f2de" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"  stroke-dasharray="8 6"/><path d="M489 49q-8 210 0 411" stroke="#f6f2de" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" fill="none"  stroke-dasharray="8 6"/><path d="M269 267C264 24 638 24 633 267C637 509 265 509 269 267Z" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M265 267C265 30 641 19 636 267C638 512 266 505 265 267Z" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" /><g transform="translate(450 234) rotate(0) scale(1.06)">
+<g transform="translate(0 32) rotate(0) scale(1)">
+<path d="M-22 0 C-22 -5.2 22 -5.5 22 0 C22 5.2 -22 5.4 -22 0Z" stroke="#38bdf8" stroke-width="1.7" fill="none" opacity="0.6"/>
+<path d="M-22 0 C-22 -5.2 22 -5.5 22 0 C22 5.2 -22 5.4 -22 0Z" stroke="#38bdf8" stroke-width="1.25" opacity="0.28" transform="translate(-1.8 -1.4)"/>
+</g>
+<path d="M0 30Q-35 -5 -20 -24C-3 -47 39 -28 18 2Z" stroke="#38bdf8" stroke-width="3" fill="#121212" opacity="1"/>
+<path d="M0 30Q-35 -5 -20 -24C-3 -47 39 -28 18 2Z" stroke="#38bdf8" stroke-width="1.25" opacity="0.47" transform="translate(-1.8 1.5)"/>
+<g transform="translate(0 -12) rotate(0) scale(1)">
+<path d="M-8 0 C-8 -10.5 8 -11.0 8 0 C8 10.4 -8 10.8 -8 0Z" stroke="#38bdf8" stroke-width="3" fill="#38bdf8" opacity="1"/>
+<path d="M-8 0 C-8 -10.5 8 -11.0 8 0 C8 10.4 -8 10.8 -8 0Z" stroke="#38bdf8" stroke-width="1.25" opacity="0.47" transform="translate(1.7 1.5)"/>
+</g>
+</g>
+<g transform="translate(808 263) rotate(-6) scale(0.89)">
+<path d="M-55 9Q-56 -7 -48 -10L-34 -13 -20 -29Q-13 -33 12 -30L32 -11Q54 -9 56 3L55 15Q0 19 -54 15Z" stroke="#4ade80" stroke-width="3" fill="#121212" opacity="1"/>
+<path d="M-55 9Q-56 -7 -48 -10L-34 -13 -20 -29Q-13 -33 12 -30L32 -11Q54 -9 56 3L55 15Q0 19 -54 15Z" stroke="#4ade80" stroke-width="1.25" opacity="0.47" transform="translate(-1.8 -1.4)"/>
+<path d="M-26 -12L-16 -25H-6V-12ZM2 -25L11 -24 24 -12H2ZM-5 -5V9M4 -4h6M44 0l10 1M-54 -2h6" stroke="#4ade80" stroke-width="2" fill="none" opacity="1"/>
+<path d="M-26 -12L-16 -25H-6V-12ZM2 -25L11 -24 24 -12H2ZM-5 -5V9M4 -4h6M44 0l10 1M-54 -2h6" stroke="#4ade80" stroke-width="1.25" opacity="0.47" transform="translate(-1.8 -1.4)"/>
+<g transform="translate(-32 16) rotate(0) scale(1)">
+<path d="M-11 0 C-11 -14.4 11 -15.1 11 0 C11 14.3 -11 14.9 -11 0Z" stroke="#4ade80" stroke-width="3" fill="#121212" opacity="1"/>
+<path d="M-11 0 C-11 -14.4 11 -15.1 11 0 C11 14.3 -11 14.9 -11 0Z" stroke="#4ade80" stroke-width="1.25" opacity="0.47" transform="translate(-1.8 1.5)"/>
+</g>
+<g transform="translate(-32 16) rotate(0) scale(1)">
+<path d="M-3 0 C-3 -3.9 3 -4.1 3 0 C3 3.9 -3 4.1 -3 0Z" stroke="#4ade80" stroke-width="1" fill="#4ade80" opacity="1"/>
+<path d="M-3 0 C-3 -3.9 3 -4.1 3 0 C3 3.9 -3 4.1 -3 0Z" stroke="#4ade80" stroke-width="1.25" opacity="0.47" transform="translate(1.7 -1.4)"/>
+</g>
+<g transform="translate(32 16) rotate(0) scale(1)">
+<path d="M-11 0 C-11 -14.4 11 -15.1 11 0 C11 14.3 -11 14.9 -11 0Z" stroke="#4ade80" stroke-width="3" fill="#121212" opacity="1"/>
+<path d="M-11 0 C-11 -14.4 11 -15.1 11 0 C11 14.3 -11 14.9 -11 0Z" stroke="#4ade80" stroke-width="1.25" opacity="0.47" transform="translate(-1.8 1.5)"/>
+</g>
+<g transform="translate(32 16) rotate(0) scale(1)">
+<path d="M-3 0 C-3 -3.9 3 -4.1 3 0 C3 3.9 -3 4.1 -3 0Z" stroke="#4ade80" stroke-width="1" fill="#4ade80" opacity="1"/>
+<path d="M-3 0 C-3 -3.9 3 -4.1 3 0 C3 3.9 -3 4.1 -3 0Z" stroke="#4ade80" stroke-width="1.25" opacity="0.47" transform="translate(1.7 -1.4)"/>
+</g>
+<path d="M-64 2h-8" stroke="#4ade80" stroke-width="2" fill="none" opacity="1"/>
+<path d="M-64 2h-8" stroke="#4ade80" stroke-width="1.25" opacity="0.47" transform="translate(-1.8 1.5)"/>
+</g>
+<circle cx="524" cy="267" r="7" fill="#4ade80" stroke="none" stroke-width="0"/><path d="M450 305v-10m0 10h74v-10" stroke="#f6f2de" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path class="stream" d="M730 258Q630 240 540 266" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M553 254l-15 12 19 6" stroke="#4ade80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path class="stream" d="M220 180q21 -12 76 -15" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M283 157l16 8 -14 10" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" /></g><rect x="403" y="319" width="168" height="40" fill="#121212"/><g class="halo"><text x="159" y="227" font-family="Arial, sans-serif" text-anchor="middle" fill="#38bdf8" font-size="34" font-weight="600">100 m radius</text><text x="413" y="187" font-family="Arial, sans-serif" text-anchor="middle" fill="#38bdf8" font-size="34" font-weight="600">Mina</text><text x="486" y="349" font-family="Arial, sans-serif" text-anchor="middle" fill="#f6f2de" font-size="34" font-weight="600">40.72 m</text><text x="810" y="201" font-family="Arial, sans-serif" text-anchor="middle" fill="#4ade80" font-size="34" font-weight="600">Driver B</text><text x="487" y="492" font-family="Arial, sans-serif" text-anchor="middle" fill="#f6f2de" font-size="34" font-weight="600">Cell edge</text></g></svg>

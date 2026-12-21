@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>Stadium exit</title>
+<desc>One location update goes to a single subdivision. A nearby search must visit all four subdivisions.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#faf7eb"/>
+<text x="263" y="65" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="32" font-weight="600">One write</text>
+<path d="M103 283H188 Q219 283 245 262.3 T318 237H410" stroke="#1760b6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M103 283H188 Q219 283 245 262.3 T318 237H410" stroke="#fffae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M365 231l7 6 -7 6" stroke="#faf9f4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="410" cy="144" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="453" y="152" font-family="Arial, sans-serif" text-anchor="middle" fill="#a1aeba" font-size="26" font-weight="600">0</text>
+<circle cx="410" cy="237" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="453" y="245" font-family="Arial, sans-serif" text-anchor="middle" fill="#1760b6" font-size="26" font-weight="600">1</text>
+<circle cx="410" cy="330" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="453" y="338" font-family="Arial, sans-serif" text-anchor="middle" fill="#a1aeba" font-size="26" font-weight="600">2</text>
+<circle cx="410" cy="423" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="453" y="431" font-family="Arial, sans-serif" text-anchor="middle" fill="#a1aeba" font-size="26" font-weight="600">3</text>
+<circle cx="103" cy="283" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<g transform="translate(103 216) scale(1.2)">
+<path d="M-29 10V-2L-22 -9L-16 -21H16L22 -9L29 -2V10Z M-22 -9H22 M-21 0H-15 M15 0H21 M-22 11V17H-15V11 M22 11V17H15V11" stroke="#1760b6" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<text x="103" y="352" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="26" font-weight="600">B</text>
+<text x="262" y="498" font-family="Arial, sans-serif" text-anchor="middle" fill="#1760b6" font-size="25" font-weight="600">One key</text>
+<text x="806" y="65" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="32" font-weight="600">One search</text>
+<path d="M646 283H731 Q762 283 788 220.45 T861 144H953" stroke="#03785f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M646 283H731 Q762 283 788 220.45 T861 144H953" stroke="#fffae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M908 138l7 6 -7 6" stroke="#faf9f4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M646 283H731 Q762 283 788 262.3 T861 237H953" stroke="#03785f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M646 283H731 Q762 283 788 262.3 T861 237H953" stroke="#fffae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M908 231l7 6 -7 6" stroke="#faf9f4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M646 283H731 Q762 283 788 304.15 T861 330H953" stroke="#03785f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M646 283H731 Q762 283 788 304.15 T861 330H953" stroke="#fffae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M908 324l7 6 -7 6" stroke="#faf9f4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M646 283H731 Q762 283 788 346.0 T861 423H953" stroke="#03785f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M646 283H731 Q762 283 788 346.0 T861 423H953" stroke="#fffae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M908 417l7 6 -7 6" stroke="#faf9f4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="953" cy="144" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="996" y="152" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="26" font-weight="600">0</text>
+<circle cx="953" cy="237" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="996" y="245" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="26" font-weight="600">1</text>
+<circle cx="953" cy="330" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="996" y="338" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="26" font-weight="600">2</text>
+<circle cx="953" cy="423" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="996" y="431" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="26" font-weight="600">3</text>
+<circle cx="646" cy="283" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<g transform="translate(646 216) scale(1.2)">
+<path d="M0 25Q-20 5 -20 -6A20 20 0 1 1 20 -6Q20 5 0 25Z M-7 -6A7 7 0 1 1 7 -6A7 7 0 1 1 -7 -6" stroke="#03785f" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<text x="646" y="352" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="26" font-weight="600">Mina</text>
+<text x="805" y="498" font-family="Arial, sans-serif" text-anchor="middle" fill="#03785f" font-size="25" font-weight="600">Four keys</text>
+<path d="M539 92V457" stroke="#cbd6d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>Late report</title>
+<desc>The phone sends 814, 815 and 816. Delay reverses the last two arrivals. The service keeps 816.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@media(prefers-reduced-motion:reduce){.flow{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#faf9f4"/>
+<text x="184" y="69" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="31" font-weight="600">Phone sends</text>
+<text x="850" y="69" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="31" font-weight="600">Service receives</text>
+<path d="M194 147H310C480 147 515 147 687 147H784" stroke="#faf9f4" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M194 147H310C480 147 515 147 687 147H784" stroke="#03785f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M194 147H310C480 147 515 147 687 147H784" stroke="#fffae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<circle cx="194" cy="147" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<circle cx="784" cy="147" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="116" y="156" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="30" font-weight="600">814</text>
+<text x="850" y="156" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="28" font-weight="600">814</text>
+<text x="905" y="155" font-family="Arial, sans-serif" text-anchor="start" fill="#03785f" font-size="23" font-weight="600">Saved</text>
+<path d="M735 141l6 6 -6 6" stroke="#faf9f4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M194 273H310C480 273 515 409 687 409H784" stroke="#faf9f4" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M194 273H310C480 273 515 409 687 409H784" stroke="#b4462c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M194 273H310C480 273 515 409 687 409H784" stroke="#fffae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<circle cx="194" cy="273" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<circle cx="784" cy="409" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="116" y="282" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="30" font-weight="600">815</text>
+<text x="850" y="418" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="28" font-weight="600">815</text>
+<text x="905" y="417" font-family="Arial, sans-serif" text-anchor="start" fill="#b4462c" font-size="23" font-weight="600">Too late</text>
+<path d="M735 403l6 6 -6 6" stroke="#faf9f4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M194 409H310C480 409 515 273 687 273H784" stroke="#faf9f4" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M194 409H310C480 409 515 273 687 273H784" stroke="#1760b6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M194 409H310C480 409 515 273 687 273H784" stroke="#fffae6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<circle cx="194" cy="409" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<circle cx="784" cy="273" r="16" fill="#faf9f4" stroke="#152d37" stroke-width="5"/>
+<text x="116" y="418" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="30" font-weight="600">816</text>
+<text x="850" y="282" font-family="Arial, sans-serif" text-anchor="middle" fill="#152d37" font-size="28" font-weight="600">816</text>
+<text x="905" y="281" font-family="Arial, sans-serif" text-anchor="start" fill="#1760b6" font-size="23" font-weight="600">Saved</text>
+<path d="M735 267l6 6 -6 6" stroke="#faf9f4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="516" y="495" font-family="Arial, sans-serif" text-anchor="middle" fill="#1760b6" font-size="26" font-weight="600">Current position   816</text></svg>

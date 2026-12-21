@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="540" viewBox="0 0 1080 540" role="img">
+<title>Missing owner</title>
+<desc>The middle owner goes offline. 563 and 315 cars remain reachable. Restoring 286 brings the result back to 1,164.</desc>
+<style>
+@keyframes flow{to{stroke-dashoffset:-28}}
+.flow{stroke-dasharray:8 6;animation:flow 1.2s linear infinite}
+@keyframes fade{0%,32%,100%{opacity:1}39%,94%{opacity:0}}
+@keyframes appear{0%,39%,94%,100%{opacity:0}46%,87%{opacity:1}}
+.first{opacity:0;animation:fade 7s infinite}
+.last{animation:appear 7s infinite}
+@media(prefers-reduced-motion:reduce){.flow,.first,.last{animation:none}.flow{stroke-dasharray:none}}
+</style>
+<rect width="1080" height="540" fill="#0b1626"/>
+<text x="542" y="56" font-family="Arial, sans-serif" text-anchor="middle" fill="#eef5ff" font-size="30" font-weight="600">Nearby drivers</text>
+<path d="M144 191v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="193" cy="191" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<path d="M144 171v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="193" cy="171" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<path d="M144 151v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="193" cy="151" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<text x="193" y="269" font-family="Arial, sans-serif" text-anchor="middle" fill="#60e4c1" font-size="30" font-weight="600">563</text>
+<path d="M193 302L424.24957663497685 384.3231244165878" stroke="#60e4c1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M414.3652734341627 388.2347161941607L428.96 386L419.0605250677169 375.04553077209584" stroke="#60e4c1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="193" y="102" font-family="Arial, sans-serif" text-anchor="middle" fill="#9db1c4" font-size="23" font-weight="600">6381</text>
+<g class="first">
+<path d="M491 191v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="540" cy="191" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<path d="M491 171v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="540" cy="171" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<path d="M491 151v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="540" cy="151" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<text x="540" y="269" font-family="Arial, sans-serif" text-anchor="middle" fill="#60e4c1" font-size="30" font-weight="600">286</text>
+<path d="M540 302L540.0 381.0" stroke="#60e4c1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M533.0 373.0L540.0 386L547.0 373.0" stroke="#60e4c1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<g class="last">
+<path d="M491 191v16a49 17 0 0 0 98 0v-16" stroke="#778699" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="540" cy="191" rx="49" ry="17" stroke="#778699" stroke-width="2.3" fill="#0e1f2e"/>
+<path d="M491 171v16a49 17 0 0 0 98 0v-16" stroke="#778699" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="540" cy="171" rx="49" ry="17" stroke="#778699" stroke-width="2.3" fill="#0e1f2e"/>
+<path d="M491 151v16a49 17 0 0 0 98 0v-16" stroke="#778699" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="540" cy="151" rx="49" ry="17" stroke="#778699" stroke-width="2.3" fill="#0e1f2e"/>
+<circle cx="540" cy="181" r="34" fill="#0b1626" stroke="#ffbc73" stroke-width="3"/>
+<path d="M524 165l32 32M556 165l-32 32" stroke="#ffbc73" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="540" y="269" font-family="Arial, sans-serif" text-anchor="middle" fill="#ffbc73" font-size="27" font-weight="600">286 missing</text>
+</g>
+<text x="540" y="102" font-family="Arial, sans-serif" text-anchor="middle" fill="#9db1c4" font-size="23" font-weight="600">6382</text>
+<path d="M838 191v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="887" cy="191" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<path d="M838 171v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="887" cy="171" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<path d="M838 151v16a49 17 0 0 0 98 0v-16" stroke="#60e4c1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#193243" />
+<ellipse cx="887" cy="151" rx="49" ry="17" stroke="#60e4c1" stroke-width="2.3" fill="#0e1f2e"/>
+<text x="887" y="269" font-family="Arial, sans-serif" text-anchor="middle" fill="#60e4c1" font-size="30" font-weight="600">315</text>
+<path d="M887 302L655.7504233650232 384.3231244165878" stroke="#60e4c1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" class="flow"/>
+<path d="M660.9394749322831 375.04553077209584L651.04 386L665.6347265658372 388.2347161941607" stroke="#60e4c1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="887" y="102" font-family="Arial, sans-serif" text-anchor="middle" fill="#9db1c4" font-size="23" font-weight="600">6383</text>
+<g class="first">
+<text x="540" y="462" font-family="Arial, sans-serif" text-anchor="middle" fill="#60e4c1" font-size="39" font-weight="600">1,164 found</text>
+</g>
+<g class="last">
+<text x="540" y="453" font-family="Arial, sans-serif" text-anchor="middle" fill="#ffbc73" font-size="39" font-weight="600">878 found</text>
+<text x="540" y="505" font-family="Arial, sans-serif" text-anchor="middle" fill="#9db1c4" font-size="24" font-weight="600">1,164 expected</text>
+</g></svg>
