@@ -1,0 +1,85 @@
+<svg viewBox="0 0 1200 480" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <!-- Opaque background so GitHub dark themes do not show through -->
+  <rect x="0" y="0" width="1200" height="480" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#777777"/>
+    </marker>
+  </defs>
+
+  <rect x="60" y="24" width="250" height="30" rx="7" ry="7" fill="#666666" stroke="none"/>
+  <text x="185" y="44" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">in the running app</text>
+  <rect x="890" y="24" width="250" height="30" rx="7" ry="7" fill="#666666" stroke="none"/>
+  <text x="1015" y="44" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">in the unit test</text>
+
+  <!-- ============ LEFT: REAL ============ -->
+  <rect x="60" y="76" width="300" height="66" rx="10" ry="10" fill="#d5e8d4" stroke="#82b366" stroke-width="1.6"/>
+  <text x="210" y="116" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">src/container.js</text>
+
+  <rect x="60" y="188" width="300" height="110" rx="10" ry="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+  <text x="210" y="224" font-size="16" font-weight="700" fill="#1a1a1a" text-anchor="middle">real repositories</text>
+  <text x="210" y="250" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">they run SQL through a pg Pool</text>
+  <text x="210" y="274" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">findById · decrementStock · create</text>
+
+  <rect x="120" y="356" width="180" height="92" rx="10" ry="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+  <text x="210" y="388" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">PostgreSQL</text>
+  <g transform="translate(210,424)" stroke="#1a1a1a" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="0" cy="-9" rx="12" ry="5"/>
+    <path d="M-12,-9 V9 A12,5 0 0 0 12,9 V-9"/>
+    <path d="M-12,0 A12,5 0 0 0 12,0"/>
+  </g>
+
+  <!-- ============ CENTRE ============ -->
+  <rect x="440" y="176" width="320" height="134" rx="12" ry="12" fill="#d5e8d4" stroke="#82b366" stroke-width="2.2"/>
+  <text x="600" y="212" font-size="18" font-weight="700" fill="#1a1a1a" text-anchor="middle">orderService</text>
+  <text x="600" y="238" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">one file · the rules live here</text>
+  <rect x="464" y="254" width="272" height="36" rx="7" ry="7" fill="#ffffff" stroke="#82b366" stroke-width="1.4"/>
+  <text x="600" y="278" font-size="12.5" font-weight="400" fill="#444444" text-anchor="middle">it never imports a repository</text>
+
+  <!-- ============ RIGHT: FAKE ============ -->
+  <rect x="840" y="76" width="300" height="66" rx="10" ry="10" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.6"/>
+  <text x="990" y="116" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">test/orderService.test.js</text>
+
+  <rect x="840" y="188" width="300" height="110" rx="10" ry="10" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.6"/>
+  <text x="990" y="224" font-size="16" font-weight="700" fill="#1a1a1a" text-anchor="middle">fake repositories</text>
+  <text x="990" y="250" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">plain objects, same method names</text>
+  <text x="990" y="274" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">findById: async () =&gt; user</text>
+
+  <rect x="900" y="356" width="180" height="92" rx="10" ry="10" fill="#f5f5f5" stroke="#aaaaaa" stroke-width="1.6" stroke-dasharray="7,5"/>
+  <text x="990" y="388" font-size="15" font-weight="700" fill="#888888" text-anchor="middle">no database</text>
+  <g transform="translate(990,424)" stroke="#aaaaaa" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="0" cy="-9" rx="12" ry="5"/>
+    <path d="M-12,-9 V9 A12,5 0 0 0 12,9 V-9"/>
+    <path d="M-12,0 A12,5 0 0 0 12,0"/>
+    <line x1="-15" y1="12" x2="15" y2="-14" stroke="#b85450" stroke-width="2.2"/>
+  </g>
+
+  <!-- ============ ARROWS ============ -->
+  <path d="M 210,142 V 188" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#arrow-grey)"/>
+  <rect x="222" y="156" width="52" height="18" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="226" y="170" font-size="12.5" font-weight="400" fill="#777777" text-anchor="start">builds</text>
+
+  <path d="M 990,142 V 188" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#arrow-grey)"/>
+  <rect x="1002" y="156" width="52" height="18" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="1006" y="170" font-size="12.5" font-weight="400" fill="#777777" text-anchor="start">builds</text>
+
+  <path d="M 360,243 H 440" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-dasharray="9,6" marker-end="url(#arrow)"><animate attributeName="stroke-dashoffset" values="15;0" dur="1s" repeatCount="indefinite"/></path>
+  <rect x="364" y="212" width="72" height="18" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="400" y="226" font-size="12.5" font-weight="700" fill="#444444" text-anchor="middle">injected</text>
+
+  <path d="M 840,243 H 760" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-dasharray="9,6" marker-end="url(#arrow)"><animate attributeName="stroke-dashoffset" values="15;0" dur="1s" repeatCount="indefinite"/></path>
+  <rect x="764" y="212" width="72" height="18" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="800" y="226" font-size="12.5" font-weight="700" fill="#444444" text-anchor="middle">injected</text>
+
+  <path d="M 210,298 V 356" fill="none" stroke="#1a1a1a" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <rect x="222" y="316" width="40" height="18" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="226" y="330" font-size="12.5" font-weight="400" fill="#444444" text-anchor="start">SQL</text>
+
+  <path d="M 990,298 V 356" fill="none" stroke="#aaaaaa" stroke-width="2" stroke-dasharray="5,6"/>
+  <rect x="1002" y="316" width="106" height="18" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="1006" y="330" font-size="12.5" font-weight="400" fill="#888888" text-anchor="start">never reached</text>
+</svg>

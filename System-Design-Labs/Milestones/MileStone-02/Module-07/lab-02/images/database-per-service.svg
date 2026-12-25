@@ -1,0 +1,71 @@
+<svg viewBox="0 0 1200 470" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <!-- Opaque background so GitHub dark themes do not show through -->
+  <rect x="0" y="0" width="1200" height="470" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+
+  <!-- ============ ONE DATABASE ============ -->
+  <rect x="56" y="24" width="210" height="30" rx="7" ry="7" fill="#666666" stroke="none"/>
+  <text x="161" y="44" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">one shared database</text>
+  <rect x="40" y="64" width="460" height="372" rx="14" ry="14" fill="#f5f5f5" stroke="#666666" stroke-width="1.6"/>
+
+  <rect x="80" y="92" width="380" height="68" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="270" y="124" font-size="16" font-weight="700" fill="#1a1a1a" text-anchor="middle">shop-app</text>
+  <text x="270" y="147" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">one service · one connection pool</text>
+
+  <rect x="80" y="190" width="380" height="216" rx="10" ry="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+  <text x="270" y="222" font-size="16" font-weight="700" fill="#1a1a1a" text-anchor="middle">shop database</text>
+
+  <rect x="104" y="242" width="150" height="52" rx="7" ry="7" fill="#ffffff" stroke="#b85450" stroke-width="1.4"/>
+  <text x="179" y="274" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">users</text>
+  <rect x="286" y="242" width="150" height="52" rx="7" ry="7" fill="#ffffff" stroke="#b85450" stroke-width="1.4"/>
+  <text x="361" y="274" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">products</text>
+  <rect x="195" y="334" width="150" height="52" rx="7" ry="7" fill="#ffffff" stroke="#b85450" stroke-width="1.4"/>
+  <text x="270" y="366" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">orders</text>
+
+  <path d="M 230,334 L 192,296" fill="none" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 310,334 L 348,296" fill="none" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="213" y="302" width="114" height="18" rx="4" ry="4" fill="#f8cecc" stroke="none"/>
+  <text x="270" y="316" font-size="12.5" font-weight="700" fill="#444444" text-anchor="middle">FOREIGN KEY</text>
+
+  <!-- ============ DATABASE PER SERVICE ============ -->
+  <rect x="636" y="24" width="240" height="30" rx="7" ry="7" fill="#666666" stroke="none"/>
+  <text x="756" y="44" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">database per service</text>
+  <rect x="620" y="64" width="540" height="372" rx="14" ry="14" fill="#f5f5f5" stroke="#666666" stroke-width="1.6"/>
+
+  <rect x="650" y="96" width="230" height="74" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="765" y="128" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">user-service</text>
+  <text x="765" y="151" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">:3001</text>
+  <rect x="920" y="96" width="200" height="74" rx="10" ry="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+  <text x="1020" y="128" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">users DB</text>
+  <text x="1020" y="151" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">users table only</text>
+  <path d="M 880,133 H 920" fill="none" stroke="#1a1a1a" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <rect x="650" y="213" width="230" height="74" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="765" y="245" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">product-service</text>
+  <text x="765" y="268" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">:3002</text>
+  <rect x="920" y="213" width="200" height="74" rx="10" ry="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+  <text x="1020" y="245" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">products DB</text>
+  <text x="1020" y="268" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">products table only</text>
+  <path d="M 880,250 H 920" fill="none" stroke="#1a1a1a" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <rect x="650" y="330" width="230" height="74" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="765" y="362" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">order-service</text>
+  <text x="765" y="385" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">:3003</text>
+  <rect x="920" y="330" width="200" height="74" rx="10" ry="10" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+  <text x="1020" y="362" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">orders DB</text>
+  <text x="1020" y="385" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">orders table only</text>
+  <path d="M 880,367 H 920" fill="none" stroke="#1a1a1a" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <path d="M 1129,330 V 180" fill="none" stroke="#b85450" stroke-width="2.4" stroke-dasharray="8,5"/>
+  <g transform="translate(1129,255)" stroke="#b85450" stroke-width="2.6" stroke-linecap="round">
+    <line x1="-10" y1="-10" x2="10" y2="10"/>
+    <line x1="-10" y1="10" x2="10" y2="-10"/>
+  </g>
+  <rect x="1100" y="283" width="58" height="18" rx="4" ry="4" fill="#f5f5f5" stroke="none"/>
+  <text x="1129" y="297" font-size="12.5" font-weight="700" fill="#b85450" text-anchor="middle">no JOIN</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg viewBox="0 0 1200 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <!-- Opaque background so GitHub dark themes do not show through -->
+  <rect x="0" y="0" width="1200" height="380" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#777777"/>
+    </marker>
+  </defs>
+
+  <!-- ============ THE DEPENDENCY RECOVERS ============ -->
+  <rect x="60" y="24" width="300" height="30" rx="7" ry="7" fill="#666666" stroke="none"/>
+  <text x="210" y="44" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">the dependency recovers</text>
+
+  <rect x="60" y="80" width="130" height="62" rx="9" ry="9" fill="#f8cecc" stroke="#b85450" stroke-width="1.8"/>
+  <text x="125" y="106" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">attempt 1</text>
+  <text x="125" y="128" font-size="12.5" font-weight="400" fill="#b85450" text-anchor="middle">fails</text>
+
+  <path d="M 190,111 H 280" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="6,5" marker-end="url(#arrow-grey)"/>
+  <rect x="200" y="78" width="66" height="20" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="233" y="94" font-size="13" font-weight="700" fill="#555555" text-anchor="middle">200 ms</text>
+
+  <rect x="280" y="80" width="130" height="62" rx="9" ry="9" fill="#f8cecc" stroke="#b85450" stroke-width="1.8"/>
+  <text x="345" y="106" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">attempt 2</text>
+  <text x="345" y="128" font-size="12.5" font-weight="400" fill="#b85450" text-anchor="middle">fails</text>
+
+  <path d="M 410,111 H 500" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="6,5" marker-end="url(#arrow-grey)"/>
+  <rect x="420" y="78" width="66" height="20" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="453" y="94" font-size="13" font-weight="700" fill="#555555" text-anchor="middle">400 ms</text>
+
+  <rect x="500" y="80" width="130" height="62" rx="9" ry="9" fill="#d5e8d4" stroke="#82b366" stroke-width="1.8"/>
+  <text x="565" y="106" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">attempt 3</text>
+  <text x="565" y="128" font-size="12.5" font-weight="700" fill="#2f7d32" text-anchor="middle">200 OK</text>
+
+  <path d="M 630,111 H 700" fill="none" stroke="#1a1a1a" stroke-width="2.4" marker-end="url(#arrow)"/>
+
+  <rect x="700" y="76" width="300" height="70" rx="10" ry="10" fill="#ffffff" stroke="#82b366" stroke-width="2.2"/>
+  <text x="850" y="105" font-size="16" font-weight="700" fill="#2f7d32" text-anchor="middle">the order is accepted</text>
+  <text x="850" y="130" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">the client only waited about 600 ms longer</text>
+
+  <!-- ============ THE DEPENDENCY IS DOWN ============ -->
+  <rect x="60" y="200" width="300" height="30" rx="7" ry="7" fill="#666666" stroke="none"/>
+  <text x="210" y="220" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">the dependency stays down</text>
+
+  <rect x="60" y="256" width="104" height="62" rx="9" ry="9" fill="#f8cecc" stroke="#b85450" stroke-width="1.8"/>
+  <text x="112" y="282" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">attempt 1</text>
+  <text x="112" y="304" font-size="12.5" font-weight="400" fill="#b85450" text-anchor="middle">fails</text>
+
+  <path d="M 164,287 H 226" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="6,5" marker-end="url(#arrow-grey)"/>
+  <rect x="162" y="254" width="66" height="20" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="195" y="270" font-size="13" font-weight="700" fill="#555555" text-anchor="middle">200 ms</text>
+
+  <rect x="226" y="256" width="104" height="62" rx="9" ry="9" fill="#f8cecc" stroke="#b85450" stroke-width="1.8"/>
+  <text x="278" y="282" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">attempt 2</text>
+  <text x="278" y="304" font-size="12.5" font-weight="400" fill="#b85450" text-anchor="middle">fails</text>
+
+  <path d="M 330,287 H 392" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="6,5" marker-end="url(#arrow-grey)"/>
+  <rect x="328" y="254" width="66" height="20" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="361" y="270" font-size="13" font-weight="700" fill="#555555" text-anchor="middle">400 ms</text>
+
+  <rect x="392" y="256" width="104" height="62" rx="9" ry="9" fill="#f8cecc" stroke="#b85450" stroke-width="1.8"/>
+  <text x="444" y="282" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">attempt 3</text>
+  <text x="444" y="304" font-size="12.5" font-weight="400" fill="#b85450" text-anchor="middle">fails</text>
+
+  <path d="M 496,287 H 558" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="6,5" marker-end="url(#arrow-grey)"/>
+  <rect x="494" y="254" width="66" height="20" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="527" y="270" font-size="13" font-weight="700" fill="#555555" text-anchor="middle">800 ms</text>
+
+  <rect x="558" y="256" width="104" height="62" rx="9" ry="9" fill="#f8cecc" stroke="#b85450" stroke-width="1.8"/>
+  <text x="610" y="282" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">attempt 4</text>
+  <text x="610" y="304" font-size="12.5" font-weight="400" fill="#b85450" text-anchor="middle">fails</text>
+
+  <path d="M 662,287 H 720" fill="none" stroke="#1a1a1a" stroke-width="2.4" marker-end="url(#arrow)"/>
+
+  <rect x="720" y="252" width="420" height="70" rx="10" ry="10" fill="#ffffff" stroke="#b85450" stroke-width="2.2"/>
+  <text x="930" y="281" font-size="16" font-weight="700" fill="#b85450" text-anchor="middle">503 · user-service is unavailable</text>
+  <text x="930" y="306" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">no order is stored, and the client knows whose fault it is</text>
+</svg>

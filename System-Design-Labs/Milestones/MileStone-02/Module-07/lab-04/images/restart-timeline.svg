@@ -1,0 +1,95 @@
+<svg viewBox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <!-- Opaque background so GitHub dark themes do not show through -->
+  <rect x="0" y="0" width="1200" height="420" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#777777"/>
+    </marker>
+  </defs>
+
+  <!-- ============ HIGHLIGHT BAND ============ -->
+  <rect x="558" y="52" width="400" height="286" rx="12" ry="12" fill="#fff8f2" stroke="#e36209" stroke-width="1.8" stroke-dasharray="8,5"/>
+  <rect x="632" y="342" width="252" height="20" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="758" y="358" font-size="13" font-weight="700" fill="#e36209" text-anchor="middle">no order-service for this stretch</text>
+
+  <!-- ============ STAGE HEADERS ============ -->
+  <rect x="180" y="64" width="180" height="60" rx="10" ry="10" fill="#f5f5f5" stroke="#666666" stroke-width="1.5"/>
+  <text x="270" y="90" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">1 · stop product</text>
+  <text x="270" y="112" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">the consumer is gone</text>
+
+  <rect x="375" y="64" width="180" height="60" rx="10" ry="10" fill="#f5f5f5" stroke="#666666" stroke-width="1.5"/>
+  <text x="465" y="90" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">2 · place an order</text>
+  <text x="465" y="112" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">accepted with 202</text>
+
+  <rect x="570" y="64" width="180" height="60" rx="10" ry="10" fill="#f5f5f5" stroke="#666666" stroke-width="1.5"/>
+  <text x="660" y="90" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">3 · stop order too</text>
+  <text x="660" y="112" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">both ends are down</text>
+
+  <rect x="765" y="64" width="180" height="60" rx="10" ry="10" fill="#f5f5f5" stroke="#666666" stroke-width="1.5"/>
+  <text x="855" y="90" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">4 · start product</text>
+  <text x="855" y="112" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">it reserves the stock</text>
+
+  <rect x="960" y="64" width="180" height="60" rx="10" ry="10" fill="#f5f5f5" stroke="#666666" stroke-width="1.5"/>
+  <text x="1050" y="90" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">5 · start order</text>
+  <text x="1050" y="112" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">it reads the result</text>
+
+  <!-- ============ ROW LABELS ============ -->
+  <text x="168" y="166" font-size="13" font-weight="700" fill="#333333" text-anchor="end">order-service</text>
+  <text x="168" y="226" font-size="13" font-weight="700" fill="#333333" text-anchor="end">product-service</text>
+  <text x="168" y="286" font-size="13" font-weight="700" fill="#333333" text-anchor="end">in the queue</text>
+  <text x="168" y="326" font-size="13" font-weight="700" fill="#333333" text-anchor="end">the order</text>
+
+  <!-- ============ ROW 1 ============ -->
+  <rect x="180" y="144" width="180" height="34" rx="8" ry="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+  <text x="270" y="167" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">up</text>
+  <rect x="375" y="144" width="180" height="34" rx="8" ry="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+  <text x="465" y="167" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">up</text>
+  <rect x="570" y="144" width="180" height="34" rx="8" ry="8" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+  <text x="660" y="167" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">stopped</text>
+  <rect x="765" y="144" width="180" height="34" rx="8" ry="8" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+  <text x="855" y="167" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">stopped</text>
+  <rect x="960" y="144" width="180" height="34" rx="8" ry="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+  <text x="1050" y="167" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">up</text>
+
+  <!-- ============ ROW 2 ============ -->
+  <rect x="180" y="204" width="180" height="34" rx="8" ry="8" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+  <text x="270" y="227" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">stopped</text>
+  <rect x="375" y="204" width="180" height="34" rx="8" ry="8" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+  <text x="465" y="227" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">stopped</text>
+  <rect x="570" y="204" width="180" height="34" rx="8" ry="8" fill="#f8cecc" stroke="#b85450" stroke-width="1.5"/>
+  <text x="660" y="227" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">stopped</text>
+  <rect x="765" y="204" width="180" height="34" rx="8" ry="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+  <text x="855" y="227" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">up</text>
+  <rect x="960" y="204" width="180" height="34" rx="8" ry="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+  <text x="1050" y="227" font-size="13" font-weight="400" fill="#1a1a1a" text-anchor="middle">up</text>
+
+  <!-- ============ ROW 3 ============ -->
+  <rect x="180" y="264" width="180" height="34" rx="8" ry="8" fill="#f5f5f5" stroke="#bbbbbb" stroke-width="1.5"/>
+  <text x="270" y="287" font-size="13" font-weight="400" fill="#888888" text-anchor="middle">empty</text>
+  <rect x="375" y="264" width="180" height="34" rx="8" ry="8" fill="#ffe6cc" stroke="#e36209" stroke-width="1.5"/>
+  <text x="465" y="287" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">order.created</text>
+  <rect x="570" y="264" width="180" height="34" rx="8" ry="8" fill="#ffe6cc" stroke="#e36209" stroke-width="1.5"/>
+  <text x="660" y="287" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">order.created</text>
+  <rect x="765" y="264" width="180" height="34" rx="8" ry="8" fill="#ffe6cc" stroke="#e36209" stroke-width="1.5"/>
+  <text x="855" y="287" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">stock.result</text>
+  <rect x="960" y="264" width="180" height="34" rx="8" ry="8" fill="#f5f5f5" stroke="#bbbbbb" stroke-width="1.5"/>
+  <text x="1050" y="287" font-size="13" font-weight="400" fill="#888888" text-anchor="middle">empty</text>
+
+  <!-- ============ ROW 4 ============ -->
+  <rect x="180" y="304" width="180" height="34" rx="8" ry="8" fill="#f5f5f5" stroke="#bbbbbb" stroke-width="1.5"/>
+  <text x="270" y="327" font-size="13" font-weight="400" fill="#888888" text-anchor="middle">not placed yet</text>
+  <rect x="375" y="304" width="180" height="34" rx="8" ry="8" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+  <text x="465" y="327" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">PENDING</text>
+  <rect x="570" y="304" width="180" height="34" rx="8" ry="8" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+  <text x="660" y="327" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">PENDING</text>
+  <rect x="765" y="304" width="180" height="34" rx="8" ry="8" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+  <text x="855" y="327" font-size="13" font-weight="700" fill="#1a1a1a" text-anchor="middle">PENDING</text>
+  <rect x="960" y="304" width="180" height="34" rx="8" ry="8" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+  <text x="1050" y="327" font-size="13" font-weight="700" fill="#2f7d32" text-anchor="middle">CONFIRMED</text>
+
+  <!-- ============ TIME ============ -->
+  <path d="M 180,390 H 1140" fill="none" stroke="#777777" stroke-width="2" marker-end="url(#arrow-grey)"/>
+  <rect x="620" y="380" width="60" height="20" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="650" y="396" font-size="13" font-weight="700" fill="#777777" text-anchor="middle">time</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg viewBox="0 0 1200 480" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <!-- Opaque background so GitHub dark themes do not show through -->
+  <rect x="0" y="0" width="1200" height="480" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e36209"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f7d32"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b85450"/>
+    </marker>
+  </defs>
+
+  <!-- ============ QUEUE PATH ============ -->
+  <rect x="56" y="24" width="330" height="30" rx="7" ry="7" fill="#666666" stroke="none"/>
+  <text x="221" y="44" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">stock is down · the queue path</text>
+  <rect x="40" y="64" width="540" height="386" rx="14" ry="14" fill="#f5f5f5" stroke="#666666" stroke-width="1.6"/>
+
+  <rect x="70" y="96" width="150" height="62" rx="10" ry="10" fill="#fff2cc" stroke="#d6b656" stroke-width="1.6"/>
+  <text x="145" y="134" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">Client</text>
+
+  <rect x="260" y="96" width="180" height="62" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="350" y="134" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">order-service</text>
+
+  <rect x="470" y="96" width="90" height="62" rx="10" ry="10" fill="#ffffff" stroke="#82b366" stroke-width="2.2"/>
+  <text x="515" y="134" font-size="15" font-weight="700" fill="#2f7d32" text-anchor="middle">202</text>
+
+  <path d="M 220,127 H 260" fill="none" stroke="#1a1a1a" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <path d="M 440,127 H 470" fill="none" stroke="#2f7d32" stroke-width="2.4" marker-end="url(#arrow-green)"/>
+
+  <rect x="150" y="200" width="320" height="76" rx="10" ry="10" fill="#ffe6cc" stroke="#e36209" stroke-width="2"/>
+  <text x="310" y="230" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">the message waits in the queue</text>
+  <text x="310" y="256" font-size="13" font-weight="400" fill="#555555" text-anchor="middle">durable · written to disk</text>
+  <path d="M 350,158 V 200" fill="none" stroke="#e36209" stroke-width="2.6" stroke-dasharray="9,6" marker-end="url(#arrow-orange)"><animate attributeName="stroke-dashoffset" values="15;0" dur="1s" repeatCount="indefinite"/></path>
+
+  <rect x="150" y="310" width="320" height="62" rx="10" ry="10" fill="#f5f5f5" stroke="#b85450" stroke-width="2" stroke-dasharray="8,5"/>
+  <text x="310" y="348" font-size="15" font-weight="700" fill="#888888" text-anchor="middle">product-service · stopped</text>
+  <path d="M 310,276 V 310" fill="none" stroke="#aaaaaa" stroke-width="2" stroke-dasharray="5,6"/>
+
+  <rect x="70" y="394" width="480" height="40" rx="9" ry="9" fill="#d5e8d4" stroke="#82b366" stroke-width="1.8"/>
+  <text x="310" y="420" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">the outage becomes a delay</text>
+
+  <!-- ============ SYNCHRONOUS PATH ============ -->
+  <rect x="636" y="24" width="330" height="30" rx="7" ry="7" fill="#666666" stroke="none"/>
+  <text x="801" y="44" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">users is down · the direct call</text>
+  <rect x="620" y="64" width="540" height="386" rx="14" ry="14" fill="#f5f5f5" stroke="#666666" stroke-width="1.6"/>
+
+  <rect x="650" y="96" width="150" height="62" rx="10" ry="10" fill="#fff2cc" stroke="#d6b656" stroke-width="1.6"/>
+  <text x="725" y="134" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">Client</text>
+
+  <rect x="840" y="96" width="180" height="62" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="930" y="134" font-size="15" font-weight="700" fill="#1a1a1a" text-anchor="middle">order-service</text>
+
+  <rect x="1050" y="96" width="90" height="62" rx="10" ry="10" fill="#f5f5f5" stroke="#b85450" stroke-width="2" stroke-dasharray="7,4"/>
+  <text x="1095" y="122" font-size="13" font-weight="700" fill="#888888" text-anchor="middle">users</text>
+  <text x="1095" y="142" font-size="12" font-weight="400" fill="#888888" text-anchor="middle">stopped</text>
+
+  <path d="M 800,127 H 840" fill="none" stroke="#1a1a1a" stroke-width="2.4" marker-end="url(#arrow)"/>
+  <path d="M 1020,127 H 1050" fill="none" stroke="#b85450" stroke-width="2.4" marker-end="url(#arrow-red)"/>
+
+  <rect x="730" y="200" width="320" height="76" rx="10" ry="10" fill="#ffffff" stroke="#b85450" stroke-width="1.8"/>
+  <text x="890" y="230" font-size="15" font-weight="700" fill="#333333" text-anchor="middle">four attempts, then give up</text>
+  <text x="890" y="256" font-size="13" font-weight="400" fill="#555555" text-anchor="middle">about 1.4 seconds of waiting</text>
+  <path d="M 930,158 V 200" fill="none" stroke="#b85450" stroke-width="2.4" marker-end="url(#arrow-red)"/>
+
+  <rect x="730" y="310" width="320" height="62" rx="10" ry="10" fill="#ffffff" stroke="#b85450" stroke-width="2.2"/>
+  <text x="890" y="338" font-size="15" font-weight="700" fill="#b85450" text-anchor="middle">503 · and no order at all</text>
+  <text x="890" y="360" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">which is the right answer here</text>
+  <path d="M 890,276 V 310" fill="none" stroke="#b85450" stroke-width="2.4" marker-end="url(#arrow-red)"/>
+
+  <rect x="650" y="394" width="480" height="40" rx="9" ry="9" fill="#f8cecc" stroke="#b85450" stroke-width="1.8"/>
+  <text x="890" y="420" font-size="14" font-weight="700" fill="#1a1a1a" text-anchor="middle">the outage becomes a refusal</text>
+</svg>

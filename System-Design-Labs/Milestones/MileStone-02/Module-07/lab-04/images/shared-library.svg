@@ -1,0 +1,54 @@
+<svg viewBox="0 0 1200 470" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <!-- Opaque background so GitHub dark themes do not show through -->
+  <rect x="0" y="0" width="1200" height="470" fill="#ffffff"/>
+
+  <defs>
+    <marker id="arrow-grey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#777777"/>
+    </marker>
+  </defs>
+
+  <!-- ============ SHARED LIBRARY ============ -->
+  <rect x="330" y="30" width="540" height="176" rx="14" ry="14" fill="#d5e8d4" stroke="#82b366" stroke-width="2"/>
+  <text x="600" y="64" font-size="18" font-weight="700" fill="#1a1a1a" text-anchor="middle">shop-shared</text>
+
+  <rect x="355" y="84" width="150" height="40" rx="8" ry="8" fill="#ffffff" stroke="#82b366" stroke-width="1.4"/>
+  <text x="430" y="110" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">errors.js</text>
+  <rect x="525" y="84" width="150" height="40" rx="8" ry="8" fill="#ffffff" stroke="#82b366" stroke-width="1.4"/>
+  <text x="600" y="110" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">validate.js</text>
+  <rect x="695" y="84" width="150" height="40" rx="8" ry="8" fill="#ffffff" stroke="#82b366" stroke-width="1.4"/>
+  <text x="770" y="110" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">asyncHandler.js</text>
+
+  <rect x="355" y="134" width="150" height="40" rx="8" ry="8" fill="#ffffff" stroke="#82b366" stroke-width="1.4"/>
+  <text x="430" y="160" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">events.js</text>
+  <rect x="525" y="134" width="150" height="40" rx="8" ry="8" fill="#ffffff" stroke="#82b366" stroke-width="1.4"/>
+  <text x="600" y="160" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">rabbit.js</text>
+  <rect x="695" y="134" width="150" height="40" rx="8" ry="8" fill="#ffffff" stroke="#82b366" stroke-width="1.4"/>
+  <text x="770" y="160" font-size="13" font-weight="400" fill="#333333" text-anchor="middle">httpClient.js</text>
+
+  <text x="600" y="194" font-size="12.5" font-weight="400" fill="#555555" text-anchor="middle">mounted at /app/node_modules/shop-shared · no version to pin</text>
+
+  <!-- ============ SERVICES ============ -->
+  <rect x="60" y="300" width="320" height="140" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="220" y="334" font-size="16" font-weight="700" fill="#1a1a1a" text-anchor="middle">user-service</text>
+  <text x="220" y="364" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">errors · validate · asyncHandler</text>
+  <text x="220" y="400" font-size="12.5" font-weight="400" fill="#777777" text-anchor="middle">three of the six files</text>
+
+  <rect x="440" y="300" width="320" height="140" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="600" y="334" font-size="16" font-weight="700" fill="#1a1a1a" text-anchor="middle">product-service</text>
+  <text x="600" y="364" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">errors · validate · asyncHandler</text>
+  <text x="600" y="388" font-size="13" font-weight="700" fill="#e36209" text-anchor="middle">events · rabbit</text>
+  <text x="600" y="416" font-size="12.5" font-weight="400" fill="#777777" text-anchor="middle">shares the message contract</text>
+
+  <rect x="820" y="300" width="320" height="140" rx="10" ry="10" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.6"/>
+  <text x="980" y="334" font-size="16" font-weight="700" fill="#1a1a1a" text-anchor="middle">order-service</text>
+  <text x="980" y="364" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">errors · validate · asyncHandler</text>
+  <text x="980" y="388" font-size="13" font-weight="700" fill="#e36209" text-anchor="middle">events · rabbit</text>
+  <text x="980" y="416" font-size="13" font-weight="400" fill="#444444" text-anchor="middle">httpClient · used by this one only</text>
+
+  <path d="M 440,206 L 250,294" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#arrow-grey)"/>
+  <path d="M 600,206 V 294" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#arrow-grey)"/>
+  <path d="M 760,206 L 950,294" fill="none" stroke="#777777" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#arrow-grey)"/>
+  <rect x="612" y="240" width="110" height="20" rx="4" ry="4" fill="#ffffff" stroke="none"/>
+  <text x="616" y="256" font-size="13" font-weight="700" fill="#777777" text-anchor="start">imported by</text>
+</svg>
