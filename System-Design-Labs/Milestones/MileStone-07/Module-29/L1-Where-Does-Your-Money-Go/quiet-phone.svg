@@ -4,25 +4,25 @@
 </defs>
 <style>
 svg{stroke-linejoin:round;stroke-linecap:round}text{font-family:Arial,sans-serif;font-weight:600}.title{font:italic 47px Georgia,serif}
-svg{--period:20s}.draw{stroke-dasharray:1}
-@keyframes appear1350{0%,6.75%{opacity:0;transform:translateY(7px)}10%,96.25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear1950{0%,9.75%{opacity:0;transform:translateY(7px)}13%,96.25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear4100{0%,20.5%{opacity:0;transform:translateY(7px)}23.75%,96.25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear4650{0%,23.25%{opacity:0;transform:translateY(7px)}26.5%,96.25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear7100{0%,35.5%{opacity:0;transform:translateY(7px)}38.75%,96.25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear7650{0%,38.25%{opacity:0;transform:translateY(7px)}41.5%,96.25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear10350{0%,51.75%{opacity:0;transform:translateY(7px)}55%,96.25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear13100{0%,65.5%{opacity:0;transform:translateY(7px)}68.75%,96.25%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+svg{--period:16.5s}.draw{stroke-dasharray:1}
+@keyframes appear1350{0%,8.1818%{opacity:0;transform:translateY(7px)}12.1212%,96.9697%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear1950{0%,11.8182%{opacity:0;transform:translateY(7px)}15.7576%,96.9697%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear4100{0%,24.8485%{opacity:0;transform:translateY(7px)}28.7879%,96.9697%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear4650{0%,28.1818%{opacity:0;transform:translateY(7px)}32.1212%,96.9697%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear7100{0%,43.0303%{opacity:0;transform:translateY(7px)}46.9697%,96.9697%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear7650{0%,46.3636%{opacity:0;transform:translateY(7px)}50.303%,96.9697%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear10350{0%,62.7273%{opacity:0;transform:translateY(7px)}66.6667%,96.9697%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear13100{0%,79.3939%{opacity:0;transform:translateY(7px)}83.3333%,96.9697%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
 
-.price{opacity:0;animation:quote 20s ease infinite}
-@keyframes quote{0%,22.25%,100%{opacity:0}2.5%,18.45%{opacity:1}}
+.price{opacity:0;animation:quote var(--period) ease infinite}
+@keyframes quote{0%,26.9697%,100%{opacity:0}3.0303%,22.36364%{opacity:1}}
 .bangla{font-family:"Noto Sans Bengali","Bangla Sangam MN",sans-serif}
-#cycle{transform:translateX(59px);animation:ride 20s ease infinite}
-@keyframes ride{0%{transform:translateX(-215px);opacity:0}2%{transform:translateX(-215px);opacity:1}35%,94%{transform:translateX(59px);opacity:1}98%{transform:translateX(59px);opacity:0}99%,100%{transform:translateX(-215px);opacity:0}}
-.scan{opacity:0;animation:focusCode 20s ease infinite}
-@keyframes focusCode{0%,10%,20%,100%{opacity:0}12.2%,17.9%{opacity:1}}
-#beam{animation:sweep 20s ease-in-out infinite}
-@keyframes sweep{0%,11.25%{transform:translateY(0)}18.75%,100%{transform:translateY(41px)}}
+#cycle{transform:translateX(59px);animation:ride var(--period) ease infinite}
+@keyframes ride{0%{transform:translateX(-215px);opacity:0}2.42424%{transform:translateX(-215px);opacity:1}42.42424%,96.9697%{transform:translateX(59px);opacity:1}98%{transform:translateX(59px);opacity:0}99%,100%{transform:translateX(-215px);opacity:0}}
+.scan{opacity:0;animation:focusCode var(--period) ease infinite}
+@keyframes focusCode{0%,12.12121%,24.24242%,100%{opacity:0}14.78788%,21.69697%{opacity:1}}
+#beam{animation:sweep var(--period) ease-in-out infinite}
+@keyframes sweep{0%,13.63636%{transform:translateY(0)}22.72727%,100%{transform:translateY(41px)}}
 #signal{animation:appear4100 var(--period) ease-in-out infinite}#samiCheck{animation:appear7100 var(--period) ease-in-out infinite}
 #still:target *{animation:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}

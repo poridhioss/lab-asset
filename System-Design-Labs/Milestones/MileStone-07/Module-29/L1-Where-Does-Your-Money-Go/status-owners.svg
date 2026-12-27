@@ -4,19 +4,19 @@
 </defs>
 <style>
 svg{stroke-linejoin:round;stroke-linecap:round}text{font-family:Arial,sans-serif;font-weight:600}.title{font:italic 47px Georgia,serif}
-svg{--period:8s}.draw{stroke-dasharray:1}
-@keyframes write0{0%,0%{stroke-dashoffset:1;opacity:1}11.625%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear580{0%,7.25%{opacity:0;transform:translateY(7px)}15.375%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear550{0%,6.875%{opacity:0;transform:translateY(7px)}15%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write950{0%,11.875%{stroke-dashoffset:1;opacity:1}23.5%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear1530{0%,19.125%{opacity:0;transform:translateY(7px)}27.25%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear1500{0%,18.75%{opacity:0;transform:translateY(7px)}26.875%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write1900{0%,23.75%{stroke-dashoffset:1;opacity:1}35.375%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear2480{0%,31%{opacity:0;transform:translateY(7px)}39.125%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear2450{0%,30.625%{opacity:0;transform:translateY(7px)}38.75%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write2850{0%,35.625%{stroke-dashoffset:1;opacity:1}47.25%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear3430{0%,42.875%{opacity:0;transform:translateY(7px)}51%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear3400{0%,42.5%{opacity:0;transform:translateY(7px)}50.625%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+svg{--period:6.08s}.draw{stroke-dasharray:1}
+@keyframes write0{0%,0%{stroke-dashoffset:1;opacity:1}15.2961%,91.7763%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear580{0%,9.5395%{opacity:0;transform:translateY(7px)}20.2303%,91.7763%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear550{0%,9.0461%{opacity:0;transform:translateY(7px)}19.7368%,91.7763%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write950{0%,15.625%{stroke-dashoffset:1;opacity:1}30.9211%,91.7763%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear1530{0%,25.1645%{opacity:0;transform:translateY(7px)}35.8553%,91.7763%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear1500{0%,24.6711%{opacity:0;transform:translateY(7px)}35.3618%,91.7763%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write1900{0%,31.25%{stroke-dashoffset:1;opacity:1}46.5461%,91.7763%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear2480{0%,40.7895%{opacity:0;transform:translateY(7px)}51.4803%,91.7763%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear2450{0%,40.2961%{opacity:0;transform:translateY(7px)}50.9868%,91.7763%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write2850{0%,46.875%{stroke-dashoffset:1;opacity:1}62.1711%,91.7763%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear3430{0%,56.4145%{opacity:0;transform:translateY(7px)}67.1053%,91.7763%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear3400{0%,55.9211%{opacity:0;transform:translateY(7px)}66.6118%,91.7763%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
 
 #still:target *{animation:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}

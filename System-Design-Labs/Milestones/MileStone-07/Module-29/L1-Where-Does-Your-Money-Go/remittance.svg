@@ -4,12 +4,12 @@
 </defs>
 <style>
 svg{stroke-linejoin:round;stroke-linecap:round}text{font-family:Arial,sans-serif;font-weight:600}.title{font:italic 47px Georgia,serif}
-svg{--period:8s}.draw{stroke-dasharray:1}
-@keyframes write0{0%,0%{stroke-dashoffset:1;opacity:1}11.625%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear580{0%,7.25%{opacity:0;transform:translateY(7px)}15.375%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write1000{0%,12.5%{stroke-dashoffset:1;opacity:1}24.125%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear1580{0%,19.75%{opacity:0;transform:translateY(7px)}27.875%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear2300{0%,28.75%{opacity:0;transform:translateY(7px)}36.875%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+svg{--period:4.95s}.draw{stroke-dasharray:1}
+@keyframes write0{0%,0%{stroke-dashoffset:1;opacity:1}18.7879%,89.899%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear580{0%,11.7172%{opacity:0;transform:translateY(7px)}24.8485%,89.899%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write1000{0%,20.202%{stroke-dashoffset:1;opacity:1}38.9899%,89.899%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear1580{0%,31.9192%{opacity:0;transform:translateY(7px)}45.0505%,89.899%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear2300{0%,46.4646%{opacity:0;transform:translateY(7px)}59.596%,89.899%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
 
 #still:target *{animation:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}

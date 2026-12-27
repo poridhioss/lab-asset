@@ -4,19 +4,19 @@
 </defs>
 <style>
 svg{stroke-linejoin:round;stroke-linecap:round}text{font-family:Arial,sans-serif;font-weight:600}.title{font:italic 47px Georgia,serif}
-svg{--period:8s}.draw{stroke-dasharray:1}
-@keyframes appear0{0%,0%{opacity:0;transform:translateY(7px)}8.125%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write230{0%,2.875%{stroke-dashoffset:1;opacity:1}14.5%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear810{0%,10.125%{opacity:0;transform:translateY(7px)}18.25%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear920{0%,11.5%{opacity:0;transform:translateY(7px)}19.625%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write1150{0%,14.375%{stroke-dashoffset:1;opacity:1}26%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear1730{0%,21.625%{opacity:0;transform:translateY(7px)}29.75%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear1840{0%,23%{opacity:0;transform:translateY(7px)}31.125%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write2070{0%,25.875%{stroke-dashoffset:1;opacity:1}37.5%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear2650{0%,33.125%{opacity:0;transform:translateY(7px)}41.25%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear2760{0%,34.5%{opacity:0;transform:translateY(7px)}42.625%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write2940{0%,36.75%{stroke-dashoffset:1;opacity:1}48.375%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear3520{0%,44%{opacity:0;transform:translateY(7px)}52.125%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+svg{--period:6.17s}.draw{stroke-dasharray:1}
+@keyframes appear0{0%,0%{opacity:0;transform:translateY(7px)}10.5348%,91.8963%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write230{0%,3.7277%{stroke-dashoffset:1;opacity:1}18.8006%,91.8963%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear810{0%,13.128%{opacity:0;transform:translateY(7px)}23.6629%,91.8963%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear920{0%,14.9109%{opacity:0;transform:translateY(7px)}25.4457%,91.8963%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write1150{0%,18.6386%{stroke-dashoffset:1;opacity:1}33.7115%,91.8963%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear1730{0%,28.0389%{opacity:0;transform:translateY(7px)}38.5737%,91.8963%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear1840{0%,29.8217%{opacity:0;transform:translateY(7px)}40.3566%,91.8963%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write2070{0%,33.5494%{stroke-dashoffset:1;opacity:1}48.6224%,91.8963%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear2650{0%,42.9498%{opacity:0;transform:translateY(7px)}53.4846%,91.8963%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear2760{0%,44.7326%{opacity:0;transform:translateY(7px)}55.2674%,91.8963%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write2940{0%,47.6499%{stroke-dashoffset:1;opacity:1}62.7229%,91.8963%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear3520{0%,57.0502%{opacity:0;transform:translateY(7px)}67.5851%,91.8963%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
 
 #still:target *{animation:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}

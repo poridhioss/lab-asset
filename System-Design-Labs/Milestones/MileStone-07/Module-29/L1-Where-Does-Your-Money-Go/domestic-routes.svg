@@ -4,13 +4,13 @@
 </defs>
 <style>
 svg{stroke-linejoin:round;stroke-linecap:round}text{font-family:Arial,sans-serif;font-weight:600}.title{font:italic 47px Georgia,serif}
-svg{--period:8s}.draw{stroke-dasharray:1}
-@keyframes write0{0%,0%{stroke-dashoffset:1;opacity:1}11.625%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear750{0%,9.375%{opacity:0;transform:translateY(7px)}17.5%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write1250{0%,15.625%{stroke-dashoffset:1;opacity:1}27.25%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear2000{0%,25%{opacity:0;transform:translateY(7px)}33.125%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write2500{0%,31.25%{stroke-dashoffset:1;opacity:1}42.875%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear3250{0%,40.625%{opacity:0;transform:translateY(7px)}48.75%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+svg{--period:5.9s}.draw{stroke-dasharray:1}
+@keyframes write0{0%,0%{stroke-dashoffset:1;opacity:1}15.7627%,91.5254%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear750{0%,12.7119%{opacity:0;transform:translateY(7px)}23.7288%,91.5254%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write1250{0%,21.1864%{stroke-dashoffset:1;opacity:1}36.9492%,91.5254%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear2000{0%,33.8983%{opacity:0;transform:translateY(7px)}44.9153%,91.5254%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write2500{0%,42.3729%{stroke-dashoffset:1;opacity:1}58.1356%,91.5254%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear3250{0%,55.0847%{opacity:0;transform:translateY(7px)}66.1017%,91.5254%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
 
 #still:target *{animation:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}

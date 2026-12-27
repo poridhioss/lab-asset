@@ -4,15 +4,15 @@
 </defs>
 <style>
 svg{stroke-linejoin:round;stroke-linecap:round}text{font-family:Arial,sans-serif;font-weight:600}.title{font:italic 47px Georgia,serif}
-svg{--period:8s}.draw{stroke-dasharray:1}
-@keyframes write0{0%,0%{stroke-dashoffset:1;opacity:1}11.625%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear0{0%,0%{opacity:0;transform:translateY(7px)}8.125%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write1000{0%,12.5%{stroke-dashoffset:1;opacity:1}24.125%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear1000{0%,12.5%{opacity:0;transform:translateY(7px)}20.625%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write2000{0%,25%{stroke-dashoffset:1;opacity:1}36.625%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear2000{0%,25%{opacity:0;transform:translateY(7px)}33.125%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write3000{0%,37.5%{stroke-dashoffset:1;opacity:1}49.125%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear3000{0%,37.5%{opacity:0;transform:translateY(7px)}45.625%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+svg{--period:5.93s}.draw{stroke-dasharray:1}
+@keyframes write0{0%,0%{stroke-dashoffset:1;opacity:1}15.683%,91.5683%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear0{0%,0%{opacity:0;transform:translateY(7px)}10.9612%,91.5683%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write1000{0%,16.8634%{stroke-dashoffset:1;opacity:1}32.5464%,91.5683%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear1000{0%,16.8634%{opacity:0;transform:translateY(7px)}27.8246%,91.5683%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write2000{0%,33.7268%{stroke-dashoffset:1;opacity:1}49.4098%,91.5683%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear2000{0%,33.7268%{opacity:0;transform:translateY(7px)}44.688%,91.5683%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write3000{0%,50.5902%{stroke-dashoffset:1;opacity:1}66.2732%,91.5683%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear3000{0%,50.5902%{opacity:0;transform:translateY(7px)}61.5514%,91.5683%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
 
 #still:target *{animation:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}

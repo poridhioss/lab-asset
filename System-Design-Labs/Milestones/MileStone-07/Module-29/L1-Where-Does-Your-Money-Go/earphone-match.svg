@@ -4,14 +4,14 @@
 </defs>
 <style>
 svg{stroke-linejoin:round;stroke-linecap:round}text{font-family:Arial,sans-serif;font-weight:600}.title{font:italic 47px Georgia,serif}
-svg{--period:8s}.draw{stroke-dasharray:1}
-@keyframes appear0{0%,0%{opacity:0;transform:translateY(7px)}8.125%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write450{0%,5.625%{stroke-dashoffset:1;opacity:1}17.25%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear1030{0%,12.875%{opacity:0;transform:translateY(7px)}21%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear1250{0%,15.625%{opacity:0;transform:translateY(7px)}23.75%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes write1700{0%,21.25%{stroke-dashoffset:1;opacity:1}32.875%,90.625%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
-@keyframes appear2280{0%,28.5%{opacity:0;transform:translateY(7px)}36.625%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
-@keyframes appear2500{0%,31.25%{opacity:0;transform:translateY(7px)}39.375%,90.625%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+svg{--period:5.15s}.draw{stroke-dasharray:1}
+@keyframes appear0{0%,0%{opacity:0;transform:translateY(7px)}12.6214%,90.2913%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write450{0%,8.7379%{stroke-dashoffset:1;opacity:1}26.7961%,90.2913%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear1030{0%,20%{opacity:0;transform:translateY(7px)}32.6214%,90.2913%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear1250{0%,24.2718%{opacity:0;transform:translateY(7px)}36.8932%,90.2913%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes write1700{0%,33.0097%{stroke-dashoffset:1;opacity:1}51.068%,90.2913%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes appear2280{0%,44.2718%{opacity:0;transform:translateY(7px)}56.8932%,90.2913%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+@keyframes appear2500{0%,48.5437%{opacity:0;transform:translateY(7px)}61.165%,90.2913%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
 
 #still:target *{animation:none!important}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
