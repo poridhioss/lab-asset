@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" data-period="6270" data-last="4270">
+<title id="title">Two gates</title><desc id="desc">The same crowd reaches two gates. One queue grows while the other gate makes refused demand visible.</desc>
+<defs><marker id="mark0" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006558"/></marker><marker id="mark169" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006558"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;font-weight:600}.title{font-family:Georgia,serif;font-weight:bold}
+ path{stroke-linecap:round;stroke-linejoin:round}
+ 
+ @media(prefers-reduced-motion:no-preference){
+.cue[data-start="1240"][data-end="1720"]{animation:cue0 6270ms linear infinite}@keyframes cue0{0%,19.77671%{opacity:0}27.43222%,92.02552%{opacity:1}100%{opacity:0}}
+.cue[data-start="2150"][data-end="2630"]{animation:cue1 6270ms linear infinite}@keyframes cue1{0%,34.29027%{opacity:0}41.94577%,92.02552%{opacity:1}100%{opacity:0}}
+.cue[data-start="3100"][data-end="3580"]{animation:cue2 6270ms linear infinite}@keyframes cue2{0%,49.44179%{opacity:0}57.09729%,92.02552%{opacity:1}100%{opacity:0}}
+.cue[data-start="3790"][data-end="4270"]{animation:cue3 6270ms linear infinite}@keyframes cue3{0%,60.44657%{opacity:0}68.10207%,92.02552%{opacity:1}100%{opacity:0}}
+.draw[data-start="400"][data-end="1190"]{animation:draw4 6270ms linear infinite,reset 6270ms linear infinite}@keyframes draw4{0%,6.37959%{stroke-dashoffset:1}18.97927%,100%{stroke-dashoffset:0}}
+ .draw{stroke-dasharray:1 1;stroke-linecap:butt}
+ .cue,.draw{animation-timing-function:linear}
+
+ @keyframes reset{0%,92.02552%{opacity:1}100%{opacity:0}}
+ }
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="960" height="540" fill="#e7f2f3" rx="0" stroke="none" stroke-width="3"/>
+<text class="title" x="44" y="63" text-anchor="start" font-size="45" fill="#142f46">Two gates</text><text class="label" x="916" y="60" text-anchor="end" font-size="26" fill="#43647a">Second 30</text>
+<text class="label" x="248" y="133" text-anchor="middle" font-size="33" fill="#142f46">Open gate</text><text class="label" x="248" y="184" text-anchor="middle" font-size="28" fill="#43647a">30,000 arrivals</text>
+<path d="M248 201v64" fill="none" stroke="#006558" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark0)"/><path d="M248 201v64" fill="none" stroke="#006558" stroke-width="5" class="draw" pathLength="1" data-start="400" data-end="1190"/>
+<path d="M196 267v-41h-15v41M300 267v-41h15v41" fill="none" stroke="#142f46" stroke-width="6" />
+<g class="cue" data-start="1240" data-end="1720"><text class="label" x="248" y="320" text-anchor="middle" font-size="33" fill="#006558">18,000 paid</text></g>
+<g class="cue" data-start="2150" data-end="2630"><text class="label" x="248" y="383" text-anchor="middle" font-size="32" fill="#142f46">12,000 waiting</text></g>
+<g class="cue" data-start="3100" data-end="3580"><text class="label" x="248" y="444" text-anchor="middle" font-size="32" fill="#ad3d1b">0 refused</text></g>
+<text class="label" x="712" y="133" text-anchor="middle" font-size="33" fill="#142f46">Limit 600</text><text class="label" x="712" y="184" text-anchor="middle" font-size="28" fill="#43647a">30,000 arrivals</text>
+<path d="M712 201v64" fill="none" stroke="#006558" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark169)"/><path d="M712 201v64" fill="none" stroke="#006558" stroke-width="5" class="draw" pathLength="1" data-start="400" data-end="1190"/>
+<path d="M660 267v-41h-15v41M764 267v-41h15v41" fill="none" stroke="#142f46" stroke-width="6" />
+<g class="cue" data-start="1240" data-end="1720"><text class="label" x="712" y="320" text-anchor="middle" font-size="33" fill="#006558">18,000 paid</text></g>
+<g class="cue" data-start="2150" data-end="2630"><text class="label" x="712" y="383" text-anchor="middle" font-size="32" fill="#142f46">594 waiting</text></g>
+<g class="cue" data-start="3100" data-end="3580"><text class="label" x="712" y="444" text-anchor="middle" font-size="32" fill="#ad3d1b">11,406 refused</text></g>
+<path d="M480 98V466" fill="none" stroke="#43647a" stroke-width="2" />
+<g class="cue" data-start="3790" data-end="4270"><text class="label" x="480" y="507" text-anchor="middle" font-size="28" fill="#43647a">Same processing capacity</text></g>
+</svg>

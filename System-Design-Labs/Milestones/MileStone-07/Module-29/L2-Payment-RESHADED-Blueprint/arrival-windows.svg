@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 525" role="img" aria-labelledby="title desc" data-period="5540" data-last="3540">
+<title id="title">Equal crowds</title><desc id="desc">Two equal passenger totals spread evenly and concentrated into the opening thirty seconds.</desc>
+<defs></defs>
+<style>text{font-family:Arial,sans-serif;font-weight:600}.title{font-family:Georgia,serif;font-weight:bold}
+ path{stroke-linecap:round;stroke-linejoin:round}
+ 
+ @media(prefers-reduced-motion:no-preference){
+.cue[data-start="1100"][data-end="1580"]{animation:cue0 5540ms linear infinite}@keyframes cue0{0%,19.85560%{opacity:0}28.51986%,90.97473%{opacity:1}100%{opacity:0}}
+.cue[data-start="1150"][data-end="1630"]{animation:cue1 5540ms linear infinite}@keyframes cue1{0%,20.75812%{opacity:0}29.42238%,90.97473%{opacity:1}100%{opacity:0}}
+.cue[data-start="1900"][data-end="2380"]{animation:cue2 5540ms linear infinite}@keyframes cue2{0%,34.29603%{opacity:0}42.96029%,90.97473%{opacity:1}100%{opacity:0}}
+.cue[data-start="2280"][data-end="2760"]{animation:cue3 5540ms linear infinite}@keyframes cue3{0%,41.15523%{opacity:0}49.81949%,90.97473%{opacity:1}100%{opacity:0}}
+.cue[data-start="2500"][data-end="2980"]{animation:cue4 5540ms linear infinite}@keyframes cue4{0%,45.12635%{opacity:0}53.79061%,90.97473%{opacity:1}100%{opacity:0}}
+.cue[data-start="3060"][data-end="3540"]{animation:cue5 5540ms linear infinite}@keyframes cue5{0%,55.23466%{opacity:0}63.89892%,90.97473%{opacity:1}100%{opacity:0}}
+.draw[data-start="380"][data-end="1260"]{animation:draw6 5540ms linear infinite,reset 5540ms linear infinite}@keyframes draw6{0%,6.85921%{stroke-dashoffset:1}22.74368%,100%{stroke-dashoffset:0}}
+.cue[data-start="500"][data-end="980"]{animation:cue7 5540ms linear infinite}@keyframes cue7{0%,9.02527%{opacity:0}17.68953%,90.97473%{opacity:1}100%{opacity:0}}
+ .draw{stroke-dasharray:1 1;stroke-linecap:butt}
+ .cue,.draw{animation-timing-function:linear}
+
+ @keyframes reset{0%,90.97473%{opacity:1}100%{opacity:0}}
+ }
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="960" height="525" fill="#e7f2f3" rx="0" stroke="none" stroke-width="3"/>
+<text class="title" x="44" y="63" text-anchor="start" font-size="45" fill="#142f46">Equal crowds</text><text class="label" x="916" y="60" text-anchor="end" font-size="26" fill="#43647a">60,000 each</text>
+<text class="label" x="256" y="137" text-anchor="middle" font-size="32" fill="#142f46">Steady arrivals</text>
+<path d="M78 180V401H433" fill="none" stroke="#43647a" stroke-width="3" />
+<g class="cue" data-start="500" data-end="980"><rect x="78" y="361.0" width="35" height="39.0" fill="#ad3d1b" rx="0" stroke="none" stroke-width="3"/></g>
+<g class="cue" data-start="1100" data-end="1580"><rect x="113" y="361.0" width="315" height="39.0" fill="#006558" rx="0" stroke="none" stroke-width="3"/></g>
+<path d="M113 176V399" fill="none" stroke="#43647a" stroke-width="3" stroke-opacity=".18" /><path d="M113 176V399" fill="none" stroke="#43647a" stroke-width="3" class="draw" pathLength="1" data-start="380" data-end="1260"/>
+<text class="label" x="113" y="440" text-anchor="middle" font-size="25" fill="#43647a">30 s</text><text class="label" x="428" y="440" text-anchor="end" font-size="25" fill="#43647a">300 s</text>
+<text class="label" x="712" y="137" text-anchor="middle" font-size="32" fill="#142f46">Eid rush</text>
+<path d="M534 180V401H889" fill="none" stroke="#43647a" stroke-width="3" />
+<g class="cue" data-start="1900" data-end="2380"><rect x="534" y="205.0" width="35" height="195.0" fill="#ad3d1b" rx="0" stroke="none" stroke-width="3"/></g>
+<g class="cue" data-start="2500" data-end="2980"><rect x="569" y="378.33355" width="315" height="21.666449999999998" fill="#006558" rx="0" stroke="none" stroke-width="3"/></g>
+<path d="M569 176V399" fill="none" stroke="#43647a" stroke-width="3" stroke-opacity=".18" /><path d="M569 176V399" fill="none" stroke="#43647a" stroke-width="3" class="draw" pathLength="1" data-start="380" data-end="1260"/>
+<text class="label" x="569" y="440" text-anchor="middle" font-size="25" fill="#43647a">30 s</text><text class="label" x="884" y="440" text-anchor="end" font-size="25" fill="#43647a">300 s</text>
+<g class="cue" data-start="1150" data-end="1630"><text class="label" x="256" y="326" text-anchor="middle" font-size="35" fill="#006558">200/s</text></g>
+<g class="cue" data-start="2280" data-end="2760"><text class="label" x="604" y="226" text-anchor="start" font-size="32" fill="#ad3d1b">1,000/s</text></g>
+<g class="cue" data-start="3060" data-end="3540"><text class="label" x="750" y="353" text-anchor="middle" font-size="32" fill="#006558">111/s</text></g>
+<text class="label" x="480" y="502" text-anchor="middle" font-size="27" fill="#142f46">Payments per second</text>
+</svg>

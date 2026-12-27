@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 502" role="img" aria-labelledby="title desc" data-period="6680" data-last="4680">
+<title id="title">One transfer</title><desc id="desc">One payment connects two signed account entries and a separate record of each request.</desc>
+<defs><marker id="mark0" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#ad3d1b"/></marker><marker id="mark169" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#ad3d1b"/></marker><marker id="mark340" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006558"/></marker><marker id="mark511" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006558"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;font-weight:600}.title{font-family:Georgia,serif;font-weight:bold}
+ path{stroke-linecap:round;stroke-linejoin:round}
+ 
+ @media(prefers-reduced-motion:no-preference){
+.draw[data-start="1430"][data-end="2250"]{animation:draw0 6680ms linear infinite,reset 6680ms linear infinite}@keyframes draw0{0%,21.40719%{stroke-dashoffset:1}33.68263%,100%{stroke-dashoffset:0}}
+.draw[data-start="2440"][data-end="3440"]{animation:draw1 6680ms linear infinite,reset 6680ms linear infinite}@keyframes draw1{0%,36.52695%{stroke-dashoffset:1}51.49701%,100%{stroke-dashoffset:0}}
+.cue[data-start="3440"][data-end="3920"]{animation:cue2 6680ms linear infinite}@keyframes cue2{0%,51.49701%{opacity:0}58.68263%,92.51497%{opacity:1}100%{opacity:0}}
+.draw[data-start="350"][data-end="1170"]{animation:draw3 6680ms linear infinite,reset 6680ms linear infinite}@keyframes draw3{0%,5.23952%{stroke-dashoffset:1}17.51497%,100%{stroke-dashoffset:0}}
+.cue[data-start="4200"][data-end="4680"]{animation:cue4 6680ms linear infinite}@keyframes cue4{0%,62.87425%{opacity:0}70.05988%,92.51497%{opacity:1}100%{opacity:0}}
+ .draw{stroke-dasharray:1 1;stroke-linecap:butt}
+ .cue,.draw{animation-timing-function:linear}
+
+ @keyframes reset{0%,92.51497%{opacity:1}100%{opacity:0}}
+ }
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="960" height="502" fill="#e7f2f3" rx="0" stroke="none" stroke-width="3"/>
+<text class="title" x="44" y="63" text-anchor="start" font-size="45" fill="#142f46">One transfer</text><text class="label" x="916" y="60" text-anchor="end" font-size="26" fill="#43647a">PAY-30000</text>
+<g transform="translate(110 163) scale(1)"><path d="M-52 -32H52V-9a9 9 0 0 0 0 18V32H-52V9a9 9 0 0 0 0 -18Z" fill="#e7f2f3" stroke="#ad3d1b" stroke-width="4" /><path d="M20 -28v56" fill="none" stroke="#ad3d1b" stroke-width="3" stroke-dasharray="4 6"/><path d="M-34 -9h34M-34 9h21" fill="none" stroke="#ad3d1b" stroke-width="5" /></g><g transform="translate(110 347) scale(1)"><path d="M-52 -32H52V-9a9 9 0 0 0 0 18V32H-52V9a9 9 0 0 0 0 -18Z" fill="#e7f2f3" stroke="#ad3d1b" stroke-width="4" /><path d="M20 -28v56" fill="none" stroke="#ad3d1b" stroke-width="3" stroke-dasharray="4 6"/><path d="M-34 -9h34M-34 9h21" fill="none" stroke="#ad3d1b" stroke-width="5" /></g><text class="label" x="110" y="238" text-anchor="middle" font-size="28" fill="#142f46">First try</text><text class="label" x="110" y="425" text-anchor="middle" font-size="28" fill="#142f46">Retry</text>
+<path d="M173 163H245Q276 163 276 196V222Q276 252 313 252H364" fill="none" stroke="#ad3d1b" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark0)"/><path d="M173 163H245Q276 163 276 196V222Q276 252 313 252H364" fill="none" stroke="#ad3d1b" stroke-width="5" class="draw" pathLength="1" data-start="350" data-end="1170"/>
+<path d="M173 347H245Q276 347 276 316V282Q276 252 314 252H364" fill="none" stroke="#ad3d1b" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark169)"/><path d="M173 347H245Q276 347 276 316V282Q276 252 314 252H364" fill="none" stroke="#ad3d1b" stroke-width="5" class="draw" pathLength="1" data-start="1430" data-end="2250"/>
+<g transform="translate(443 252) scale(1)"><path d="M-56 -29v60a56 18 0 0 0 112 0v-60" fill="#e7f2f3" stroke="#006558" stroke-width="3" /><path d="M-56 -9a56 18 0 0 0 112 0" fill="none" stroke="#006558" stroke-width="4" /><path d="M-56 11a56 18 0 0 0 112 0" fill="none" stroke="#006558" stroke-width="4" /><ellipse cy="-29" rx="56" ry="18" fill="#006558"/><circle cx="38" cy="28" r="4" fill="#006558" stroke="none" stroke-width="3"/></g><text class="label" x="443" y="348" text-anchor="middle" font-size="28" fill="#142f46">One key</text>
+<path d="M516 252H557Q588 252 588 170H655" fill="none" stroke="#006558" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark340)"/><path d="M516 252H557Q588 252 588 170H655" fill="none" stroke="#006558" stroke-width="5" class="draw" pathLength="1" data-start="2440" data-end="3440"/>
+<text class="label" x="791" y="149" text-anchor="middle" font-size="29" fill="#43647a">Mina</text><g class="cue" data-start="3440" data-end="3920"><text class="label" x="791" y="199" text-anchor="middle" font-size="42" fill="#142f46">−120,000</text></g>
+<path d="M516 252H557Q588 252 588 345H655" fill="none" stroke="#006558" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark511)"/><path d="M516 252H557Q588 252 588 345H655" fill="none" stroke="#006558" stroke-width="5" class="draw" pathLength="1" data-start="2440" data-end="3440"/>
+<text class="label" x="791" y="324" text-anchor="middle" font-size="29" fill="#43647a">Operator</text><g class="cue" data-start="3440" data-end="3920"><text class="label" x="791" y="374" text-anchor="middle" font-size="42" fill="#142f46">+120,000</text></g>
+<g class="cue" data-start="4200" data-end="4680"><text class="label" x="480" y="472" text-anchor="middle" font-size="30" fill="#006558">Net change · 0 poisha</text></g>
+</svg>

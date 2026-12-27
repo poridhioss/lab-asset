@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 485" role="img" aria-labelledby="title desc" data-period="6220" data-last="4220">
+<title id="title">A missing second</title><desc id="desc">A dated account copy stops before the payment while the authoritative record continues.</desc>
+<defs><marker id="mark0" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#ffb97c"/></marker><marker id="mark169" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#7adac1"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;font-weight:600}.title{font-family:Georgia,serif;font-weight:bold}
+ path{stroke-linecap:round;stroke-linejoin:round}
+ 
+ @media(prefers-reduced-motion:no-preference){
+.cue[data-start="1770"][data-end="2250"]{animation:cue0 6220ms linear infinite}@keyframes cue0{0%,28.45659%{opacity:0}36.17363%,91.96141%{opacity:1}100%{opacity:0}}
+.cue[data-start="3160"][data-end="3640"]{animation:cue1 6220ms linear infinite}@keyframes cue1{0%,50.80386%{opacity:0}58.52090%,91.96141%{opacity:1}100%{opacity:0}}
+.cue[data-start="3740"][data-end="4220"]{animation:cue2 6220ms linear infinite}@keyframes cue2{0%,60.12862%{opacity:0}67.84566%,91.96141%{opacity:1}100%{opacity:0}}
+.draw[data-start="440"][data-end="1740"]{animation:draw3 6220ms linear infinite,reset 6220ms linear infinite}@keyframes draw3{0%,7.07395%{stroke-dashoffset:1}27.97428%,100%{stroke-dashoffset:0}}
+.draw[data-start="440"][data-end="3150"]{animation:draw4 6220ms linear infinite,reset 6220ms linear infinite}@keyframes draw4{0%,7.07395%{stroke-dashoffset:1}50.64309%,100%{stroke-dashoffset:0}}
+ .draw{stroke-dasharray:1 1;stroke-linecap:butt}
+ .cue,.draw{animation-timing-function:linear}
+
+ @keyframes reset{0%,91.96141%{opacity:1}100%{opacity:0}}
+ }
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="960" height="485" fill="#1c2039" rx="0" stroke="none" stroke-width="3"/>
+<text class="title" x="44" y="63" text-anchor="start" font-size="45" fill="#fff6e3">A missing second</text><text class="label" x="916" y="60" text-anchor="end" font-size="26" fill="#bdc6e4">What can we prove?</text>
+<text class="label" x="43" y="193" text-anchor="start" font-size="30" fill="#fff6e3">Copy</text><path d="M236 183H903" fill="none" stroke="#bdc6e4" stroke-width="2" stroke-dasharray="3 10"/>
+<text class="label" x="43" y="336" text-anchor="start" font-size="30" fill="#fff6e3">Authority</text><path d="M236 326H903" fill="none" stroke="#bdc6e4" stroke-width="2" stroke-dasharray="3 10"/>
+<path d="M236 183H493" fill="none" stroke="#ffb97c" stroke-width="7" stroke-opacity=".18" marker-end="url(#mark0)"/><path d="M236 183H493" fill="none" stroke="#ffb97c" stroke-width="7" class="draw" pathLength="1" data-start="440" data-end="1740"/><path d="M236 326H778" fill="none" stroke="#7adac1" stroke-width="7" stroke-opacity=".18" marker-end="url(#mark169)"/><path d="M236 326H778" fill="none" stroke="#7adac1" stroke-width="7" class="draw" pathLength="1" data-start="440" data-end="3150"/>
+<text class="label" x="493" y="139" text-anchor="middle" font-size="30" fill="#ffb97c">08:00:01</text><text class="label" x="778" y="285" text-anchor="middle" font-size="30" fill="#7adac1">08:00:02</text>
+<g class="cue" data-start="1770" data-end="2250"><path d="M498 160v46" fill="none" stroke="#ffb97c" stroke-width="6" /><rect x="576" y="155" width="247" height="54" fill="#1c2039" rx="0" stroke="none" stroke-width="3"/><text class="label" x="700" y="194" text-anchor="middle" font-size="28" fill="#ffb97c">Copy stops</text></g>
+<g class="cue" data-start="3160" data-end="3640"><circle cx="788" cy="326" r="12" fill="#7adac1" stroke="none" stroke-width="3"/><text class="label" x="788" y="390" text-anchor="middle" font-size="28" fill="#7adac1">Credit saved</text></g>
+<g class="cue" data-start="3740" data-end="4220"><text class="title" x="480" y="455" text-anchor="middle" font-size="31" fill="#fff6e3">Absence cannot prove failure</text></g>
+</svg>

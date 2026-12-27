@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 484" role="img" aria-labelledby="title desc" data-period="6130" data-last="4130">
+<title id="title">Two clocks</title><desc id="desc">Two clocks start at submission. The reply clock stops at acceptance while the transfer clock runs until posting.</desc>
+<defs><marker id="mark0" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#ac411f"/></marker><marker id="mark169" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006853"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;font-weight:600}.title{font-family:Georgia,serif;font-weight:bold}
+ path{stroke-linecap:round;stroke-linejoin:round}
+ 
+ @media(prefers-reduced-motion:no-preference){
+.cue[data-start="1150"][data-end="1630"]{animation:cue0 6130ms linear infinite}@keyframes cue0{0%,18.76020%{opacity:0}26.59054%,91.84339%{opacity:1}100%{opacity:0}}
+.draw[data-start="350"][data-end="1150"]{animation:draw1 6130ms linear infinite,reset 6130ms linear infinite}@keyframes draw1{0%,5.70962%{stroke-dashoffset:1}18.76020%,100%{stroke-dashoffset:0}}
+.draw[data-start="350"][data-end="3650"]{animation:draw2 6130ms linear infinite,reset 6130ms linear infinite}@keyframes draw2{0%,5.70962%{stroke-dashoffset:1}59.54323%,100%{stroke-dashoffset:0}}
+.cue[data-start="3650"][data-end="4130"]{animation:cue3 6130ms linear infinite}@keyframes cue3{0%,59.54323%{opacity:0}67.37357%,91.84339%{opacity:1}100%{opacity:0}}
+ .draw{stroke-dasharray:1 1;stroke-linecap:butt}
+ .cue,.draw{animation-timing-function:linear}
+
+ @keyframes reset{0%,91.84339%{opacity:1}100%{opacity:0}}
+ }
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="960" height="484" fill="#fff6e5" rx="0" stroke="none" stroke-width="3"/>
+<text class="title" x="44" y="63" text-anchor="start" font-size="45" fill="#173844">Two clocks</text><text class="label" x="916" y="60" text-anchor="end" font-size="26" fill="#527077">PAY-30000</text>
+<circle cx="112" cy="185" r="48" fill="none" stroke="#173844" stroke-width="5"/><path d="M112 154V185l24 12" fill="none" stroke="#173844" stroke-width="6" /><circle cx="112" cy="185" r="6" fill="#ac411f" stroke="none" stroke-width="3"/>
+<text class="label" x="201" y="162" text-anchor="start" font-size="32" fill="#173844">Reply</text><path d="M202 194H640" fill="none" stroke="#527077" stroke-width="2" />
+<path d="M202 194H342" fill="none" stroke="#ac411f" stroke-width="9" stroke-opacity=".18" marker-end="url(#mark0)"/><path d="M202 194H342" fill="none" stroke="#ac411f" stroke-width="9" class="draw" pathLength="1" data-start="350" data-end="1150"/>
+<g class="cue" data-start="1150" data-end="1630"><text class="label" x="905" y="205" text-anchor="end" font-size="41" fill="#ac411f">10 ms</text></g>
+<circle cx="112" cy="350" r="48" fill="none" stroke="#173844" stroke-width="5"/><path d="M112 319V350l24 12" fill="none" stroke="#173844" stroke-width="6" /><circle cx="112" cy="350" r="6" fill="#006853" stroke="none" stroke-width="3"/>
+<text class="label" x="201" y="327" text-anchor="start" font-size="32" fill="#173844">Transfer</text><path d="M202 359H640" fill="none" stroke="#527077" stroke-width="2" />
+<path d="M202 359H635" fill="none" stroke="#006853" stroke-width="9" stroke-opacity=".18" marker-end="url(#mark169)"/><path d="M202 359H635" fill="none" stroke="#006853" stroke-width="9" class="draw" pathLength="1" data-start="350" data-end="3650"/>
+<g class="cue" data-start="3650" data-end="4130"><text class="label" x="905" y="370" text-anchor="end" font-size="41" fill="#006853">20,010 ms</text></g>
+<text class="label" x="480" y="454" text-anchor="middle" font-size="26" fill="#527077">Same start · schematic timing</text>
+</svg>

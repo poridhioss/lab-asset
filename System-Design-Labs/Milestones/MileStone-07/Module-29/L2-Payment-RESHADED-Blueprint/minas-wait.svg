@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 488" role="img" aria-labelledby="title desc" data-period="6050" data-last="4050">
+<title id="title">Two finish times</title><desc id="desc">Mina reaches the front twenty seconds after the rush while later arrivals remain behind her.</desc>
+<defs><marker id="mark0" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006853"/></marker><marker id="mark169" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#ac411f"/></marker><marker id="mark340" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#ac411f"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;font-weight:600}.title{font-family:Georgia,serif;font-weight:bold}
+ path{stroke-linecap:round;stroke-linejoin:round}
+ 
+ @media(prefers-reduced-motion:no-preference){
+.draw[data-start="2860"][data-end="3460"]{animation:draw0 6050ms linear infinite,reset 6050ms linear infinite}@keyframes draw0{0%,47.27273%{stroke-dashoffset:1}57.19008%,100%{stroke-dashoffset:0}}
+.cue[data-start="2920"][data-end="3400"]{animation:cue1 6050ms linear infinite}@keyframes cue1{0%,48.26446%{opacity:0}56.19835%,91.73554%{opacity:1}100%{opacity:0}}
+.draw[data-start="2920"][data-end="3570"]{animation:draw2 6050ms linear infinite,reset 6050ms linear infinite}@keyframes draw2{0%,48.26446%{stroke-dashoffset:1}59.00826%,100%{stroke-dashoffset:0}}
+.cue[data-start="3570"][data-end="4050"]{animation:cue3 6050ms linear infinite}@keyframes cue3{0%,59.00826%{opacity:0}66.94215%,91.73554%{opacity:1}100%{opacity:0}}
+.draw[data-start="400"][data-end="2860"]{animation:draw4 6050ms linear infinite,reset 6050ms linear infinite}@keyframes draw4{0%,6.61157%{stroke-dashoffset:1}47.27273%,100%{stroke-dashoffset:0}}
+.cue[data-start="920"][data-end="1400"]{animation:cue5 6050ms linear infinite}@keyframes cue5{0%,15.20661%{opacity:0}23.14050%,91.73554%{opacity:1}100%{opacity:0}}
+ .draw{stroke-dasharray:1 1;stroke-linecap:butt}
+ .cue,.draw{animation-timing-function:linear}
+
+ @keyframes reset{0%,91.73554%{opacity:1}100%{opacity:0}}
+ }
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="960" height="488" fill="#fff6e5" rx="0" stroke="none" stroke-width="3"/>
+<text class="title" x="44" y="63" text-anchor="start" font-size="45" fill="#173844">Two finish times</text><text class="label" x="916" y="60" text-anchor="end" font-size="26" fill="#527077">Sale clock</text>
+<text class="label" x="65" y="147" text-anchor="start" font-size="38" fill="#173844">30 s</text><text class="label" x="65" y="189" text-anchor="start" font-size="28" fill="#527077">Rush ends</text>
+<g transform="translate(698 147) scale(1)"><circle cx="0" cy="-25" r="14" fill="#006853" stroke="none" stroke-width="3"/><path d="M-23 25Q-22 -5 0 -5Q22 -5 23 25" fill="#006853" stroke="#006853" stroke-width="4" /></g><text class="label" x="698" y="222" text-anchor="middle" font-size="30" fill="#006853">Mina finishes</text>
+<path d="M80 262H876" fill="none" stroke="#527077" stroke-width="3" />
+<path d="M80 262H697" fill="none" stroke="#006853" stroke-width="8" stroke-opacity=".18" marker-end="url(#mark0)"/><path d="M80 262H697" fill="none" stroke="#006853" stroke-width="8" class="draw" pathLength="1" data-start="400" data-end="2860"/><path d="M699 262H841" fill="none" stroke="#ac411f" stroke-width="8" stroke-opacity=".18" marker-end="url(#mark169)"/><path d="M699 262H841" fill="none" stroke="#ac411f" stroke-width="8" class="draw" pathLength="1" data-start="2860" data-end="3460"/>
+<path d="M80 244v36" fill="none" stroke="#173844" stroke-width="3" /><text class="label" x="80" y="318" text-anchor="middle" font-size="29" fill="#173844">30</text>
+<path d="M389 244v36" fill="none" stroke="#173844" stroke-width="3" /><text class="label" x="389" y="318" text-anchor="middle" font-size="29" fill="#173844">40</text>
+<path d="M698 244v36" fill="none" stroke="#173844" stroke-width="3" /><text class="label" x="698" y="318" text-anchor="middle" font-size="29" fill="#173844">50</text>
+<path d="M839 244v36" fill="none" stroke="#173844" stroke-width="3" /><text class="label" x="839" y="318" text-anchor="middle" font-size="29" fill="#173844">54.55</text>
+<g class="cue" data-start="920" data-end="1400"><text class="label" x="389" y="234" text-anchor="middle" font-size="30" fill="#006853">20 s</text></g>
+<g class="cue" data-start="2920" data-end="3400"><text class="label" x="80" y="409" text-anchor="start" font-size="32" fill="#006853">Mina pays</text><path d="M300 400H494" fill="none" stroke="#ac411f" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark340)"/><path d="M300 400H494" fill="none" stroke="#ac411f" stroke-width="5" class="draw" pathLength="1" data-start="2920" data-end="3570"/></g>
+<g class="cue" data-start="3570" data-end="4050"><text class="label" x="910" y="409" text-anchor="end" font-size="35" fill="#ac411f">Queue empties</text></g>
+</svg>

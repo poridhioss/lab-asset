@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 545" role="img" aria-labelledby="title desc" data-period="7110" data-last="5110">
+<title id="title">Lost reply</title><desc id="desc">A lost acknowledgment leaves a saved instruction discoverable through its original intent key.</desc>
+<defs><marker id="mark0" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006853"/></marker><marker id="mark169" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006853"/></marker><marker id="mark340" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#ac411f"/></marker><marker id="mark511" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006853"/></marker><marker id="mark682" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="16" refY="10" orient="auto"><path d="M1 2L18 10 1 18Z" fill="#006853"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;font-weight:600}.title{font-family:Georgia,serif;font-weight:bold}
+ path{stroke-linecap:round;stroke-linejoin:round}
+ 
+ @media(prefers-reduced-motion:no-preference){
+.draw[data-start="1170"][data-end="1920"]{animation:draw0 7110ms linear infinite,reset 7110ms linear infinite}@keyframes draw0{0%,16.45570%{stroke-dashoffset:1}27.00422%,100%{stroke-dashoffset:0}}
+.draw[data-start="2070"][data-end="2820"]{animation:draw1 7110ms linear infinite,reset 7110ms linear infinite}@keyframes draw1{0%,29.11392%{stroke-dashoffset:1}39.66245%,100%{stroke-dashoffset:0}}
+.draw[data-start="270"][data-end="1020"]{animation:draw2 7110ms linear infinite,reset 7110ms linear infinite}@keyframes draw2{0%,3.79747%{stroke-dashoffset:1}14.34599%,100%{stroke-dashoffset:0}}
+.cue[data-start="2820"][data-end="3300"]{animation:cue3 7110ms linear infinite}@keyframes cue3{0%,39.66245%{opacity:0}46.41350%,92.96765%{opacity:1}100%{opacity:0}}
+.draw[data-start="2970"][data-end="3720"]{animation:draw4 7110ms linear infinite,reset 7110ms linear infinite}@keyframes draw4{0%,41.77215%{stroke-dashoffset:1}52.32068%,100%{stroke-dashoffset:0}}
+.draw[data-start="3870"][data-end="4620"]{animation:draw5 7110ms linear infinite,reset 7110ms linear infinite}@keyframes draw5{0%,54.43038%{stroke-dashoffset:1}64.97890%,100%{stroke-dashoffset:0}}
+.cue[data-start="4630"][data-end="5110"]{animation:cue6 7110ms linear infinite}@keyframes cue6{0%,65.11955%{opacity:0}71.87060%,92.96765%{opacity:1}100%{opacity:0}}
+ .draw{stroke-dasharray:1 1;stroke-linecap:butt}
+ .cue,.draw{animation-timing-function:linear}
+
+ @keyframes reset{0%,92.96765%{opacity:1}100%{opacity:0}}
+ }
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="960" height="545" fill="#fff6e5" rx="0" stroke="none" stroke-width="3"/>
+<text class="title" x="44" y="63" text-anchor="start" font-size="45" fill="#173844">Lost reply</text><text class="label" x="916" y="60" text-anchor="end" font-size="26" fill="#527077">Same intent key</text>
+<text class="label" x="135" y="133" text-anchor="middle" font-size="29" fill="#173844">Phone</text><path d="M135 151V496" fill="none" stroke="#527077" stroke-width="2" stroke-dasharray="4 8"/>
+<text class="label" x="480" y="133" text-anchor="middle" font-size="29" fill="#173844">API</text><path d="M480 151V496" fill="none" stroke="#527077" stroke-width="2" stroke-dasharray="4 8"/>
+<text class="label" x="830" y="133" text-anchor="middle" font-size="29" fill="#173844">Database</text><path d="M830 151V496" fill="none" stroke="#527077" stroke-width="2" stroke-dasharray="4 8"/>
+<text class="label" x="307.5" y="185" text-anchor="middle" font-size="25" fill="#006853">Submit</text><path d="M135 198H480" fill="none" stroke="#006853" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark0)"/><path d="M135 198H480" fill="none" stroke="#006853" stroke-width="5" class="draw" pathLength="1" data-start="270" data-end="1020"/>
+<text class="label" x="655.0" y="259" text-anchor="middle" font-size="25" fill="#006853">Save payment</text><path d="M480 272H830" fill="none" stroke="#006853" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark169)"/><path d="M480 272H830" fill="none" stroke="#006853" stroke-width="5" class="draw" pathLength="1" data-start="1170" data-end="1920"/>
+<text class="label" x="363.0" y="327" text-anchor="middle" font-size="25" fill="#ac411f">Reply lost</text><path d="M480 340H246" fill="none" stroke="#ac411f" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark340)"/><path d="M480 340H246" fill="none" stroke="#ac411f" stroke-width="5" class="draw" pathLength="1" data-start="2070" data-end="2820"/>
+<text class="label" x="307.5" y="398" text-anchor="middle" font-size="25" fill="#006853">Retry</text><path d="M135 411H480" fill="none" stroke="#006853" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark511)"/><path d="M135 411H480" fill="none" stroke="#006853" stroke-width="5" class="draw" pathLength="1" data-start="2970" data-end="3720"/>
+<text class="label" x="655.0" y="477" text-anchor="middle" font-size="25" fill="#006853">Find original</text><path d="M480 490H830" fill="none" stroke="#006853" stroke-width="5" stroke-opacity=".18" marker-end="url(#mark682)"/><path d="M480 490H830" fill="none" stroke="#006853" stroke-width="5" class="draw" pathLength="1" data-start="3870" data-end="4620"/>
+<g class="cue" data-start="2820" data-end="3300"><path d="M201 325l29 29m-29 0l29 -29" fill="none" stroke="#ac411f" stroke-width="6" /></g>
+<g class="cue" data-start="4630" data-end="5110"><circle cx="830" cy="490" r="13" fill="#006853" stroke="none" stroke-width="3"/></g>
+</svg>
