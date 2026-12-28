@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name why" viewBox="0 0 960 554" data-period="6500" data-last="4350">
+<title id="name">Which version does each session see?</title><desc id="why">The writer sees a pending amount above the older committed version available to an outside reader.</desc>
+<defs><marker id="mk0" viewBox="0 0 20 20" refX="17" refY="10" markerWidth="24" markerHeight="24" markerUnits="userSpaceOnUse" orient="auto"><path fill="#ffce67" d="M1 1L19 10L1 19 5 10Z"/></marker><marker id="mk4" viewBox="0 0 20 20" refX="17" refY="10" markerWidth="24" markerHeight="24" markerUnits="userSpaceOnUse" orient="auto"><path fill="#89befc" d="M1 1L19 10L1 19 5 10Z"/></marker></defs>
+<style>.transient{opacity:0}@media(prefers-reduced-motion:reduce){.draw{stroke-dasharray:none}}@media(prefers-reduced-motion:no-preference){@keyframes k0{0.00000%{stroke-dashoffset:1}7.53846%{stroke-dashoffset:1}22.30769%{stroke-dashoffset:0}100.00000%{stroke-dashoffset:0}}.k0{animation:k0 6500ms linear infinite}@keyframes k1{0.00000%{opacity:0}6.30769%{opacity:0;transform:translateY(0px)}10.92308%{opacity:1;transform:translateY(0)}92.30769%{opacity:1;transform:translateY(0)}100.00000%{opacity:0}}.k1{animation:k1 6500ms linear infinite}@keyframes k2{0.00000%{opacity:0}18.61538%{opacity:0;transform:translateY(0px)}23.23077%{opacity:1;transform:translateY(0)}92.30769%{opacity:1;transform:translateY(0)}100.00000%{opacity:0}}.k2{animation:k2 6500ms linear infinite}@keyframes k3{0.00000%{opacity:0}23.84615%{opacity:0;transform:translateY(0px)}28.46154%{opacity:1;transform:translateY(0)}92.30769%{opacity:1;transform:translateY(0)}100.00000%{opacity:0}}.k3{animation:k3 6500ms linear infinite}@keyframes k4{0.00000%{stroke-dashoffset:1}33.69231%{stroke-dashoffset:1}48.46154%{stroke-dashoffset:0}100.00000%{stroke-dashoffset:0}}.k4{animation:k4 6500ms linear infinite}@keyframes k5{0.00000%{opacity:0}32.46154%{opacity:0;transform:translateY(0px)}37.07692%{opacity:1;transform:translateY(0)}92.30769%{opacity:1;transform:translateY(0)}100.00000%{opacity:0}}.k5{animation:k5 6500ms linear infinite}@keyframes k6{0.00000%{opacity:0}44.76923%{opacity:0;transform:translateY(0px)}49.38462%{opacity:1;transform:translateY(0)}92.30769%{opacity:1;transform:translateY(0)}100.00000%{opacity:0}}.k6{animation:k6 6500ms linear infinite}@keyframes k7{0.00000%{opacity:0}50.00000%{opacity:0;transform:translateY(0px)}54.61538%{opacity:1;transform:translateY(0)}92.30769%{opacity:1;transform:translateY(0)}100.00000%{opacity:0}}.k7{animation:k7 6500ms linear infinite}@keyframes k8{0.00000%{opacity:0}62.30769%{opacity:0;transform:translateY(8px)}66.92308%{opacity:1;transform:translateY(0)}92.30769%{opacity:1;transform:translateY(0)}100.00000%{opacity:0}}.k8{animation:k8 6500ms linear infinite}}</style>
+<rect x="0" y="0" width="960" height="554" rx="0" fill="#101d32" />
+<path d="M-1200 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-1090 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-980 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-870 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-760 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-650 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-540 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-430 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-320 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-210 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-100 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M10 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M120 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M230 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M340 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M450 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M560 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M670 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M780 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M890 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1000 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1110 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1220 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1330 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1440 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1550 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1660 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1770 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1880 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1990 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M2100 0l-1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-1200 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-1090 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-980 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-870 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-760 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-650 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-540 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-430 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-320 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-210 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M-100 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M10 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M120 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M230 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M340 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M450 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M560 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M670 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M780 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M890 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1000 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1110 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1220 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1330 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1440 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1550 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1660 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1770 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1880 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M1990 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<path d="M2100 0l1108 554" fill="none" stroke="#8de8c7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".10"/>
+<text x="480" y="67" fill="#eef6ff" font-size="45" font-family="Georgia" font-weight="700" text-anchor="middle">One wallet</text>
+<text x="233" y="145" fill="#ffce67" font-size="34" font-family="system-ui" font-weight="630" text-anchor="middle">Ticket writer</text>
+<g transform="translate(480 197) scale(1.13)"><path d="M-99 0L0 45L99 0V25L0 70L-99 25Z" fill="#ffce67" stroke="#101d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 45L99 0V25L0 70Z" fill="#0b193c" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/><path d="M-99 0L0 -45L99 0L0 45Z" fill="#ffce67" stroke="#101d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g><text x="480" y="208" fill="#101d32" font-size="27" font-family="system-ui" font-weight="630" text-anchor="middle">Pending</text>
+<path d="M351 201H243" fill="none" stroke="#ffce67" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".18" marker-end="url(#mk0)"/><g class="cue k1"><path d="M351 201H243" fill="none" stroke="#ffce67" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" class="draw k0" data-start="490" data-end="1450" pathLength="1" stroke-dasharray="1"/></g>
+<g class="cue k2"><path d="M351 201H243" fill="none" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mk0)"/></g>
+<g class="cue k3"><text x="233" y="277" fill="#ffce67" font-size="51" font-family="Georgia" font-weight="630" text-anchor="middle">৳300</text></g>
+<text x="726" y="242" fill="#89befc" font-size="34" font-family="system-ui" font-weight="630" text-anchor="middle">Outside reader</text>
+<g transform="translate(480 302) scale(1.13)"><path d="M-99 0L0 45L99 0V25L0 70L-99 25Z" fill="#89befc" stroke="#101d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><path d="M0 45L99 0V25L0 70Z" fill="#0b193c" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" opacity=".36"/><path d="M-99 0L0 -45L99 0L0 45Z" fill="#89befc" stroke="#101d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></g><text x="480" y="313" fill="#101d32" font-size="27" font-family="system-ui" font-weight="630" text-anchor="middle">Committed</text>
+<path d="M610 315H716" fill="none" stroke="#89befc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".18" marker-end="url(#mk4)"/><g class="cue k5"><path d="M610 315H716" fill="none" stroke="#89befc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" class="draw k4" data-start="2190" data-end="3150" pathLength="1" stroke-dasharray="1"/></g>
+<g class="cue k6"><path d="M610 315H716" fill="none" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#mk4)"/></g>
+<g class="cue k7"><text x="726" y="399" fill="#89befc" font-size="51" font-family="Georgia" font-weight="630" text-anchor="middle">৳1,000</text></g>
+<g class="cue k8"><text x="480" y="512" fill="#eef6ff" font-size="34" font-family="system-ui" font-weight="630" text-anchor="middle">Before commit</text></g>
+</svg>
