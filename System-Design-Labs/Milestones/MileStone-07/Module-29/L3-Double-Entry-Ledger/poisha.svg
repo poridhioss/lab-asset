@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="heading explanation" data-period="6210" data-last="4210">
+<title id="heading">Poisha</title><desc id="explanation">A one-poisha difference survives the whole-taka display and accumulates over a million payments.</desc>
+<defs><marker id="p0" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#ad3524" stroke-width="4"/></marker><marker id="p5" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#ad3524" stroke-width="4"/></marker></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:6210ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes p0{0.00000%{stroke-dashoffset:1;opacity:1}5.95813%{stroke-dashoffset:1}24.95974%{stroke-dashoffset:0}91.94847%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c1{0.00000%{opacity:0}22.22222%{opacity:0}24.95974%{opacity:1}91.94847%{opacity:1}100.00000%{opacity:0}}@keyframes c2{0.00000%{opacity:0}27.37520%{opacity:0}32.20612%{opacity:1}91.94847%{opacity:1}100.00000%{opacity:0}}@keyframes c3{0.00000%{opacity:0}27.37520%{opacity:0}32.20612%{opacity:1}91.94847%{opacity:1}100.00000%{opacity:0}}@keyframes c4{0.00000%{opacity:0}37.84219%{opacity:0}42.67311%{opacity:1}91.94847%{opacity:1}100.00000%{opacity:0}}@keyframes p5{0.00000%{stroke-dashoffset:1;opacity:1}42.83414%{stroke-dashoffset:1}58.13205%{stroke-dashoffset:0}91.94847%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c6{0.00000%{opacity:0}55.39452%{opacity:0}58.13205%{opacity:1}91.94847%{opacity:1}100.00000%{opacity:0}}@keyframes c7{0.00000%{opacity:0}62.96296%{opacity:0}67.79388%{opacity:1}91.94847%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="470" fill="#fef8e9"/>
+<text x="65" y="90" font-family="Georgia,serif" font-size="34" font-weight="600" text-anchor="start" fill="#172c47">Operator credit</text>
+<text x="58" y="194" font-family="Arial,sans-serif" font-size="57" font-weight="600" text-anchor="start" fill="#172c47">৳1,179</text>
+<text x="279" y="194" font-family="Arial,sans-serif" font-size="63" font-weight="600" text-anchor="start" fill="#ad3524">.99</text>
+<circle cx="325" cy="172" r="74" fill="none" stroke="#ad3524" stroke-width="5"/>
+<path d="M376 227L425 274" fill="none" stroke="#ad3524" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M402 149Q480 80 572 151" fill="none" stroke="#ad3524" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="370" data-end="1550" style="animation-name:p0"/>
+<g class="cue" style="animation-name:c1">
+<path d="M402 149Q480 80 572 151" fill="none" stroke="#ad3524" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p0)" stroke-opacity="0"/>
+</g>
+<g class="cue" style="animation-name:c2">
+<text x="736" y="145" font-family="Georgia,serif" font-size="52" font-weight="600" text-anchor="middle" fill="#ad3524">1 poisha</text>
+</g>
+<g class="cue" style="animation-name:c3">
+<text x="736" y="207" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="middle" fill="#ad3524">missing</text>
+</g>
+<path d="M66 321H894" fill="none" stroke="#d4bb8b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g class="cue" style="animation-name:c4">
+<text x="65" y="397" font-family="Arial,sans-serif" font-size="33" font-weight="600" text-anchor="start" fill="#172c47">1,000,000 payments</text>
+</g>
+<path d="M422 385H585" fill="none" stroke="#ad3524" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="2660" data-end="3610" style="animation-name:p5"/>
+<g class="cue" style="animation-name:c6">
+<path d="M422 385H585" fill="none" stroke="#ad3524" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p5)" stroke-opacity="0"/>
+</g>
+<g class="cue" style="animation-name:c7">
+<text x="885" y="403" font-family="Arial,sans-serif" font-size="52" font-weight="600" text-anchor="end" fill="#ad3524">৳10,000</text>
+</g>
+</svg>

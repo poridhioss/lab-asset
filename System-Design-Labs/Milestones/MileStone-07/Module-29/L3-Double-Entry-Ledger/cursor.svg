@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 492" role="img" aria-labelledby="heading explanation" data-period="6600" data-last="4600">
+<title id="heading">Cursor</title><desc id="explanation">A page boundary rounded to milliseconds skips an entry. An exact timestamp and entry ID recover it.</desc>
+<defs><marker id="p0" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#ad3524" stroke-width="4"/></marker><marker id="p2" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#077363" stroke-width="4"/></marker><marker id="p4" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#ad3524" stroke-width="4"/></marker><marker id="p6" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#077363" stroke-width="4"/></marker></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:6600ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes p0{0.00000%{stroke-dashoffset:1;opacity:1}4.54545%{stroke-dashoffset:1}20.00000%{stroke-dashoffset:0}92.42424%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c1{0.00000%{opacity:0}17.42424%{opacity:0}20.00000%{opacity:1}92.42424%{opacity:1}100.00000%{opacity:0}}@keyframes p2{0.00000%{stroke-dashoffset:1;opacity:1}4.54545%{stroke-dashoffset:1}20.00000%{stroke-dashoffset:0}92.42424%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c3{0.00000%{opacity:0}17.42424%{opacity:0}20.00000%{opacity:1}92.42424%{opacity:1}100.00000%{opacity:0}}@keyframes p4{0.00000%{stroke-dashoffset:1;opacity:1}24.24242%{stroke-dashoffset:1}43.33333%{stroke-dashoffset:0}92.42424%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c5{0.00000%{opacity:0}40.75758%{opacity:0}43.33333%{opacity:1}92.42424%{opacity:1}100.00000%{opacity:0}}@keyframes p6{0.00000%{stroke-dashoffset:1;opacity:1}24.24242%{stroke-dashoffset:1}40.90909%{stroke-dashoffset:0}92.42424%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c7{0.00000%{opacity:0}38.33333%{opacity:0}40.90909%{opacity:1}92.42424%{opacity:1}100.00000%{opacity:0}}@keyframes c8{0.00000%{opacity:0}38.48485%{opacity:0}43.03030%{opacity:1}92.42424%{opacity:1}100.00000%{opacity:0}}@keyframes c9{0.00000%{opacity:0}44.39394%{opacity:0}48.93939%{opacity:1}92.42424%{opacity:1}100.00000%{opacity:0}}@keyframes c10{0.00000%{opacity:0}65.15152%{opacity:0}69.69697%{opacity:1}92.42424%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="492" fill="#f5f6fa"/>
+<text x="54" y="63" font-family="Georgia,serif" font-size="35" font-weight="600" text-anchor="start" fill="#172c47">History cursor</text>
+<text x="75" y="169" font-family="Arial,sans-serif" font-size="37" font-weight="600" text-anchor="start" fill="#172c47">103</text>
+<text x="213" y="169" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#2458b6">.123789</text>
+<path d="M67 195H379" fill="none" stroke="#bac5d5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75" y="290" font-family="Arial,sans-serif" font-size="37" font-weight="600" text-anchor="start" fill="#172c47">101</text>
+<text x="213" y="290" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#2458b6">.123789</text>
+<path d="M67 316H379" fill="none" stroke="#bac5d5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75" y="411" font-family="Arial,sans-serif" font-size="37" font-weight="600" text-anchor="start" fill="#172c47">99</text>
+<text x="213" y="411" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#2458b6">.123456</text>
+<path d="M67 437H379" fill="none" stroke="#bac5d5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="539" y="72" font-family="Arial,sans-serif" font-size="30" font-weight="600" text-anchor="middle" fill="#ad3524">Rounded</text>
+<text x="797" y="72" font-family="Arial,sans-serif" font-size="30" font-weight="600" text-anchor="middle" fill="#077363">Exact</text>
+<circle cx="539" cy="157" r="13" fill="#fff9ed" stroke="#ad3524" stroke-width="4"/>
+<circle cx="539" cy="278" r="13" fill="#fff9ed" stroke="#ad3524" stroke-width="4"/>
+<circle cx="539" cy="399" r="13" fill="#fff9ed" stroke="#ad3524" stroke-width="4"/>
+<path d="M539 176V255" fill="none" stroke="#ad3524" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="300" data-end="1320" style="animation-name:p0"/>
+<g class="cue" style="animation-name:c1">
+<path d="M539 176V255" fill="none" stroke="#ad3524" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p0)" stroke-opacity="0"/>
+</g>
+<circle cx="797" cy="157" r="13" fill="#fff9ed" stroke="#077363" stroke-width="4"/>
+<circle cx="797" cy="278" r="13" fill="#fff9ed" stroke="#077363" stroke-width="4"/>
+<circle cx="797" cy="399" r="13" fill="#fff9ed" stroke="#077363" stroke-width="4"/>
+<path d="M797 176V255" fill="none" stroke="#077363" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="300" data-end="1320" style="animation-name:p2"/>
+<g class="cue" style="animation-name:c3">
+<path d="M797 176V255" fill="none" stroke="#077363" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p2)" stroke-opacity="0"/>
+</g>
+<path d="M539 300C466 324 459 409 504 439" fill="none" stroke="#ad3524" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="1600" data-end="2860" style="animation-name:p4"/>
+<g class="cue" style="animation-name:c5">
+<path d="M539 300C466 324 459 409 504 439" fill="none" stroke="#ad3524" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p4)" stroke-opacity="0"/>
+</g>
+<path d="M797 300V375" fill="none" stroke="#077363" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="1600" data-end="2700" style="animation-name:p6"/>
+<g class="cue" style="animation-name:c7">
+<path d="M797 300V375" fill="none" stroke="#077363" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p6)" stroke-opacity="0"/>
+</g>
+<g class="cue" style="animation-name:c8">
+<path d="M531 391l16 16m0-16-16 16" fill="none" stroke="#ad3524" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g class="cue" style="animation-name:c9">
+<text x="558" y="352" font-family="Arial,sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#ad3524">.123</text>
+</g>
+<g class="cue" style="animation-name:c10">
+<text x="797" y="464" font-family="Arial,sans-serif" font-size="30" font-weight="600" text-anchor="middle" fill="#077363">Found 99</text>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 488" role="img" aria-labelledby="heading explanation" data-period="5900" data-last="3900">
+<title id="heading">Opening</title><desc id="explanation">One opening reference joins the cash debit to two customer credits. The totals reach ৳7,000 on both pages.</desc>
+<defs></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:5900ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes c0{0.00000%{opacity:0}7.62712%{opacity:0}12.71186%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c1{0.00000%{opacity:0}7.62712%{opacity:0}12.71186%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c2{0.00000%{opacity:0}18.64407%{opacity:0}23.72881%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c3{0.00000%{opacity:0}18.64407%{opacity:0}23.72881%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c4{0.00000%{opacity:0}29.49153%{opacity:0}34.57627%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c5{0.00000%{opacity:0}29.49153%{opacity:0}34.57627%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes p6{0.00000%{stroke-dashoffset:1;opacity:1}36.10169%{stroke-dashoffset:1}52.88136%{stroke-dashoffset:0}91.52542%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c7{0.00000%{opacity:0}61.01695%{opacity:0}66.10169%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes p8{0.00000%{stroke-dashoffset:1;opacity:1}36.10169%{stroke-dashoffset:1}52.88136%{stroke-dashoffset:0}91.52542%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c9{0.00000%{opacity:0}61.01695%{opacity:0}66.10169%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="488" fill="#fffaed"/>
+<path d="M480 28V450" fill="none" stroke="#d9cab0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 9"/>
+<text x="238" y="78" font-family="Georgia,serif" font-size="40" font-weight="600" text-anchor="middle" fill="#2458b6">Debit</text>
+<path d="M55 112h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M55 188h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M55 264h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M55 327h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M55 335h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="724" y="78" font-family="Georgia,serif" font-size="40" font-weight="600" text-anchor="middle" fill="#077363">Credit</text>
+<path d="M541 112h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M541 188h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M541 264h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M541 327h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M541 335h366" fill="none" stroke="#b2c8ca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g class="cue" style="animation-name:c0">
+<text x="54" y="165" font-family="Georgia,serif" font-size="31" font-weight="600" text-anchor="start" fill="#172c47">Cash</text>
+</g>
+<g class="cue" style="animation-name:c1">
+<text x="419" y="165" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="end" fill="#172c47">৳7,000</text>
+</g>
+<g class="cue" style="animation-name:c2">
+<text x="540" y="165" font-family="Georgia,serif" font-size="31" font-weight="600" text-anchor="start" fill="#172c47">Mina</text>
+</g>
+<g class="cue" style="animation-name:c3">
+<text x="905" y="165" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="end" fill="#172c47">৳2,000</text>
+</g>
+<g class="cue" style="animation-name:c4">
+<text x="540" y="241" font-family="Georgia,serif" font-size="31" font-weight="600" text-anchor="start" fill="#172c47">Operator</text>
+</g>
+<g class="cue" style="animation-name:c5">
+<text x="905" y="241" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="end" fill="#172c47">৳5,000</text>
+</g>
+<path d="M55 327h366" fill="none" stroke="#2458b6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="2130" data-end="3120" style="animation-name:p6"/>
+<g class="cue" style="animation-name:c7">
+<text x="239" y="405" font-family="Arial,sans-serif" font-size="44" font-weight="600" text-anchor="middle" fill="#2458b6">৳7,000</text>
+</g>
+<path d="M541 327h366" fill="none" stroke="#077363" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="2130" data-end="3120" style="animation-name:p8"/>
+<g class="cue" style="animation-name:c9">
+<text x="725" y="405" font-family="Arial,sans-serif" font-size="44" font-weight="600" text-anchor="middle" fill="#077363">৳7,000</text>
+</g>
+<rect x="408" y="25" width="144" height="65" rx="10" fill="#fffaed" stroke="#ad3524" stroke-width="2"/>
+<text x="480" y="69" font-family="Arial,sans-serif" font-size="29" font-weight="600" text-anchor="middle" fill="#ad3524">OPEN</text>
+</svg>

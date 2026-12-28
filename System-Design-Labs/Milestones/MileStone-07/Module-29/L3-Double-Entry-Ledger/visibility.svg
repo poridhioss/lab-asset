@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="heading explanation" data-period="6630" data-last="4630">
+<title id="heading">Visibility</title><desc id="explanation">The writer sees ৳800 inside its transaction while a separate reader still sees ৳2,000.</desc>
+<defs><marker id="p0" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#2458b6" stroke-width="4"/></marker><marker id="p4" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#077363" stroke-width="4"/></marker></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:6630ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes p0{0.00000%{stroke-dashoffset:1;opacity:1}6.48567%{stroke-dashoffset:1}56.25943%{stroke-dashoffset:0}92.45852%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c1{0.00000%{opacity:0}53.69532%{opacity:0}56.25943%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}@keyframes c2{0.00000%{opacity:0}22.77526%{opacity:0}27.30015%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}@keyframes c3{0.00000%{opacity:0}65.30920%{opacity:0}69.83409%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}@keyframes p4{0.00000%{stroke-dashoffset:1;opacity:1}6.48567%{stroke-dashoffset:1}56.25943%{stroke-dashoffset:0}92.45852%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c5{0.00000%{opacity:0}53.69532%{opacity:0}56.25943%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}@keyframes c6{0.00000%{opacity:0}31.82504%{opacity:0}36.34992%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}@keyframes c7{0.00000%{opacity:0}65.30920%{opacity:0}69.83409%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}@keyframes c8{0.00000%{opacity:0}19.60784%{opacity:0}24.13273%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}@keyframes c9{0.00000%{opacity:0}60.18100%{opacity:0}64.70588%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}@keyframes p10{0.00000%{stroke-dashoffset:1;opacity:1}41.77979%{stroke-dashoffset:1}53.24284%{stroke-dashoffset:0}92.45852%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c11{0.00000%{opacity:0}51.28205%{opacity:0}55.80694%{opacity:1}92.45852%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="520" fill="#eef5ff"/>
+<text x="289" y="70" font-family="Georgia,serif" font-size="39" font-weight="600" text-anchor="middle" fill="#2458b6">Writer</text>
+<path d="M289 109V423" fill="none" stroke="#b5c3d7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 11"/>
+<path d="M289 108V403" fill="none" stroke="#2458b6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="430" data-end="3730" style="animation-name:p0"/>
+<g class="cue" style="animation-name:c1">
+<path d="M289 108V403" fill="none" stroke="#2458b6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p0)" stroke-opacity="0"/>
+</g>
+<circle cx="289" cy="146" r="10" fill="#2458b6" stroke="none" stroke-width="3"/>
+<text x="324" y="158" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#2458b6">৳2,000</text>
+<circle cx="289" cy="264" r="10" fill="#2458b6" stroke="none" stroke-width="3"/>
+<g class="cue" style="animation-name:c2">
+<text x="324" y="276" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#2458b6">৳800</text>
+</g>
+<circle cx="289" cy="435" r="10" fill="#2458b6" stroke="none" stroke-width="3"/>
+<g class="cue" style="animation-name:c3">
+<text x="324" y="447" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#2458b6">৳2,000</text>
+</g>
+<text x="729" y="70" font-family="Georgia,serif" font-size="39" font-weight="600" text-anchor="middle" fill="#077363">Reader</text>
+<path d="M729 109V423" fill="none" stroke="#b5c3d7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 11"/>
+<path d="M729 108V403" fill="none" stroke="#077363" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="430" data-end="3730" style="animation-name:p4"/>
+<g class="cue" style="animation-name:c5">
+<path d="M729 108V403" fill="none" stroke="#077363" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p4)" stroke-opacity="0"/>
+</g>
+<circle cx="729" cy="146" r="10" fill="#077363" stroke="none" stroke-width="3"/>
+<text x="764" y="158" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#077363">৳2,000</text>
+<circle cx="729" cy="264" r="10" fill="#077363" stroke="none" stroke-width="3"/>
+<g class="cue" style="animation-name:c6">
+<text x="764" y="276" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#077363">৳2,000</text>
+</g>
+<circle cx="729" cy="435" r="10" fill="#077363" stroke="none" stroke-width="3"/>
+<g class="cue" style="animation-name:c7">
+<text x="764" y="447" font-family="Arial,sans-serif" font-size="35" font-weight="600" text-anchor="start" fill="#077363">৳2,000</text>
+</g>
+<text x="51" y="158" font-family="Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#172c47">Opening</text>
+<g class="cue" style="animation-name:c8">
+<text x="51" y="275" font-family="Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#172c47">After debit</text>
+</g>
+<g class="cue" style="animation-name:c9">
+<text x="51" y="446" font-family="Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#ad3524">Rollback</text>
+</g>
+<path d="M323 340H435" fill="none" stroke="#ad3524" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="2770" data-end="3530" style="animation-name:p10"/>
+<g class="cue" style="animation-name:c11">
+<text x="459" y="349" font-family="Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#ad3524">SQL error</text>
+</g>
+</svg>

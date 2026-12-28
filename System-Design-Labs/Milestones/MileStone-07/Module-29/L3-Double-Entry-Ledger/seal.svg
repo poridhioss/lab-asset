@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 463" role="img" aria-labelledby="heading explanation" data-period="6020" data-last="4020">
+<title id="heading">Seal</title><desc id="explanation">A header schedules a check. Entries arrive, the header closes and the database examines the complete journal before commit.</desc>
+<defs><marker id="p0" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#86c7ff" stroke-width="4"/></marker><marker id="p3" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#ffc267" stroke-width="4"/></marker><marker id="p6" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#65e3c1" stroke-width="4"/></marker></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:6020ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes p0{0.00000%{stroke-dashoffset:1;opacity:1}5.81395%{stroke-dashoffset:1}20.76412%{stroke-dashoffset:0}91.69435%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c1{0.00000%{opacity:0}17.94020%{opacity:0}20.76412%{opacity:1}91.69435%{opacity:1}100.00000%{opacity:0}}@keyframes c2{0.00000%{opacity:0}21.26246%{opacity:0}26.24585%{opacity:1}91.69435%{opacity:1}100.00000%{opacity:0}}@keyframes p3{0.00000%{stroke-dashoffset:1;opacity:1}26.07973%{stroke-dashoffset:1}41.02990%{stroke-dashoffset:0}91.69435%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c4{0.00000%{opacity:0}38.20598%{opacity:0}41.02990%{opacity:1}91.69435%{opacity:1}100.00000%{opacity:0}}@keyframes c5{0.00000%{opacity:0}41.52824%{opacity:0}46.51163%{opacity:1}91.69435%{opacity:1}100.00000%{opacity:0}}@keyframes p6{0.00000%{stroke-dashoffset:1;opacity:1}46.34551%{stroke-dashoffset:1}61.29568%{stroke-dashoffset:0}91.69435%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c7{0.00000%{opacity:0}58.47176%{opacity:0}61.29568%{opacity:1}91.69435%{opacity:1}100.00000%{opacity:0}}@keyframes c8{0.00000%{opacity:0}61.79402%{opacity:0}66.77741%{opacity:1}91.69435%{opacity:1}100.00000%{opacity:0}}@keyframes c9{0.00000%{opacity:0}57.47508%{opacity:0}62.45847%{opacity:1}91.69435%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="463" fill="#172032"/>
+<text x="54" y="63" font-family="Georgia,serif" font-size="35" font-weight="600" text-anchor="start" fill="#fff9ed">Commit check</text>
+<circle cx="113" cy="208" r="59" fill="none" stroke="#7088a4" stroke-width="3"/>
+<path d="M91 180h33l14 14v44H91ZM124 180v15h14M101 211h25M101 222h15" fill="none" stroke="#86c7ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="113" y="322" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="middle" fill="#86c7ff">Open</text>
+<path d="M181 208h102" fill="none" stroke="#86c7ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="350" data-end="1250" style="animation-name:p0"/>
+<g class="cue" style="animation-name:c1">
+<path d="M181 208h102" fill="none" stroke="#86c7ff" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p0)" stroke-opacity="0"/>
+</g>
+<circle cx="358" cy="208" r="59" fill="none" stroke="#7088a4" stroke-width="3"/>
+<g class="cue" style="animation-name:c2">
+<path d="M332 190H382M332 223H382" fill="none" stroke="#86c7ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="339" cy="190" r="7" fill="#86c7ff" stroke="none" stroke-width="3"/>
+<circle cx="377" cy="223" r="7" fill="#86c7ff" stroke="none" stroke-width="3"/>
+<text x="358" y="322" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="middle" fill="#86c7ff">Entries</text>
+</g>
+<path d="M426 208h102" fill="none" stroke="#ffc267" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="1570" data-end="2470" style="animation-name:p3"/>
+<g class="cue" style="animation-name:c4">
+<path d="M426 208h102" fill="none" stroke="#ffc267" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p3)" stroke-opacity="0"/>
+</g>
+<circle cx="603" cy="208" r="59" fill="none" stroke="#7088a4" stroke-width="3"/>
+<g class="cue" style="animation-name:c5">
+<rect x="579" y="202" width="48" height="35" rx="6" fill="#ffc267" stroke="none" stroke-width="2"/>
+<path d="M587 202v-10a16 16 0 0 1 32 0v10" fill="none" stroke="#ffc267" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="603" cy="218" r="5" fill="#172c47" stroke="none" stroke-width="3"/>
+<text x="603" y="322" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="middle" fill="#ffc267">Sealed</text>
+</g>
+<path d="M668 208h102" fill="none" stroke="#65e3c1" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="2790" data-end="3690" style="animation-name:p6"/>
+<g class="cue" style="animation-name:c7">
+<path d="M668 208h102" fill="none" stroke="#65e3c1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p6)" stroke-opacity="0"/>
+</g>
+<circle cx="845" cy="208" r="59" fill="none" stroke="#7088a4" stroke-width="3"/>
+<g class="cue" style="animation-name:c8">
+<path d="M820 209l17 16 33-40" fill="none" stroke="#65e3c1" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+<text x="845" y="322" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="middle" fill="#65e3c1">Commit</text>
+</g>
+<g class="cue" style="animation-name:c9">
+<text x="480" y="409" font-family="Arial,sans-serif" font-size="33" font-weight="600" text-anchor="middle" fill="#65e3c1">2 entries   ·   ৳0 difference</text>
+</g>
+</svg>

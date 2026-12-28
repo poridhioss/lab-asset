@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" role="img" aria-labelledby="heading explanation" data-period="5940" data-last="3940">
+<title id="heading">Clearing</title><desc id="explanation">A combined total reaches zero while two business references retain opposite differences.</desc>
+<defs></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:5940ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes p0{0.00000%{stroke-dashoffset:1;opacity:1}6.90236%{stroke-dashoffset:1}21.21212%{stroke-dashoffset:0}91.58249%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c1{0.00000%{opacity:0}21.38047%{opacity:0}26.43098%{opacity:1}91.58249%{opacity:1}100.00000%{opacity:0}}@keyframes p2{0.00000%{stroke-dashoffset:1;opacity:1}28.11448%{stroke-dashoffset:1}42.42424%{stroke-dashoffset:0}91.58249%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c3{0.00000%{opacity:0}42.59259%{opacity:0}47.64310%{opacity:1}91.58249%{opacity:1}100.00000%{opacity:0}}@keyframes c4{0.00000%{opacity:0}61.27946%{opacity:0}66.32997%{opacity:1}91.58249%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="460" fill="#f5f5f8"/>
+<text x="54" y="63" font-family="Georgia,serif" font-size="35" font-weight="600" text-anchor="start" fill="#172c47">Clearing balances</text>
+<path d="M480 128V299" fill="none" stroke="#8c98a8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="480" y="114" font-family="Arial,sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#172c47">0</text>
+<text x="435" y="176" font-family="Georgia,serif" font-size="31" font-weight="600" text-anchor="end" fill="#2458b6">Business A</text>
+<path d="M480 167H785" fill="none" stroke="#2458b6" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="410" data-end="1260" style="animation-name:p0"/>
+<g class="cue" style="animation-name:c1">
+<text x="805" y="176" font-family="Arial,sans-serif" font-size="29" font-weight="600" text-anchor="start" fill="#2458b6">+৳1,200</text>
+</g>
+<text x="525" y="274" font-family="Georgia,serif" font-size="31" font-weight="600" text-anchor="start" fill="#ad3524">Business B</text>
+<path d="M480 265H175" fill="none" stroke="#ad3524" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="1670" data-end="2520" style="animation-name:p2"/>
+<g class="cue" style="animation-name:c3">
+<text x="155" y="274" font-family="Arial,sans-serif" font-size="29" font-weight="600" text-anchor="end" fill="#ad3524">−৳1,200</text>
+</g>
+<path d="M140 330H820" fill="none" stroke="#bdc3d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g class="cue" style="animation-name:c4">
+<text x="480" y="404" font-family="Georgia,serif" font-size="42" font-weight="600" text-anchor="middle" fill="#172c47">Combined   ৳0</text>
+</g>
+</svg>

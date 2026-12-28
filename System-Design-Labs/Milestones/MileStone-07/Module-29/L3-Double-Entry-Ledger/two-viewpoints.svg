@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-labelledby="heading explanation" data-period="5320" data-last="3320">
+<title id="heading">Two Viewpoints</title><desc id="explanation">Mina sees a claim for ৳2,000. The provider sees its obligation to Mina for the same amount.</desc>
+<defs><marker id="p2" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#077363" stroke-width="4"/></marker></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:5320ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes c0{0.00000%{opacity:0}15.03759%{opacity:0}20.67669%{opacity:1}90.60150%{opacity:1}100.00000%{opacity:0}}@keyframes c1{0.00000%{opacity:0}56.76692%{opacity:0}62.40602%{opacity:1}90.60150%{opacity:1}100.00000%{opacity:0}}@keyframes p2{0.00000%{stroke-dashoffset:1;opacity:1}22.55639%{stroke-dashoffset:1}52.06767%{stroke-dashoffset:0}90.60150%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c3{0.00000%{opacity:0}48.87218%{opacity:0}52.06767%{opacity:1}90.60150%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="440" fill="#eef6f4"/>
+<text x="54" y="63" font-family="Georgia,serif" font-size="35" font-weight="600" text-anchor="start" fill="#172c47">One wallet</text>
+<circle cx="230" cy="233" r="134" fill="none" stroke="#2458b6" stroke-width="3"/>
+<text x="230" y="186" font-family="Arial,sans-serif" font-size="31" font-weight="600" text-anchor="middle" fill="#2458b6">Mina</text>
+<text x="230" y="247" font-family="Georgia,serif" font-size="44" font-weight="600" text-anchor="middle" fill="#172c47">৳2,000</text>
+<g class="cue" style="animation-name:c0">
+<text x="230" y="306" font-family="Arial,sans-serif" font-size="29" font-weight="600" text-anchor="middle" fill="#2458b6">Asset</text>
+</g>
+<circle cx="730" cy="233" r="134" fill="none" stroke="#077363" stroke-width="3"/>
+<text x="730" y="186" font-family="Arial,sans-serif" font-size="31" font-weight="600" text-anchor="middle" fill="#077363">Provider</text>
+<text x="730" y="247" font-family="Georgia,serif" font-size="44" font-weight="600" text-anchor="middle" fill="#172c47">৳2,000</text>
+<g class="cue" style="animation-name:c1">
+<text x="730" y="306" font-family="Arial,sans-serif" font-size="29" font-weight="600" text-anchor="middle" fill="#077363">Liability</text>
+</g>
+<path d="M389 226H571" fill="none" stroke="#b9c5d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M389 226H571" fill="none" stroke="#077363" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="1200" data-end="2770" style="animation-name:p2"/>
+<g class="cue" style="animation-name:c3">
+<path d="M389 226H571" fill="none" stroke="#077363" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p2)" stroke-opacity="0"/>
+</g>
+<text x="480" y="196" font-family="Arial,sans-serif" font-size="24" font-weight="600" text-anchor="middle" fill="#172c47">Same claim</text>
+</svg>

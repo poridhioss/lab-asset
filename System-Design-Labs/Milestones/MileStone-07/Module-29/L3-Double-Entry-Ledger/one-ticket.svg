@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 542" role="img" aria-labelledby="heading explanation" data-period="7860" data-last="5110">
+<title id="heading">One Ticket</title><desc id="explanation">One ticket gives rise to two payment references. Both journals balance while Mina’s remaining claim falls to ৳600.</desc>
+<defs><marker id="p2" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#ffc267" stroke-width="4"/></marker><marker id="p6" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="24" refX="17" refY="12" orient="auto"><path d="M2 3L19 12 2 21" fill="none" stroke="#ffc267" stroke-width="4"/></marker></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:7860ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes c0{0.00000%{opacity:0}18.32061%{opacity:0}22.13740%{opacity:1}93.63868%{opacity:1}100.00000%{opacity:0}}@keyframes c1{0.00000%{opacity:0}18.32061%{opacity:0}22.13740%{opacity:1}93.63868%{opacity:1}100.00000%{opacity:0}}@keyframes p2{0.00000%{stroke-dashoffset:1;opacity:1}4.70738%{stroke-dashoffset:1}17.17557%{stroke-dashoffset:0}93.63868%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c3{0.00000%{opacity:0}15.01272%{opacity:0}17.17557%{opacity:1}93.63868%{opacity:1}100.00000%{opacity:0}}@keyframes c4{0.00000%{opacity:0}38.54962%{opacity:0}42.36641%{opacity:1}93.63868%{opacity:1}100.00000%{opacity:0}}@keyframes c5{0.00000%{opacity:0}38.54962%{opacity:0}42.36641%{opacity:1}93.63868%{opacity:1}100.00000%{opacity:0}}@keyframes p6{0.00000%{stroke-dashoffset:1;opacity:1}24.93639%{stroke-dashoffset:1}37.40458%{stroke-dashoffset:0}93.63868%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c7{0.00000%{opacity:0}35.24173%{opacity:0}37.40458%{opacity:1}93.63868%{opacity:1}100.00000%{opacity:0}}@keyframes c8{0.00000%{opacity:0}61.19593%{opacity:0}65.01272%{opacity:1}93.63868%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="542" fill="#271f35"/>
+<rect x="58" y="72" width="305" height="375" rx="18" fill="#ffdfab" stroke="none" stroke-width="2"/>
+<circle cx="58" cy="315" r="19" fill="#271f35" stroke="none" stroke-width="3"/>
+<circle cx="363" cy="315" r="19" fill="#271f35" stroke="none" stroke-width="3"/>
+<path d="M81 315H340" fill="none" stroke="#a25736" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 8"/>
+<text x="210" y="139" font-family="Georgia,serif" font-size="39" font-weight="600" text-anchor="middle" fill="#172c47">One ticket</text>
+<rect x="143" y="171" width="134" height="94" rx="17" fill="#172c47" stroke="none" stroke-width="2"/>
+<rect x="154" y="185" width="112" height="43" rx="6" fill="#ffdfab" stroke="none" stroke-width="2"/>
+<circle cx="166" cy="247" r="8" fill="#ffdfab" stroke="none" stroke-width="3"/>
+<rect x="157" y="258" width="18" height="22" rx="5" fill="#172c47" stroke="none" stroke-width="2"/>
+<circle cx="253" cy="247" r="8" fill="#ffdfab" stroke="none" stroke-width="3"/>
+<rect x="244" y="258" width="18" height="22" rx="5" fill="#172c47" stroke="none" stroke-width="2"/>
+<text x="210" y="397" font-family="Arial,sans-serif" font-size="47" font-weight="600" text-anchor="middle" fill="#172c47">৳1,200</text>
+<text x="895" y="80" font-family="Arial,sans-serif" font-size="26" font-weight="600" text-anchor="end" fill="#ffc267">Balance</text>
+<text x="484" y="145" font-family="Arial,sans-serif" font-size="30" font-weight="600" text-anchor="start" fill="#fff9ed">Opening</text>
+<text x="897" y="145" font-family="Arial,sans-serif" font-size="37" font-weight="600" text-anchor="end" fill="#ffc267">৳3,000</text>
+<circle cx="439" cy="134" r="10" fill="#ffc267" stroke="none" stroke-width="3"/>
+<g class="cue" style="animation-name:c0">
+<text x="484" y="279" font-family="Arial,sans-serif" font-size="30" font-weight="600" text-anchor="start" fill="#fff9ed">P1   −৳1,200</text>
+</g>
+<g class="cue" style="animation-name:c1">
+<text x="897" y="279" font-family="Arial,sans-serif" font-size="37" font-weight="600" text-anchor="end" fill="#ffc267">৳1,800</text>
+</g>
+<circle cx="439" cy="268" r="10" fill="#ffc267" stroke="none" stroke-width="3"/>
+<path d="M439 152v91" fill="none" stroke="#ffc267" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="370" data-end="1350" style="animation-name:p2"/>
+<g class="cue" style="animation-name:c3">
+<path d="M439 152v91" fill="none" stroke="#ffc267" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p2)" stroke-opacity="0"/>
+</g>
+<g class="cue" style="animation-name:c4">
+<text x="484" y="413" font-family="Arial,sans-serif" font-size="30" font-weight="600" text-anchor="start" fill="#fff9ed">P2   −৳1,200</text>
+</g>
+<g class="cue" style="animation-name:c5">
+<text x="897" y="413" font-family="Arial,sans-serif" font-size="37" font-weight="600" text-anchor="end" fill="#ffc267">৳600</text>
+</g>
+<circle cx="439" cy="402" r="10" fill="#ffc267" stroke="none" stroke-width="3"/>
+<path d="M439 286v91" fill="none" stroke="#ffc267" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="1960" data-end="2940" style="animation-name:p6"/>
+<g class="cue" style="animation-name:c7">
+<path d="M439 286v91" fill="none" stroke="#ffc267" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#p6)" stroke-opacity="0"/>
+</g>
+<g class="cue" style="animation-name:c8">
+<text x="685" y="504" font-family="Georgia,serif" font-size="36" font-weight="600" text-anchor="middle" fill="#ff9379">Why two charges?</text>
+</g>
+</svg>

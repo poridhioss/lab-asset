@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 475" role="img" aria-labelledby="heading explanation" data-period="5900" data-last="3900">
+<title id="heading">Histories</title><desc id="explanation">The fare journal opens into Mina’s and the operator’s histories. Both entries lead back to one journal.</desc>
+<defs></defs>
+<style>@media(prefers-reduced-motion:no-preference){.draw,.cue,.act{animation-duration:5900ms;animation-timing-function:linear;animation-iteration-count:infinite}.draw{stroke-dasharray:1 1}@keyframes p0{0.00000%{stroke-dashoffset:1;opacity:1}7.45763%{stroke-dashoffset:1}34.91525%{stroke-dashoffset:0}91.52542%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c1{0.00000%{opacity:0}61.01695%{opacity:0}66.10169%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c2{0.00000%{opacity:0}36.44068%{opacity:0}41.52542%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c3{0.00000%{opacity:0}36.44068%{opacity:0}41.52542%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes p4{0.00000%{stroke-dashoffset:1;opacity:1}7.45763%{stroke-dashoffset:1}34.91525%{stroke-dashoffset:0}91.52542%{opacity:1}100.00000%{stroke-dashoffset:0;opacity:0}}@keyframes c5{0.00000%{opacity:0}61.01695%{opacity:0}66.10169%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c6{0.00000%{opacity:0}36.44068%{opacity:0}41.52542%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}@keyframes c7{0.00000%{opacity:0}36.44068%{opacity:0}41.52542%{opacity:1}91.52542%{opacity:1}100.00000%{opacity:0}}}</style>
+<rect width="960" height="475" fill="#102238"/>
+<text x="54" y="63" font-family="Georgia,serif" font-size="35" font-weight="600" text-anchor="start" fill="#fff9ed">One journal</text>
+<text x="188" y="251" font-family="Georgia,serif" font-size="38" font-weight="600" text-anchor="middle" fill="#ffc267">PAY-30000</text>
+<path d="M320 238H368Q405 238 405 208V165Q405 135 435 135H548" fill="none" stroke="#344b66" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M320 238H368Q405 238 405 208V165Q405 135 435 135H548" fill="none" stroke="#86c7ff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="440" data-end="2060" style="animation-name:p0"/>
+<circle cx="548" cy="135" r="12" fill="#102238" stroke="#86c7ff" stroke-width="5"/>
+<text x="590" y="115" font-family="Georgia,serif" font-size="34" font-weight="600" text-anchor="start" fill="#fff9ed">Mina</text>
+<g class="cue" style="animation-name:c1">
+<text x="902" y="115" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="end" fill="#86c7ff">৳800</text>
+</g>
+<path d="M590 135H904" fill="none" stroke="#55738b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g class="cue" style="animation-name:c2">
+<text x="590" y="185" font-family="Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#86c7ff">Debit</text>
+</g>
+<g class="cue" style="animation-name:c3">
+<text x="905" y="185" font-family="Arial,sans-serif" font-size="28" font-weight="600" text-anchor="end" fill="#fff9ed">৳1,200</text>
+</g>
+<path d="M320 238H368Q405 238 405 268V324Q405 354 435 354H548" fill="none" stroke="#344b66" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M320 238H368Q405 238 405 268V324Q405 354 435 354H548" fill="none" stroke="#65e3c1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" pathLength="1" class="draw" data-start="440" data-end="2060" style="animation-name:p4"/>
+<circle cx="548" cy="354" r="12" fill="#102238" stroke="#65e3c1" stroke-width="5"/>
+<text x="590" y="334" font-family="Georgia,serif" font-size="34" font-weight="600" text-anchor="start" fill="#fff9ed">Operator</text>
+<g class="cue" style="animation-name:c5">
+<text x="902" y="334" font-family="Arial,sans-serif" font-size="32" font-weight="600" text-anchor="end" fill="#65e3c1">৳6,200</text>
+</g>
+<path d="M590 354H904" fill="none" stroke="#55738b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<g class="cue" style="animation-name:c6">
+<text x="590" y="404" font-family="Arial,sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#65e3c1">Credit</text>
+</g>
+<g class="cue" style="animation-name:c7">
+<text x="905" y="404" font-family="Arial,sans-serif" font-size="28" font-weight="600" text-anchor="end" fill="#fff9ed">৳1,200</text>
+</g>
+<circle cx="320" cy="238" r="10" fill="#ffc267" stroke="none" stroke-width="3"/>
+</svg>
