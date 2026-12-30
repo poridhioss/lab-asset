@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 424" role="img" aria-labelledby="title desc"><title id="title">Crash recovery</title><desc id="desc">A crash after the provider commit leaves a receipt on one side and an unresolved attempt on the other. A new inquiry repairs the merchant view.</desc><defs><marker id="arrow65f0bb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#65f0bb"/></marker><marker id="arrow69e4ff" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#69e4ff"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,43%{stroke-dashoffset:18;opacity:0}44%{opacity:1}53%{opacity:1}54%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,1%{opacity:1}5%,52.0%{opacity:0.67}58.0%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="424" rx="0" fill="#16224b" stroke="none" stroke-width="2"/>
+<text class="halo" x="41" y="66" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#65f0bb">Provider</text>
+<text class="halo" x="41" y="258" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#69e4ff">Merchant</text>
+<path d="M53 129L746 129" fill="none" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M53 129L746 129" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<path d="M53 326L746 326" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M53 326L746 326" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<path d="M164 99v60a48 16 0 0 0 96 0v-60" fill="#16224b" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164 99a48 16 0 0 0 96 0" fill="none" stroke="#65f0bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164 119a48 16 0 0 0 96 0" fill="none" stroke="#65f0bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164 139a48 16 0 0 0 96 0" fill="none" stroke="#65f0bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164 99a48 16 0 0 1 96 0" fill="none" stroke="#65f0bb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="211" y="211" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#65f0bb">C801</text>
+<text class="halo" x="227" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#69e4ff">P17 saved</text>
+<path d="M368 185L335 250H370L341 314 422 230H383L415 185Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="378" y="369" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#ffda49">Crash</text>
+<path d="M479 313V155" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M479 313V155" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<path d="M613 150V307" fill="none" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M613 150V307" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<text class="halo" x="479" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#69e4ff">Inquiry</text>
+<text class="halo" x="637" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#65f0bb">Receipt</text>
+<g class="result" style="animation:beat4 16s ease-in-out infinite">
+<text class="halo" x="622" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#65f0bb">C801 stored</text>
+</g></svg>

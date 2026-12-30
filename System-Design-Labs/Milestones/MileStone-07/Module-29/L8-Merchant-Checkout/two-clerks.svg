@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 452" role="img" aria-labelledby="title desc"><title id="title">Who wins?</title><desc id="desc">Two clerks reach the same row. A rollback lets the waiting clerk commit the only decision.</desc><defs><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker><marker id="arrow693cbb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#693cbb"/></marker><marker id="arrow007558" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#007558"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,1%{opacity:1}5%,36%{opacity:0.67}42%,100%{opacity:1}}@keyframes beat5{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat6{0%,43%{stroke-dashoffset:18;opacity:0}44%{opacity:1}53%{opacity:1}54%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat7{0%,1%{opacity:1}5%,46%{opacity:0.67}52%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="452" rx="0" fill="#ffefd7" stroke="none" stroke-width="2"/>
+<path d="M91 159q0-47 43-45 41 0 43 45Z" fill="#ffda49" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="134" cy="92" r="30" fill="#ffb571" stroke="#10244c" stroke-width="3"/>
+<path d="M102 98q-9-40 30-42 39-1 34 41l-16-20q-22 16-48 16" fill="#10244c" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="123" cy="94" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="145" cy="94" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<path d="M127 108q6 4 14 0" fill="none" stroke="#10244c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M592 159q0-47 43-45 41 0 43 45Z" fill="#7fccec" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="635" cy="92" r="30" fill="#ffb571" stroke="#10244c" stroke-width="3"/>
+<path d="M603 98q-9-40 30-42 39-1 34 41l-16-20q-22 16-48 16" fill="#10244c" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="624" cy="94" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="646" cy="94" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<path d="M628 108q6 4 14 0" fill="none" stroke="#10244c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="134" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Writer A</text>
+<text class="halo" x="635" y="205" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Writer B</text>
+<path d="M340 89v60a48 16 0 0 0 96 0v-60" fill="#ffefd7" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M340 89a48 16 0 0 0 96 0" fill="none" stroke="#204adc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M340 109a48 16 0 0 0 96 0" fill="none" stroke="#204adc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M340 129a48 16 0 0 0 96 0" fill="none" stroke="#204adc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M340 89a48 16 0 0 1 96 0" fill="none" stroke="#204adc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M209 115L316 115" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M209 115L316 115" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<path d="M559 115L459 115" fill="none" stroke="#693cbb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow693cbb)"/>
+<path d="M559 115L459 115" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<path d="M36 237L764 237" fill="none" stroke="#c9b196" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="134" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#10244c">Commit</text>
+<path d="M231 294L287 294" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M231 294L287 294" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<text class="halo" x="390" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#693cbb">B inserts 0</text>
+<path d="M494 294L564 294" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M494 294L564 294" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat4 16s ease-in-out infinite">
+<text class="halo" x="666" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#007558">A wins</text>
+</g>
+<text class="halo" x="134" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#10244c">Rollback</text>
+<path d="M231 392L287 392" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M231 392L287 392" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat5 16s ease-in-out infinite"/>
+<text class="halo" x="390" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#693cbb">B inserts 1</text>
+<path d="M494 392L564 392" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M494 392L564 392" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat6 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat7 16s ease-in-out infinite">
+<text class="halo" x="666" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#007558">B wins</text>
+</g></svg>

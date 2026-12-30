@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 414" role="img" aria-labelledby="title desc"><title id="title">Count effects</title><desc id="desc">A repeated C801 changes the observation count. A second result naming C802 changes the charge count while the ticket count stays one.</desc><defs><marker id="arrow007558" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#007558"/></marker><marker id="arrowb82347" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#b82347"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,1%{opacity:1}5%,16%{opacity:0.67}22%,100%{opacity:1}}@keyframes beat2{0%,43%{stroke-dashoffset:18;opacity:0}44%{opacity:1}53%{opacity:1}54%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,1%{opacity:1}5%,46%{opacity:0.67}52%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="414" rx="0" fill="#f1faf5" stroke="none" stroke-width="2"/>
+<text class="halo" x="153" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Observations</text>
+<text class="halo" x="444" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Charges</text>
+<text class="halo" x="668" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Tickets</text>
+<text class="halo" x="92" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#10244c">C801</text>
+<text class="halo" x="211" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#007558">C801</text>
+<path d="M151 133L151 173" fill="none" stroke="#415477" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M288 153L362 153" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M288 153L362 153" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat1 16s ease-in-out infinite">
+<circle cx="444.0" cy="153" r="19" fill="#ffda49" stroke="#10244c" stroke-width="3"/>
+<text class="halo" x="444.0" y="161" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#10244c">৳</text>
+<text class="halo" x="444" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#007558">1</text>
+</g>
+<path d="M606 116h124v26a11 11 0 0 0 0 22v26h-124v-26a11 11 0 0 0 0-22Z" fill="#f1faf5" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M698 123L698 183" fill="none" stroke="#204adc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text class="halo" x="656" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#204adc">7A</text>
+<text class="halo" x="668" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#204adc">1</text>
+<text class="halo" x="92" y="324" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#10244c">C801</text>
+<text class="halo" x="211" y="324" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#b82347">C802</text>
+<path d="M151 293L151 333" fill="none" stroke="#415477" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M288 313L362 313" fill="none" stroke="#b82347" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowb82347)"/>
+<path d="M288 313L362 313" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat3 16s ease-in-out infinite">
+<circle cx="422.0" cy="313" r="19" fill="#ffda49" stroke="#10244c" stroke-width="3"/>
+<text class="halo" x="422.0" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#10244c">৳</text>
+<circle cx="466.0" cy="313" r="19" fill="#ffda49" stroke="#10244c" stroke-width="3"/>
+<text class="halo" x="466.0" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#10244c">৳</text>
+<text class="halo" x="444" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#b82347">2</text>
+</g>
+<path d="M606 276h124v26a11 11 0 0 0 0 22v26h-124v-26a11 11 0 0 0 0-22Z" fill="#f1faf5" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M698 283L698 343" fill="none" stroke="#204adc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text class="halo" x="656" y="323" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#204adc">7A</text>
+<text class="halo" x="668" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#204adc">1</text></svg>

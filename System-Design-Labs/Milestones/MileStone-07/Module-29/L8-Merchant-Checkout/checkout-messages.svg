@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 582" role="img" aria-labelledby="title desc"><title id="title">Lost return</title><desc id="desc">Creation returns a reference, submission can move funds, the browser can lose its return, and a server inquiry follows a separate path.</desc><defs><marker id="arrow69e4ff" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#69e4ff"/></marker><marker id="arrow65f0bb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#65f0bb"/></marker><marker id="arrowff8394" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#ff8394"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,43%{stroke-dashoffset:18;opacity:0}44%{opacity:1}53%{opacity:1}54%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat5{0%,53%{stroke-dashoffset:18;opacity:0}54%{opacity:1}63%{opacity:1}64%,100%{stroke-dashoffset:-100;opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="582" rx="0" fill="#0c2041" stroke="none" stroke-width="2"/>
+<text class="halo" x="105" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#ffffff">Browser</text>
+<path d="M105 86L105 554" fill="none" stroke="#607798" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8"/>
+<text class="halo" x="400" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#ffffff">Merchant</text>
+<path d="M400 86L400 554" fill="none" stroke="#607798" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8"/>
+<text class="halo" x="695" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#ffffff">Provider</text>
+<path d="M695 86L695 554" fill="none" stroke="#607798" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 8"/>
+<path d="M400 133L695 133" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M400 133L695 133" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<text class="halo" x="547" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#69e4ff">Open P17</text>
+<circle cx="400" cy="133" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M695 212L400 212" fill="none" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M695 212L400 212" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<text class="halo" x="547" y="197" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#65f0bb">G17</text>
+<circle cx="695" cy="212" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M105 291L695 291" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M105 291L695 291" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<text class="halo" x="400" y="276" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#69e4ff">Submit</text>
+<circle cx="105" cy="291" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M695 370L155 370" fill="none" stroke="#ff8394" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowff8394)"/>
+<path d="M695 370L155 370" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<text class="halo" x="425" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#ff8394">Return lost</text>
+<path d="M117 380L137 360" fill="none" stroke="#ff8394" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M117 360L137 380" fill="none" stroke="#ff8394" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="695" cy="370" r="6" fill="#ff8394" stroke="none" stroke-width="3"/>
+<path d="M400 449L695 449" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M400 449L695 449" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat4 16s ease-in-out infinite"/>
+<text class="halo" x="547" y="434" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#69e4ff">Check G17</text>
+<circle cx="400" cy="449" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M695 528L400 528" fill="none" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M695 528L400 528" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat5 16s ease-in-out infinite"/>
+<text class="halo" x="547" y="513" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#65f0bb">C801</text>
+<circle cx="695" cy="528" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/></svg>

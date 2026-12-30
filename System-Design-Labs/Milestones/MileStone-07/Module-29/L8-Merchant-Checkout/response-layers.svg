@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 432" role="img" aria-labelledby="title desc"><title id="title">Response layers</title><desc id="desc">The connection result sits outside the transaction list. A completed query returns a failed transaction.</desc><defs><marker id="arrow007558" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#007558"/></marker><marker id="arrowb82347" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#b82347"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,1%{opacity:1}5%,16%{opacity:0.67}22%,100%{opacity:1}}@keyframes beat2{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,1%{opacity:1}5%,46%{opacity:0.67}52%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="432" rx="0" fill="#ecf9fc" stroke="none" stroke-width="2"/>
+<rect x="44" y="42" width="454" height="344" rx="24" fill="#ffffff" stroke="#10244c" stroke-width="4"/>
+<circle cx="77" cy="70" r="6" fill="#b82347" stroke="none" stroke-width="3"/>
+<circle cx="100" cy="70" r="6" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="123" cy="70" r="6" fill="#007558" stroke="none" stroke-width="3"/>
+<path d="M44 96L498 96" fill="none" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="73" y="158" text-anchor="start" font-family="Menlo, monospace" font-weight="700" font-size="26" fill="#10244c">APIConnect</text>
+<text class="halo" x="414" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#007558">DONE</text>
+<rect x="81" y="210" width="385" height="132" rx="12" fill="#fff1ed" stroke="#b82347" stroke-width="3"/>
+<text class="halo" x="108" y="252" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#b82347">Transaction 1</text>
+<text class="halo" x="108" y="308" text-anchor="start" font-family="Menlo, monospace" font-weight="700" font-size="25" fill="#10244c">status</text>
+<text class="halo" x="381" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#b82347">FAILED</text>
+<path d="M505 150L566 150" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M505 150L566 150" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<text class="halo" x="671" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#10244c">Query</text>
+<g class="result" style="animation:beat1 16s ease-in-out infinite">
+<text class="halo" x="671" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#007558">Succeeded</text>
+</g>
+<path d="M505 298L566 298" fill="none" stroke="#b82347" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowb82347)"/>
+<path d="M505 298L566 298" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<text class="halo" x="671" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#10244c">Payment</text>
+<g class="result" style="animation:beat3 16s ease-in-out infinite">
+<text class="halo" x="671" y="329" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#b82347">Failed</text>
+</g></svg>

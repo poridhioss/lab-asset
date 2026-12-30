@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 465" role="img" aria-labelledby="title desc"><title id="title">Lookup routes</title><desc id="desc">Two lookup routes begin with a saved merchant reference. One needs a returned provider identifier and one accepts the merchant transaction identifier.</desc><defs><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker><marker id="arrow693cbb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#693cbb"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="465" rx="0" fill="#f7f8f0" stroke="none" stroke-width="2"/>
+<text class="halo" x="43" y="63" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#204adc">shurjoPay</text>
+<text class="halo" x="43" y="429" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#693cbb">SSLCOMMERZ</text>
+<path d="M82 197H189Q216 197 237 176L268 145Q287 126 314 126H704" fill="none" stroke="#204adc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M82 197H189Q216 197 237 176L268 145Q287 126 314 126H704" fill="none" stroke="#ffda49" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<path d="M82 197V286Q82 325 119 325H704" fill="none" stroke="#693cbb" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow693cbb)"/>
+<path d="M82 197V286Q82 325 119 325H704" fill="none" stroke="#ffda49" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<circle cx="82" cy="197" r="15" fill="#ffffff" stroke="#204adc" stroke-width="6"/>
+<text class="halo" x="82" y="157" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#204adc">Saved ID</text>
+<circle cx="397" cy="126" r="15" fill="#ffffff" stroke="#204adc" stroke-width="6"/>
+<text class="halo" x="397" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#204adc">sp_order_id</text>
+<circle cx="605" cy="126" r="15" fill="#ffffff" stroke="#204adc" stroke-width="6"/>
+<text class="halo" x="605" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#204adc">Verify</text>
+<circle cx="312" cy="325" r="15" fill="#ffffff" stroke="#693cbb" stroke-width="6"/>
+<text class="halo" x="312" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#693cbb">tran_id</text>
+<circle cx="605" cy="325" r="15" fill="#ffffff" stroke="#693cbb" stroke-width="6"/>
+<text class="halo" x="605" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#693cbb">Query</text>
+<path d="M397 151V237H467" fill="none" stroke="#b82347" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<path d="M472 247L492 227" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M472 227L492 247" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="551" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#b82347">ID lost</text>
+<text class="halo" x="617" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#b82347">Route unknown</text>
+<text class="halo" x="286" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#204adc">Creation reply</text></svg>

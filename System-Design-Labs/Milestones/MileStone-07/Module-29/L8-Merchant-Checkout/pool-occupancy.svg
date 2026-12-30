@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 491" role="img" aria-labelledby="title desc"><title id="title">Pool occupancy</title><desc id="desc">A two-slot pool processes six waits in three waves. An external delay outside the pool lets all six waits overlap.</desc><defs><marker id="arrow007558" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#007558"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat5{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat6{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat7{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat8{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat9{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat10{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat11{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="491" rx="0" fill="#f3f8ff" stroke="none" stroke-width="2"/>
+<text class="halo" x="35" y="55" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">Two slots</text>
+<text class="halo" x="763" y="55" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#204adc">Model · 30 ms wait</text>
+<path d="M182 106L182 413" fill="none" stroke="#b2c4dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text class="halo" x="182" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#10244c">0 ms</text>
+<path d="M368 106L368 413" fill="none" stroke="#b2c4dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text class="halo" x="368" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#10244c">30 ms</text>
+<path d="M554 106L554 413" fill="none" stroke="#b2c4dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text class="halo" x="554" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#10244c">60 ms</text>
+<path d="M740 106L740 413" fill="none" stroke="#b2c4dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<text class="halo" x="740" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#10244c">90 ms</text>
+<text class="halo" x="90" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Inside</text>
+<rect x="182" y="124" width="181" height="44" rx="5" fill="#204adc" stroke="none" stroke-width="2"/>
+<text class="halo" x="272" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#ffffff">R1</text>
+<path d="M186 164h173" fill="none" stroke="#69e4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M186 164h173" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<rect x="368" y="124" width="181" height="44" rx="5" fill="#204adc" stroke="none" stroke-width="2"/>
+<text class="halo" x="458" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#ffffff">R3</text>
+<path d="M372 164h173" fill="none" stroke="#69e4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M372 164h173" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<rect x="554" y="124" width="181" height="44" rx="5" fill="#204adc" stroke="none" stroke-width="2"/>
+<text class="halo" x="644" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#ffffff">R5</text>
+<path d="M558 164h173" fill="none" stroke="#69e4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M558 164h173" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<rect x="182" y="180" width="181" height="44" rx="5" fill="#204adc" stroke="none" stroke-width="2"/>
+<text class="halo" x="272" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#ffffff">R2</text>
+<path d="M186 220h173" fill="none" stroke="#69e4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M186 220h173" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<rect x="368" y="180" width="181" height="44" rx="5" fill="#204adc" stroke="none" stroke-width="2"/>
+<text class="halo" x="458" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#ffffff">R4</text>
+<path d="M372 220h173" fill="none" stroke="#69e4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M372 220h173" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat4 16s ease-in-out infinite"/>
+<rect x="554" y="180" width="181" height="44" rx="5" fill="#204adc" stroke="none" stroke-width="2"/>
+<text class="halo" x="644" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#ffffff">R6</text>
+<path d="M558 220h173" fill="none" stroke="#69e4ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M558 220h173" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat5 16s ease-in-out infinite"/>
+<text class="halo" x="90" y="356" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Outside</text>
+<rect x="182" y="296" width="10" height="14" rx="2" fill="#204adc" stroke="none" stroke-width="2"/>
+<path d="M194 303L380 303" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M194 303L380 303" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat6 16s ease-in-out infinite"/>
+<rect x="182" y="315" width="10" height="14" rx="2" fill="#204adc" stroke="none" stroke-width="2"/>
+<path d="M194 322L380 322" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M194 322L380 322" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat7 16s ease-in-out infinite"/>
+<rect x="195" y="334" width="10" height="14" rx="2" fill="#204adc" stroke="none" stroke-width="2"/>
+<path d="M207 341L393 341" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M207 341L393 341" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat8 16s ease-in-out infinite"/>
+<rect x="195" y="353" width="10" height="14" rx="2" fill="#204adc" stroke="none" stroke-width="2"/>
+<path d="M207 360L393 360" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M207 360L393 360" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat9 16s ease-in-out infinite"/>
+<rect x="208" y="372" width="10" height="14" rx="2" fill="#204adc" stroke="none" stroke-width="2"/>
+<path d="M220 379L406 379" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M220 379L406 379" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat10 16s ease-in-out infinite"/>
+<rect x="208" y="391" width="10" height="14" rx="2" fill="#204adc" stroke="none" stroke-width="2"/>
+<path d="M220 398L406 398" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M220 398L406 398" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat11 16s ease-in-out infinite"/>
+<text class="halo" x="642" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#007558">6 waits</text>
+<text class="halo" x="642" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#007558">overlap</text>
+<text class="halo" x="460" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#204adc">Client held</text></svg>

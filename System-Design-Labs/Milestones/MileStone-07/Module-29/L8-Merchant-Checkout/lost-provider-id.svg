@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="title desc"><title id="title">Lost reference</title><desc id="desc">Two identical missing replies produce a recovered session or an unresolved attempt depending on lookup support.</desc><defs><marker id="arrow65f0bb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#65f0bb"/></marker><marker id="arrowff8394" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#ff8394"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,1%{opacity:1}5%,16%{opacity:0.67}22%,100%{opacity:1}}@keyframes beat2{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,1%{opacity:1}5%,36%{opacity:0.67}42%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="440" rx="0" fill="#0c2041" stroke="none" stroke-width="2"/>
+<text class="halo" x="400" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="33" fill="#ffffff">Creation reply lost</text>
+<path d="M330 99h140v70H330ZM331 100l69 42 69-42" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M456 179L482 153" fill="none" stroke="#ff8394" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M456 153L482 179" fill="none" stroke="#ff8394" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="248" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#ff8394">G17</text>
+<path d="M400 186V212H197V260" fill="none" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M400 186V212H197V260" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<text class="halo" x="197" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#65f0bb">P17 accepted</text>
+<g class="result" style="animation:beat1 16s ease-in-out infinite">
+<text class="halo" x="197" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#ffffff">G17 · Created</text>
+</g>
+<path d="M400 186V212H602V260" fill="none" stroke="#ff8394" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowff8394)"/>
+<path d="M400 186V212H602V260" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<text class="halo" x="602" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#ff8394">G17 required</text>
+<g class="result" style="animation:beat3 16s ease-in-out infinite">
+<text class="halo" x="602" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#ffffff">Unknown</text>
+</g></svg>

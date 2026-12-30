@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc"><title id="title">One timeout</title><desc id="desc">Identical timeout screens lead to three choices after inquiry. Capture permits a release check, rejection permits retry checks and uncertainty keeps the order pending.</desc><defs><marker id="arrow65f0bb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#65f0bb"/></marker><marker id="arrowff8394" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#ff8394"/></marker><marker id="arrow69e4ff" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#69e4ff"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3.0%{stroke-dashoffset:18;opacity:0}4.0%{opacity:1}13.0%{opacity:1}14.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,13.0%{stroke-dashoffset:18;opacity:0}14.0%{opacity:1}23.0%{opacity:1}24.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,1%{opacity:1}5%,16.0%{opacity:0.67}22.0%,100%{opacity:1}}@keyframes beat3{0%,20.0%{stroke-dashoffset:18;opacity:0}21.0%{opacity:1}30.0%{opacity:1}31.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,30.0%{stroke-dashoffset:18;opacity:0}31.0%{opacity:1}40.0%{opacity:1}41.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat5{0%,1%{opacity:1}5%,33.0%{opacity:0.67}39.0%,100%{opacity:1}}@keyframes beat6{0%,37.0%{stroke-dashoffset:18;opacity:0}38.0%{opacity:1}47.0%{opacity:1}48.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat7{0%,47.0%{stroke-dashoffset:18;opacity:0}48.0%{opacity:1}57.0%{opacity:1}58.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat8{0%,1%{opacity:1}5%,50.0%{opacity:0.67}56.0%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="450" rx="0" fill="#141a3e" stroke="none" stroke-width="2"/>
+<circle cx="90" cy="220" r="21" fill="#141a3e" stroke="#ffda49" stroke-width="4"/>
+<path d="M90 208v13l10 5" fill="none" stroke="#ffda49" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="90" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#ffda49">Timeout</text>
+<path d="M130 220H170Q197 220 197 87H257" fill="none" stroke="#65f0bb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M130 220H170Q197 220 197 87H257" fill="none" stroke="#ffda49" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<circle cx="279" cy="87" r="12" fill="#0c2041" stroke="#65f0bb" stroke-width="5"/>
+<text class="halo" x="394" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#65f0bb">Captured</text>
+<path d="M502 87L554 87" fill="none" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M502 87L554 87" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat2 16s ease-in-out infinite">
+<text class="halo" x="667" y="97" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#ffffff">Check release</text>
+</g>
+<path d="M130 220H170Q197 220 197 220H257" fill="none" stroke="#ff8394" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowff8394)"/>
+<path d="M130 220H170Q197 220 197 220H257" fill="none" stroke="#ffda49" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<circle cx="279" cy="220" r="12" fill="#0c2041" stroke="#ff8394" stroke-width="5"/>
+<text class="halo" x="394" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#ff8394">Failed</text>
+<path d="M502 220L554 220" fill="none" stroke="#ff8394" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowff8394)"/>
+<path d="M502 220L554 220" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat4 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat5 16s ease-in-out infinite">
+<text class="halo" x="667" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#ffffff">Check retry</text>
+</g>
+<path d="M130 220H170Q197 220 197 353H257" fill="none" stroke="#69e4ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M130 220H170Q197 220 197 353H257" fill="none" stroke="#ffda49" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat6 16s ease-in-out infinite"/>
+<circle cx="279" cy="353" r="12" fill="#0c2041" stroke="#69e4ff" stroke-width="5"/>
+<text class="halo" x="394" y="363" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#69e4ff">Unknown</text>
+<path d="M502 353L554 353" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M502 353L554 353" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat7 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat8 16s ease-in-out infinite">
+<text class="halo" x="667" y="363" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#ffffff">Keep pending</text>
+</g></svg>

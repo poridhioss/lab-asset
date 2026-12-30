@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530" role="img" aria-labelledby="title desc"><title id="title">Seat 7A</title><desc id="desc">Mina loses the checkout screen for seat 7A. The merchant still has an order.</desc><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#63cafa"/><stop offset="1" stop-color="#fff6c7"/></linearGradient><pattern id="weave" width="18" height="16" patternUnits="userSpaceOnUse"><path d="M0 3l9 5 9-5M0 11l9 5 9-5" stroke="#5189ff" stroke-width="2" fill="none"/></pattern><clipPath id="glass"><rect x="24" y="108" width="400" height="378" rx="56"/></clipPath><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker><marker id="arrowb82347" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#b82347"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,10%{transform:translateX(-16px)}68%,93%{transform:translateX(20px)}100%{transform:translateX(-16px)}}@keyframes beat1{0%,1%,21%,100%{opacity:0}6%,17%{opacity:1}}@keyframes beat2{0%,1%{opacity:1}5%,26%{opacity:0}32%,100%{opacity:1}}@keyframes beat3{0%,12%,100%{transform:translate(-9px,8px)}15%,18%{transform:translate(3px,-5px)}25%,92%{transform:translate(-9px,8px)}}@keyframes beat4{0%,17.0%{stroke-dashoffset:18;opacity:0}18.0%{opacity:1}27.0%{opacity:1}28.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat5{0%,30.0%{stroke-dashoffset:18;opacity:0}31.0%{opacity:1}40.0%{opacity:1}41.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat6{0%,1%{opacity:1}5%,38.0%{opacity:0}44.0%,100%{opacity:1}}@keyframes beat7{0%,1%{opacity:1}5%,33.0%{opacity:0}39.0%,100%{opacity:1}}@keyframes beat8{0%,1%{opacity:1}5%,40.0%{opacity:0}46.0%,100%{opacity:1}}@keyframes beat9{0%,1%{opacity:1}5%,50.0%{opacity:0}56.0%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="530" rx="0" fill="#edf6ff" stroke="none" stroke-width="2"/>
+<g clip-path="url(#glass)">
+<rect x="24" y="108" width="400" height="378" rx="0" fill="url(#sky)" stroke="none" stroke-width="2"/>
+<circle cx="352" cy="200" r="33" fill="#fff191" stroke="none" stroke-width="3"/>
+<path d="M30 276Q110 203 175 259Q264 227 310 259Q390 234 437 257V299H30Z" fill="#238a80" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="20" y="272" width="410" height="155" rx="0" fill="#41c6d3" stroke="none" stroke-width="2"/>
+<g class="" style="animation:beat0 16s ease-in-out infinite">
+<path d="M264 308h128l-23 17h-83Z" fill="#10244c" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M282 308v-24h14v-18h60v18h18v24Z" fill="#ffffff" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="286" y="291" width="10" height="10" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="300" y="291" width="10" height="10" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="314" y="291" width="10" height="10" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="328" y="291" width="10" height="10" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="342" y="291" width="10" height="10" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="356" y="291" width="10" height="10" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="300" y="271" width="10" height="8" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="314" y="271" width="10" height="8" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="328" y="271" width="10" height="8" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="342" y="271" width="10" height="8" rx="0" fill="#10244c" stroke="none" stroke-width="2"/>
+<path d="M276 284h103M290 265h71" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M325 265L325 232" fill="none" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="325" y="233" width="30" height="19" rx="0" fill="#007558" stroke="none" stroke-width="2"/>
+<circle cx="340" cy="242" r="6" fill="#ff374a" stroke="none" stroke-width="3"/>
+<path d="M252 325h46m23 7h72m-126 8h29" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<rect x="20" y="403" width="410" height="90" rx="0" fill="#fca954" stroke="none" stroke-width="2"/>
+<path d="M25 480V213Q25 170 62 172L118 187Q144 191 145 238L187 500Z" fill="#204adc" stroke="#10244c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M25 480V213Q25 170 62 172L118 187Q144 191 145 238L187 500Z" fill="url(#weave)" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="44" y="200" width="78" height="46" rx="9" fill="#ffda49" stroke="none" stroke-width="2"/>
+<text class="halo" x="83" y="234" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#10244c">7A</text>
+<path d="M70 489Q69 422 138 368L204 344 285 492" fill="#ffd448" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M133 276Q178 200 223 276L228 304 243 324 230 330Q225 368 199 367L185 392 118 368Z" fill="#ef955b" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M134 299Q114 217 194 229Q231 236 229 283L185 267Q188 298 158 311Z" fill="#291938" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M201 297q8 8 16 4M215 340l11-1" fill="none" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M49 490Q76 425 94 300Q100 183 196 220Q224 230 231 272Q154 205 139 305Q124 382 235 398L198 484 109 446 95 500Z" fill="#de234b" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M211 417Q85 372 137 263M70 455L170 489" fill="none" stroke="#ff925b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105 366l6 6-6 6-6-6Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M105 397l6 6-6 6-6-6Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M89 417l6 6-6 6-6-6Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M131 414l6 6-6 6-6-6Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M117 432l6 6-6 6-6-6Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150 440l6 6-6 6-6-6Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M184 449l6 6-6 6-6-6Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M136 237l6 6-6 6-6-6Z" fill="#ffda49" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M210 484L272 429 308 445 288 493Z" fill="#ffbd28" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M265 447L277 392 337 404 300 465Z" fill="#d77548" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="rotate(14 311 393)">
+<rect x="279" y="349" width="64" height="100" rx="11" fill="#10244c" stroke="none" stroke-width="2"/>
+<rect x="285" y="355" width="52" height="85" rx="6" fill="#e0f5ff" stroke="none" stroke-width="2"/>
+<text class="halo" x="311" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#10244c">৳500</text>
+<g class="early" style="animation:beat1 16s ease-in-out infinite">
+<path d="M295 411h32m-27 9h21" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g class="result" style="animation:beat2 16s ease-in-out infinite">
+<path d="M303 425L321 407" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M303 407L321 425" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+<g class="" style="animation:beat3 16s ease-in-out infinite">
+<path d="M273 451q-10-32 12-45l12-4q12 0 6 11l-10 11 37-5q13 0 9 13l-13 21-33 9Z" fill="#ffa769" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M315 432l22-4m-27 15 22-4" fill="none" stroke="#be5437" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+<rect x="24" y="108" width="400" height="378" rx="56" fill="none" stroke="#10244c" stroke-width="10"/>
+<text class="halo" x="37" y="68" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="33" fill="#10244c">ঢাকা  →  বরিশাল</text>
+<text class="halo" x="762" y="66" text-anchor="end" font-family="Arial, sans-serif" font-weight="800" font-size="25" fill="#204adc">Borishailla Monu Travells</text>
+<path d="M357 379Q459 357 515 264" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M357 379Q459 357 515 264" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat4 16s ease-in-out infinite"/>
+<path d="M540 289Q519 358 466 391" fill="none" stroke="#b82347" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowb82347)"/>
+<path d="M540 289Q519 358 466 391" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat5 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat6 16s ease-in-out infinite">
+<path d="M443 413L467 389" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M443 389L467 413" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g class="result" style="animation:beat7 16s ease-in-out infinite">
+<path d="M134 89H380Q398 89 398 108V166Q398 186 380 186H238L211 210 215 186H134Q115 186 115 167V108Q115 89 134 89" fill="#ffffff" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="256" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">টাকা কি কেটেছে?</text>
+<text class="halo" x="256" y="166" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#10244c">“Was I charged?”</text>
+</g>
+<text class="halo" x="627" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="39" fill="#10244c">Order M42</text>
+<text class="halo" x="628" y="256" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#204adc">৳500  ·  7A</text>
+<g class="result" style="animation:beat8 16s ease-in-out infinite">
+<text class="halo" x="630" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="36" fill="#b82347">Pending</text>
+<text class="halo" x="631" y="355" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#10244c">No ticket</text>
+</g>
+<g class="result" style="animation:beat9 16s ease-in-out infinite">
+<path d="M532 410L544 383 565 410H751Q774 410 774 431V477Q774 499 752 499H521Q498 499 498 477V431Q498 410 520 410Z" fill="#204adc" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="635" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#ffffff">আগে যাচাই করি।</text>
+<text class="halo" x="635" y="478" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#ffffff">“Let’s verify first.”</text>
+</g></svg>

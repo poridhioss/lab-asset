@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 496" role="img" aria-labelledby="title desc"><title id="title">Shared inquiries</title><desc id="desc">An experiment holds twenty inquiries fixed and varies distinct attempts, sharing and worker count.</desc><defs></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3.0%{stroke-dashoffset:18;opacity:0}4.0%{opacity:1}13.0%{opacity:1}14.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,1%{opacity:1}5%,12.0%{opacity:0.67}18.0%,100%{opacity:1}}@keyframes beat2{0%,17.0%{stroke-dashoffset:18;opacity:0}18.0%{opacity:1}27.0%{opacity:1}28.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,1%{opacity:1}5%,26.0%{opacity:0.67}32.0%,100%{opacity:1}}@keyframes beat4{0%,31.0%{stroke-dashoffset:18;opacity:0}32.0%{opacity:1}41.0%{opacity:1}42.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat5{0%,1%{opacity:1}5%,40.0%{opacity:0.67}46.0%,100%{opacity:1}}@keyframes beat6{0%,44.99999999999999%{stroke-dashoffset:18;opacity:0}45.99999999999999%{opacity:1}54.99999999999999%{opacity:1}55.99999999999999%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat7{0%,1%{opacity:1}5%,53.999999999999986%{opacity:0.67}59.999999999999986%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="496" rx="0" fill="#fff6e3" stroke="none" stroke-width="2"/>
+<text class="halo" x="40" y="54" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#10244c">20 inquiries</text>
+<text class="halo" x="760" y="54" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#204adc">Calls per wave</text>
+<text class="halo" x="97" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#10244c">Keys</text>
+<text class="halo" x="230" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#10244c">Workers</text>
+<text class="halo" x="364" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#10244c">Share</text>
+<path d="M36 143L763 143" fill="none" stroke="#d9c9a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="97" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">1</text>
+<text class="halo" x="230" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">1</text>
+<text class="halo" x="364" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">Off</text>
+<rect x="445" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="457" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="469" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="481" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="493" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="505" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="517" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="529" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="541" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="553" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="565" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="577" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="589" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="601" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="613" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="625" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="637" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="649" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="661" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="673" y="163" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<path d="M445 200h240" fill="none" stroke="#204adc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M445 200h240" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat1 16s ease-in-out infinite">
+<text class="halo" x="740" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#204adc">20</text>
+</g>
+<path d="M36 222L763 222" fill="none" stroke="#d9c9a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="97" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">1</text>
+<text class="halo" x="230" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">1</text>
+<text class="halo" x="364" y="267" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">On</text>
+<rect x="445" y="242" width="9" height="29" rx="3" fill="#007558" stroke="none" stroke-width="2"/>
+<path d="M445 279h12" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M445 279h12" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat3 16s ease-in-out infinite">
+<text class="halo" x="740" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#007558">1</text>
+</g>
+<path d="M36 301L763 301" fill="none" stroke="#d9c9a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="97" y="346" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">1</text>
+<text class="halo" x="230" y="346" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">2</text>
+<text class="halo" x="364" y="346" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">On</text>
+<rect x="445" y="321" width="9" height="29" rx="3" fill="#007558" stroke="none" stroke-width="2"/>
+<rect x="457" y="321" width="9" height="29" rx="3" fill="#007558" stroke="none" stroke-width="2"/>
+<path d="M445 358h24" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M445 358h24" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat4 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat5 16s ease-in-out infinite">
+<text class="halo" x="740" y="347" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#007558">2</text>
+</g>
+<path d="M36 380L763 380" fill="none" stroke="#d9c9a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="97" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">20</text>
+<text class="halo" x="230" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">2</text>
+<text class="halo" x="364" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">On</text>
+<rect x="445" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="457" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="469" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="481" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="493" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="505" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="517" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="529" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="541" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="553" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="565" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="577" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="589" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="601" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="613" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="625" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="637" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="649" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="661" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<rect x="673" y="400" width="9" height="29" rx="3" fill="#204adc" stroke="none" stroke-width="2"/>
+<path d="M445 437h240" fill="none" stroke="#204adc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M445 437h240" fill="none" stroke="#ffda49" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat6 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat7 16s ease-in-out infinite">
+<text class="halo" x="740" y="426" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#204adc">20</text>
+</g></svg>

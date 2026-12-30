@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 434" role="img" aria-labelledby="title desc"><title id="title">Late answers</title><desc id="desc">An earlier processing result arrives last. The history keeps both observations and the attempt retains captured.</desc><defs><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker><marker id="arrow007558" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#007558"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}39%{opacity:1}40%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,14.0%{stroke-dashoffset:18;opacity:0}15.0%{opacity:1}24.0%{opacity:1}25.0%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,1%{opacity:1}5%,42.0%{opacity:0.67}48.0%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="434" rx="0" fill="#eff8ff" stroke="none" stroke-width="2"/>
+<text class="halo" x="54" y="61" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">Read order</text>
+<text class="halo" x="747" y="61" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#10244c">Arrival order</text>
+<path d="M242 119C396 119 391 294 556 294" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M242 119C396 119 391 294 556 294" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<path d="M242 294C399 294 410 119 556 119" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M242 294C399 294 410 119 556 119" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<text class="halo" x="127" y="129" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#204adc">Processing</text>
+<text class="halo" x="127" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#007558">Captured</text>
+<text class="halo" x="665" y="129" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#007558">Captured</text>
+<text class="halo" x="665" y="304" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#204adc">Processing</text>
+<text class="halo" x="128" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#204adc">A · First</text>
+<text class="halo" x="128" y="253" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#007558">B · Later</text>
+<text class="halo" x="666" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#007558">B · First</text>
+<text class="halo" x="666" y="253" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#204adc">A · Late</text>
+<g class="result" style="animation:beat2 16s ease-in-out infinite">
+<rect x="164" y="348" width="472" height="62" rx="31" fill="#10244c" stroke="none" stroke-width="2"/>
+<text class="halo" x="400" y="389" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#ffffff">Stored  ·  C801 captured</text>
+</g></svg>

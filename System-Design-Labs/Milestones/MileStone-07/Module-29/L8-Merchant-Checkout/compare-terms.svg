@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 418" role="img" aria-labelledby="title desc"><title id="title">Match both</title><desc id="desc">A matching fare fails to compensate for M43 instead of M42. A second comparison exposes a one poisha difference.</desc><defs><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,1%{opacity:1}5%,16%{opacity:0.67}22%,100%{opacity:1}}@keyframes beat2{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,1%{opacity:1}5%,46%{opacity:0.67}52%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="418" rx="0" fill="#fff9ea" stroke="none" stroke-width="2"/>
+<text class="halo" x="168" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#10244c">Expected</text>
+<text class="halo" x="437" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#10244c">Received</text>
+<text class="halo" x="684" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#10244c">Decision</text>
+<path d="M38 92L762 92" fill="none" stroke="#c7b885" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="62" y="138" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#693cbb">Order</text>
+<text class="halo" x="164" y="192" text-anchor="middle" font-family="Menlo, monospace" font-weight="700" font-size="41" fill="#10244c">M42</text>
+<path d="M265 179L339 179" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M265 179L339 179" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<text class="halo" x="436" y="192" text-anchor="middle" font-family="Menlo, monospace" font-weight="700" font-size="41" fill="#b82347">M43</text>
+<g class="result" style="animation:beat1 16s ease-in-out infinite">
+<path d="M450 208L475 208" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M564 192L588 168" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M564 168L588 192" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="683" y="189" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#b82347">Review</text>
+</g>
+<path d="M38 256L762 256" fill="none" stroke="#c7b885" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="62" y="302" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#693cbb">Poisha</text>
+<text class="halo" x="164" y="356" text-anchor="middle" font-family="Menlo, monospace" font-weight="700" font-size="41" fill="#10244c">50000</text>
+<path d="M265 343L339 343" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M265 343L339 343" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<text class="halo" x="436" y="356" text-anchor="middle" font-family="Menlo, monospace" font-weight="700" font-size="41" fill="#b82347">49999</text>
+<g class="result" style="animation:beat3 16s ease-in-out infinite">
+<path d="M475 372L500 372" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M564 356L588 332" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M564 332L588 356" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="683" y="353" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#b82347">Review</text>
+</g></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 475" role="img" aria-labelledby="title desc"><title id="title">Disconnect timing</title><desc id="desc">A movable disconnect marker crosses the outgoing request and the provider commit. The message continues after the browser disappears.</desc><defs><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker><marker id="arrow007558" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#007558"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,1%{opacity:1}5%,42.0%{opacity:0.67}48.0%,100%{opacity:1}}@keyframes beat3{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat5{0%,1%{opacity:1}5%,26%{opacity:0.67}32%,100%{opacity:1}}@keyframes beat6{0%,12%,100%{transform:translate(0,0);opacity:1}15%{transform:translate(0,0);opacity:0}17%{transform:translate(158px,114px);opacity:0}20%,37%{transform:translate(158px,114px);opacity:1}40%{transform:translate(158px,114px);opacity:0}43%{transform:translate(539px,228px);opacity:0}47%,92%{transform:translate(539px,228px);opacity:1}95%{transform:translate(539px,228px);opacity:0}97%{transform:translate(0,0);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="475" rx="0" fill="#fff1f0" stroke="none" stroke-width="2"/>
+<text class="halo" x="259" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Send</text>
+<path d="M259 84L259 402" fill="none" stroke="#d6baba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
+<text class="halo" x="463" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Accept</text>
+<path d="M463 84L463 402" fill="none" stroke="#d6baba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
+<text class="halo" x="672" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Capture</text>
+<path d="M672 84L672 402" fill="none" stroke="#d6baba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 8"/>
+<text class="halo" x="30" y="147" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#10244c">Unsent</text>
+<path d="M259 138L672 138" fill="none" stroke="#977f88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 10"/>
+<text class="halo" x="469" y="119" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#b82347">No charge</text>
+<path d="M193 152L221 124" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M193 124L221 152" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="30" y="261" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#10244c">In flight</text>
+<path d="M257 252L447 252" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M257 252L447 252" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<path d="M471 252L653 252" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M471 252L653 252" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<circle cx="463" cy="252" r="9" fill="#204adc" stroke="none" stroke-width="3"/>
+<g class="result" style="animation:beat2 16s ease-in-out infinite">
+<path d="M666 252l8 9 17-20" fill="none" stroke="#007558" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M351 266L379 238" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M351 238L379 266" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="30" y="375" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#10244c">Reply lost</text>
+<path d="M257 366L447 366" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M257 366L447 366" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<path d="M471 366L653 366" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M471 366L653 366" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat4 16s ease-in-out infinite"/>
+<circle cx="463" cy="366" r="9" fill="#204adc" stroke="none" stroke-width="3"/>
+<g class="result" style="animation:beat5 16s ease-in-out infinite">
+<path d="M666 366l8 9 17-20" fill="none" stroke="#007558" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M732 380L760 352" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M732 352L760 380" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<g class="" style="animation:beat6 16s ease-in-out infinite">
+<circle cx="207" cy="138" r="26" fill="none" stroke="#b82347" stroke-width="4"/>
+</g>
+<path d="M288 447L308 427" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M288 427L308 447" fill="none" stroke="#b82347" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="432" y="446" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#b82347">Browser offline</text></svg>

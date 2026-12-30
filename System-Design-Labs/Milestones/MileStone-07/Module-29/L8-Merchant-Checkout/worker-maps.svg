@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 492" role="img" aria-labelledby="title desc"><title id="title">Worker boundaries</title><desc id="desc">One worker shares a single call. Two workers use two separate maps. Twenty different attempts still need twenty calls.</desc><defs><marker id="arrow69e4ff" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#69e4ff"/></marker><marker id="arrow65f0bb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#65f0bb"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="492" rx="0" fill="#111739" stroke="none" stroke-width="2"/>
+<text class="halo" x="400" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#ffffff">20 reads  ·  One payment</text>
+<path d="M80 249l125-60 125 60v22l-125 62-125-62Z" fill="#343e72" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80 249l125 60 125-60-125-60Z" fill="#1b315b" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="113" cy="274" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="127" cy="281" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="141" cy="288" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<path d="M80 224l125-60 125 60v22l-125 62-125-62Z" fill="#343e72" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80 224l125 60 125-60-125-60Z" fill="#1b315b" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="113" cy="249" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="127" cy="256" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="141" cy="263" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<path d="M80 199l125-60 125 60v22l-125 62-125-62Z" fill="#343e72" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M80 199l125 60 125-60-125-60Z" fill="#1b315b" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="113" cy="224" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="127" cy="231" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="141" cy="238" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="110.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M110.5 117L187.045 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="131.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M131.5 117L191.035 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="152.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M152.5 117L195.025 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="173.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M173.5 117L199.015 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="194.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M194.5 117L203.005 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="215.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M215.5 117L206.995 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="236.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M236.5 117L210.985 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="257.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M257.5 117L214.975 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="278.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M278.5 117L218.965 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="299.5" cy="105" r="6" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M299.5 117L222.955 186" fill="none" stroke="#69e4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="205" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#69e4ff">P17</text>
+<text class="halo" x="205" y="371" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#69e4ff">Worker A</text>
+<path d="M205 389V428H325" fill="none" stroke="#69e4ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M205 389V428H325" fill="none" stroke="#ffda49" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<path d="M469 249l125-60 125 60v22l-125 62-125-62Z" fill="#343e72" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M469 249l125 60 125-60-125-60Z" fill="#1b315b" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="502" cy="274" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="516" cy="281" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="530" cy="288" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<path d="M469 224l125-60 125 60v22l-125 62-125-62Z" fill="#343e72" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M469 224l125 60 125-60-125-60Z" fill="#1b315b" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="502" cy="249" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="516" cy="256" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="530" cy="263" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<path d="M469 199l125-60 125 60v22l-125 62-125-62Z" fill="#343e72" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M469 199l125 60 125-60-125-60Z" fill="#1b315b" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="502" cy="224" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="516" cy="231" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="530" cy="238" r="3" fill="#ffda49" stroke="none" stroke-width="3"/>
+<circle cx="499.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M499.5 117L576.045 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="520.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M520.5 117L580.035 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="541.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M541.5 117L584.025 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="562.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M562.5 117L588.015 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="583.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M583.5 117L592.005 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="604.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M604.5 117L595.995 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="625.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M625.5 117L599.985 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="646.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M646.5 117L603.975 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="667.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M667.5 117L607.965 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="688.5" cy="105" r="6" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M688.5 117L611.955 186" fill="none" stroke="#65f0bb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="594" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#65f0bb">P17</text>
+<text class="halo" x="594" y="371" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#65f0bb">Worker B</text>
+<path d="M594 389V428H481" fill="none" stroke="#65f0bb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M594 389V428H481" fill="none" stroke="#ffda49" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<text class="halo" x="402" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="29" fill="#ffda49">2 calls</text>
+<path d="M399 83L399 381" fill="none" stroke="#cedaff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/></svg>

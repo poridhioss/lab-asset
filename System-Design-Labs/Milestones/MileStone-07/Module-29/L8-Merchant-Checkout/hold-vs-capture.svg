@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 403" role="img" aria-labelledby="title desc"><title id="title">Manual capture</title><desc id="desc">An approved hold leaves the ticket closed. A subsequent full capture and verification make release possible.</desc><defs><marker id="arrow693cbb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#693cbb"/></marker><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,1%{opacity:1}5%,6%{opacity:0.67}12%,100%{opacity:1}}@keyframes beat1{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,1%{opacity:1}5%,26%{opacity:0.67}32%,100%{opacity:1}}@keyframes beat3{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,1%{opacity:1}5%,46%{opacity:0.67}52%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="403" rx="0" fill="#f6f2ff" stroke="none" stroke-width="2"/>
+<text class="halo" x="400" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#693cbb">Manual capture</text>
+<path d="M93 162V133a35 35 0 0 1 70 0v29" fill="none" stroke="#693cbb" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="77" y="157" width="102" height="75" rx="14" fill="#693cbb" stroke="none" stroke-width="2"/>
+<circle cx="128" cy="191" r="10" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M128 194L128 211" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="128" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#693cbb">Authorized</text>
+<g class="result" style="animation:beat0 16s ease-in-out infinite">
+<text class="halo" x="128" y="349" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#10244c">Hold</text>
+</g>
+<path d="M218 180L312 180" fill="none" stroke="#693cbb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow693cbb)"/>
+<path d="M218 180L312 180" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<path d="M338 188v17a60 20 0 0 0 120 0v-17" fill="#ffda49" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="398" cy="188" rx="60" ry="20" stroke="#10244c" stroke-width="3" fill="#ffda49"/>
+<path d="M338 167v17a60 20 0 0 0 120 0v-17" fill="#ffda49" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="398" cy="167" rx="60" ry="20" stroke="#10244c" stroke-width="3" fill="#ffda49"/>
+<path d="M338 146v17a60 20 0 0 0 120 0v-17" fill="#ffda49" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse cx="398" cy="146" rx="60" ry="20" stroke="#10244c" stroke-width="3" fill="#ffda49"/>
+<text class="halo" x="398" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#204adc">Captured</text>
+<g class="result" style="animation:beat2 16s ease-in-out infinite">
+<text class="halo" x="398" y="349" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#10244c">Check terms</text>
+</g>
+<path d="M488 180L582 180" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M488 180L582 180" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<path d="M608 141h124v26a11 11 0 0 0 0 22v26h-124v-26a11 11 0 0 0 0-22Z" fill="#f6f2ff" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M700 148L700 208" fill="none" stroke="#007558" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text class="halo" x="658" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#007558">7A</text>
+<path d="M730 133l8 9 17-20" fill="none" stroke="#007558" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="670" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#007558">Verified</text>
+<g class="result" style="animation:beat4 16s ease-in-out infinite">
+<text class="halo" x="670" y="349" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#10244c">Eligible</text>
+</g></svg>

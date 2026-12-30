@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="title desc"><title id="title">Independent commits</title><desc id="desc">The merchant commits an order and a release. The provider commits a financial journal. Only messages cross the boundary.</desc><defs><pattern id="grid" width="90" height="46" patternUnits="userSpaceOnUse"><path d="M0 23L45 0L90 23L45 46Z" fill="none" stroke="#1d3255"/></pattern><marker id="arrow69e4ff" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#69e4ff"/></marker><marker id="arrow65f0bb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#65f0bb"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,43%{stroke-dashoffset:18;opacity:0}44%{opacity:1}53%{opacity:1}54%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,1%{opacity:1}5%,52.0%{opacity:0.67}58.0%,100%{opacity:1}}@keyframes beat2{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,1%{opacity:1}5%,22.0%{opacity:0.67}28.0%,100%{opacity:1}}@keyframes beat4{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat5{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="470" rx="0" fill="#0c1938" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="800" height="470" rx="0" fill="url(#grid)" stroke="none" stroke-width="2"/>
+<text class="halo" x="176" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#69e4ff">Merchant</text>
+<path d="M39 280l137 62 137-62v20l-137 62-137-62Z" fill="#22337e" stroke="#10244c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M176 342v20l137-62v-20Z" fill="#173f84" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M39 280l137-62 137 62-137 62Z" fill="#3651ad" stroke="#10244c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M108 253v23a68 24 0 0 0 136 0v-23" fill="#69e4ff" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M108 253a68 24 0 1 1 136 0a68 24 0 1 1 -136 0" fill="#33518d" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="138" cy="285" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="150" cy="287" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="162" cy="289" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<path d="M108 221v23a68 24 0 0 0 136 0v-23" fill="#69e4ff" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M108 221a68 24 0 1 1 136 0a68 24 0 1 1 -136 0" fill="#33518d" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="138" cy="253" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="150" cy="255" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="162" cy="257" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<path d="M108 189v23a68 24 0 0 0 136 0v-23" fill="#69e4ff" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M108 189a68 24 0 1 1 136 0a68 24 0 1 1 -136 0" fill="#33518d" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="138" cy="221" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="150" cy="223" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="162" cy="225" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<ellipse cx="176" cy="189" rx="38" ry="12" fill="#69e4ff"/>
+<path d="M176 111L176 151" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M176 111L176 151" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat1 16s ease-in-out infinite">
+<circle cx="261" cy="139" r="23" fill="#69e4ff" stroke="none" stroke-width="3"/>
+<path d="M249 139l8 9 17-20" fill="none" stroke="#10244c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text class="halo" x="176" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#ffffff">M42  ·  Release</text>
+<text class="halo" x="624" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#65f0bb">Provider</text>
+<path d="M487 280l137 62 137-62v20l-137 62-137-62Z" fill="#22337e" stroke="#10244c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M624 342v20l137-62v-20Z" fill="#173f84" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M487 280l137-62 137 62-137 62Z" fill="#3651ad" stroke="#10244c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556 253v23a68 24 0 0 0 136 0v-23" fill="#65f0bb" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556 253a68 24 0 1 1 136 0a68 24 0 1 1 -136 0" fill="#33518d" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="586" cy="285" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="598" cy="287" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="610" cy="289" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<path d="M556 221v23a68 24 0 0 0 136 0v-23" fill="#65f0bb" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556 221a68 24 0 1 1 136 0a68 24 0 1 1 -136 0" fill="#33518d" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="586" cy="253" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="598" cy="255" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="610" cy="257" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<path d="M556 189v23a68 24 0 0 0 136 0v-23" fill="#65f0bb" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M556 189a68 24 0 1 1 136 0a68 24 0 1 1 -136 0" fill="#33518d" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="586" cy="221" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="598" cy="223" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<circle cx="610" cy="225" r="3" fill="#10244c" stroke="none" stroke-width="3"/>
+<ellipse cx="624" cy="189" rx="38" ry="12" fill="#65f0bb"/>
+<path d="M624 111L624 151" fill="none" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M624 111L624 151" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat3 16s ease-in-out infinite">
+<circle cx="709" cy="139" r="23" fill="#65f0bb" stroke="none" stroke-width="3"/>
+<path d="M697 139l8 9 17-20" fill="none" stroke="#10244c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text class="halo" x="624" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#ffffff">Journal  ·  C801</text>
+<text class="halo" x="400" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#69e4ff">Inquiry</text>
+<path d="M272 209L528 209" fill="none" stroke="#69e4ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow69e4ff)"/>
+<path d="M272 209L528 209" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat4 16s ease-in-out infinite"/>
+<path d="M528 261L272 261" fill="none" stroke="#65f0bb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow65f0bb)"/>
+<path d="M528 261L272 261" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat5 16s ease-in-out infinite"/>
+<text class="halo" x="400" y="307" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#65f0bb">Receipt</text></svg>

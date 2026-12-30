@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 410" role="img" aria-labelledby="title desc"><title id="title">Another attempt</title><desc id="desc">P17 stays failed as a separate P18 row opens for the same order.</desc><defs><marker id="arrowb82347" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#b82347"/></marker><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,1%{opacity:1}5%,16%{opacity:0.67}22%,100%{opacity:1}}@keyframes beat3{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,43%{stroke-dashoffset:18;opacity:0}44%{opacity:1}53%{opacity:1}54%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat5{0%,1%{opacity:1}5%,46%{opacity:0.67}52%,100%{opacity:1}}@keyframes beat6{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="410" rx="0" fill="#fff5dd" stroke="none" stroke-width="2"/>
+<path d="M59 151h124v26a11 11 0 0 0 0 22v26h-124v-26a11 11 0 0 0 0-22Z" fill="#fff5dd" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M151 158L151 218" fill="none" stroke="#204adc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text class="halo" x="109" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#204adc">7A</text>
+<text class="halo" x="121" y="283" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="35" fill="#10244c">M42</text>
+<text class="halo" x="121" y="324" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">৳500</text>
+<path d="M250 40V370" fill="none" stroke="#10244c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 12"/>
+<path d="M184 188Q243 188 298 107H357" fill="none" stroke="#b82347" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowb82347)"/>
+<path d="M184 188Q243 188 298 107H357" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<circle cx="414" cy="107" r="50" fill="#ffffff" stroke="#b82347" stroke-width="4"/>
+<text class="halo" x="414" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#b82347">P17</text>
+<path d="M476 107L554 107" fill="none" stroke="#b82347" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowb82347)"/>
+<path d="M476 107L554 107" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat2 16s ease-in-out infinite">
+<text class="halo" x="657" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#b82347">Rejected</text>
+</g>
+<path d="M184 188Q243 188 298 290H357" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M184 188Q243 188 298 290H357" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<circle cx="414" cy="290" r="50" fill="#ffffff" stroke="#204adc" stroke-width="4"/>
+<text class="halo" x="414" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="31" fill="#204adc">P18</text>
+<path d="M476 290L554 290" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M476 290L554 290" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat4 16s ease-in-out infinite"/>
+<g class="result" style="animation:beat5 16s ease-in-out infinite">
+<text class="halo" x="657" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="32" fill="#204adc">Unknown</text>
+</g>
+<path d="M658 141V185H416V227" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M658 141V185H416V227" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat6 16s ease-in-out infinite"/>
+<text class="halo" x="609" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#10244c">New request</text></svg>

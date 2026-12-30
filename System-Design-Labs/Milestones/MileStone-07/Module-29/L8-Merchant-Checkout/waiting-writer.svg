@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 532" role="img" aria-labelledby="title desc"><title id="title">Waiting writer</title><desc id="desc">The second update waits on the first writer. A commit makes the predicate false and a rollback leaves it true.</desc><defs><marker id="arrow204adc" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#204adc"/></marker><marker id="arrow007558" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#007558"/></marker><marker id="arrow693cbb" markerWidth="15" markerHeight="16" refX="13" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L15 8L0 16Z" fill="#693cbb"/></marker></defs><style>.pulse,.early{opacity:0}@keyframes beat0{0%,3%{stroke-dashoffset:18;opacity:0}4%{opacity:1}13%{opacity:1}14%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat1{0%,23%{stroke-dashoffset:18;opacity:0}24%{opacity:1}33%{opacity:1}34%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat2{0%,13%{stroke-dashoffset:18;opacity:0}14%{opacity:1}23%{opacity:1}24%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat3{0%,33%{stroke-dashoffset:18;opacity:0}34%{opacity:1}43%{opacity:1}44%,100%{stroke-dashoffset:-100;opacity:0}}@keyframes beat4{0%,1%{opacity:1}5%,46%{opacity:0.67}52%,100%{opacity:1}}@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}.pulse,.early{opacity:0!important}.flow{stroke-dasharray:none}}</style>
+<rect x="0" y="0" width="800" height="532" rx="0" fill="#f2f7ff" stroke="none" stroke-width="2"/>
+<text class="halo" x="400" y="51" text-anchor="middle" font-family="Menlo, monospace" font-weight="700" font-size="29" fill="#10244c">UPDATE orders</text>
+<text class="halo" x="400" y="99" text-anchor="middle" font-family="Menlo, monospace" font-weight="700" font-size="25" fill="#204adc">WHERE run=$1 AND state=&#x27;pending&#x27;</text>
+<text class="halo" x="400" y="134" text-anchor="middle" font-family="Menlo, monospace" font-weight="700" font-size="25" fill="#204adc">AND eligible AND NOT review</text>
+<path d="M39 169L761 169" fill="none" stroke="#afc3ea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text class="halo" x="44" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="35" fill="#10244c">A</text>
+<text class="halo" x="44" y="393" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="35" fill="#10244c">B</text>
+<path d="M82 229L405 229" fill="none" stroke="#204adc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow204adc)"/>
+<path d="M82 229L405 229" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat0 16s ease-in-out infinite"/>
+<path d="M427 229L686 229" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M427 229L686 229" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat1 16s ease-in-out infinite"/>
+<text class="halo" x="201" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#204adc">Locks row</text>
+<text class="halo" x="416" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#007558">Commit</text>
+<circle cx="414" cy="229" r="9" fill="#204adc" stroke="none" stroke-width="3"/>
+<path d="M414 241L414 433" fill="none" stroke="#007558" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<text class="halo" x="216" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#10244c">Pending</text>
+<text class="halo" x="595" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#007558">Released</text>
+<path d="M85 381L184 381" fill="none" stroke="#693cbb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow693cbb)"/>
+<path d="M85 381L184 381" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat2 16s ease-in-out infinite"/>
+<circle cx="223" cy="381" r="21" fill="#f2f7ff" stroke="#693cbb" stroke-width="4"/>
+<path d="M223 369v13l10 5" fill="none" stroke="#693cbb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M254 381H397" fill="none" stroke="#693cbb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 10"/>
+<text class="halo" x="305" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#693cbb">Wait</text>
+<path d="M419 381L702 381" fill="none" stroke="#007558" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow007558)"/>
+<path d="M419 381L702 381" fill="none" stroke="#ffda49" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="16 120" class="pulse" style="animation:beat3 16s ease-in-out infinite"/>
+<text class="halo" x="532" y="351" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#007558">Recheck</text>
+<g class="result" style="animation:beat4 16s ease-in-out infinite">
+<text class="halo" x="562" y="453" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#007558">0 rows changed</text>
+</g></svg>
