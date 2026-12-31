@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380" role="img" aria-labelledby="title desc">
+<title id="title">Two failure windows</title><desc id="desc">A crash after commit loses one notice. A rollback after sending leaves a notice without a charge.</desc>
+<defs><marker id="tip174abc" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#174abc"/></marker><marker id="tipb0243b" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#b0243b"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="380" rx="0" fill="#fff4e6" stroke="none" stroke-width="2"/>
+<g transform="translate(107 109) scale(0.85)" >
+<path d="M-34-22A34 12 0 1 0 34-22A34 12 0 1 0-34-22V22C-34 38 34 38 34 22V-22 M-34 0C-34 16 34 16 34 0" stroke="#174abc" stroke-width="4" fill="none" />
+</g>
+<text x="107" y="176" font-size="25" fill="#102738" text-anchor="middle" font-weight="700"  class="label">Commit</text>
+<path d="M178 112H365" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M178 112H365" stroke="#fff4e6" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<path d="M417 64l-28 50h23l-10 46 44-61h-24l26-35Z" stroke="none" stroke-width="3" fill="#b0243b" />
+<text x="420" y="176" font-size="25" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Crash</text>
+<path d="M484 112H663" stroke="#b0243b" stroke-width="5" fill="none" marker-end="url(#tipb0243b)"/>
+<path d="M484 112H663" stroke="#fff4e6" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(759 107) scale(0.91)" >
+<path d="M-38-26H38V26H-38Z M-37-24L0 4 37-24 M-37 25L-10-3 M37 25L10-3" stroke="#44556c" stroke-width="4" fill="none" />
+</g>
+<path d="M721 139l76-66" stroke="#b0243b" stroke-width="6" fill="none" />
+<text x="759" y="176" font-size="25" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">No notice</text>
+<g transform="translate(107 281) scale(0.85)" >
+<path d="M-38-26H38V26H-38Z M-37-24L0 4 37-24 M-37 25L-10-3 M37 25L10-3" stroke="#174abc" stroke-width="4" fill="none" />
+</g>
+<text x="107" y="348" font-size="25" fill="#102738" text-anchor="middle" font-weight="700"  class="label">Send</text>
+<path d="M178 284H365" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M178 284H365" stroke="#fff4e6" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<path d="M417 236l-28 50h23l-10 46 44-61h-24l26-35Z" stroke="none" stroke-width="3" fill="#b0243b" />
+<text x="420" y="348" font-size="25" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Rollback</text>
+<path d="M484 284H663" stroke="#b0243b" stroke-width="5" fill="none" marker-end="url(#tipb0243b)"/>
+<path d="M484 284H663" stroke="#fff4e6" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(759 279) scale(0.91)" >
+<path d="M-36-22L19-35V-21 M-36-21H34V27H-36Z M34-6H9V11H34 M18 2H19" stroke="#44556c" stroke-width="4" fill="none" />
+</g>
+<path d="M721 311l76-66" stroke="#b0243b" stroke-width="6" fill="none" />
+<text x="759" y="348" font-size="25" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">No charge</text>
+<path d="M48 200H832" stroke="#d7bcaf" stroke-width="2" fill="none" /></svg>

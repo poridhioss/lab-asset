@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" role="img" aria-labelledby="title desc">
+<title id="title">One charge</title><desc id="desc">One attempt leads to one capture. Two event IDs and three deliveries still refer to C801.</desc>
+<defs><marker id="tip007154" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#007154"/></marker><marker id="tip174abc" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#174abc"/></marker><marker id="tip7337b7" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#7337b7"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="390" rx="0" fill="#eef6ff" stroke="none" stroke-width="2"/>
+<text x="96" y="54" font-size="23" fill="#44556c" text-anchor="middle" font-weight="700"  class="label">Attempt</text>
+<text x="298" y="54" font-size="23" fill="#44556c" text-anchor="middle" font-weight="700"  class="label">Charge</text>
+<text x="532" y="54" font-size="23" fill="#44556c" text-anchor="middle" font-weight="700"  class="label">Events</text>
+<text x="766" y="54" font-size="23" fill="#44556c" text-anchor="middle" font-weight="700"  class="label">Deliveries</text>
+<path d="M142 207H244" stroke="#007154" stroke-width="7" fill="none" marker-end="url(#tip007154)"/>
+<path d="M142 207H244" stroke="#eef6ff" stroke-width="5" fill="none" class="flow" style="animation-delay:-0s"/>
+<path d="M348 207C401 207 407 137 463 137" stroke="#174abc" stroke-width="6" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M348 207C401 207 407 137 463 137" stroke="#eef6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<rect x="473.5" y="114" width="117" height="46" rx="23" fill="#174abc" stroke="none" stroke-width="2"/>
+<text x="532" y="145" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">E901</text>
+<path d="M348 207C401 207 407 289 463 289" stroke="#7337b7" stroke-width="6" fill="none" marker-end="url(#tip7337b7)"/>
+<path d="M348 207C401 207 407 289 463 289" stroke="#eef6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<rect x="473.5" y="266" width="117" height="46" rx="23" fill="#7337b7" stroke="none" stroke-width="2"/>
+<text x="532" y="297" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">E902</text>
+<circle cx="96" cy="207" r="47" fill="#ffffff" stroke="#007154" stroke-width="4"/>
+<text x="96" y="216" font-size="26" fill="#007154" text-anchor="middle" font-weight="700"  class="label">P17</text>
+<circle cx="298" cy="207" r="47" fill="#ffffff" stroke="#007154" stroke-width="4"/>
+<text x="298" y="216" font-size="26" fill="#007154" text-anchor="middle" font-weight="700"  class="label">C801</text>
+<path d="M602 137C645 137 648 106 715 106" stroke="#174abc" stroke-width="6" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M602 137C645 137 648 106 715 106" stroke="#eef6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(766 106) scale(0.8)" >
+<path d="M-38-26H38V26H-38Z M-37-24L0 4 37-24 M-37 25L-10-3 M37 25L10-3" stroke="#174abc" stroke-width="4" fill="none" />
+</g>
+<path d="M602 137C645 137 648 201 715 201" stroke="#174abc" stroke-width="6" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M602 137C645 137 648 201 715 201" stroke="#eef6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(766 201) scale(0.8)" >
+<path d="M-38-26H38V26H-38Z M-37-24L0 4 37-24 M-37 25L-10-3 M37 25L10-3" stroke="#174abc" stroke-width="4" fill="none" />
+</g>
+<path d="M602 289C645 289 648 298 715 298" stroke="#7337b7" stroke-width="6" fill="none" marker-end="url(#tip7337b7)"/>
+<path d="M602 289C645 289 648 298 715 298" stroke="#eef6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(766 298) scale(0.8)" >
+<path d="M-38-26H38V26H-38Z M-37-24L0 4 37-24 M-37 25L-10-3 M37 25L10-3" stroke="#7337b7" stroke-width="4" fill="none" />
+</g></svg>

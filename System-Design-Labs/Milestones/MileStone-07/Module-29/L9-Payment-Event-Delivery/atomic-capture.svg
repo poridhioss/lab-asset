@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390" role="img" aria-labelledby="title desc">
+<title id="title">One commit</title><desc id="desc">One transaction includes the guarded wallet movement, complete journal, event, reply and session change.</desc>
+<defs><marker id="tip82dafe" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#82dafe"/></marker><marker id="tipffc455" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#ffc455"/></marker><marker id="tip6ff1bd" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#6ff1bd"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="390" rx="0" fill="#0e3234" stroke="none" stroke-width="2"/>
+<rect x="43" y="93" width="794" height="196" rx="34" fill="#133f40" stroke="#6ff1bd" stroke-width="3"/>
+<text x="440" y="54" font-size="31" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">One connection</text>
+<g transform="translate(122 168) scale(1)" >
+<path d="M-36-22L19-35V-21 M-36-21H34V27H-36Z M34-6H9V11H34 M18 2H19" stroke="#82dafe" stroke-width="4" fill="none" />
+</g>
+<text x="122" y="245" font-size="24" fill="#82dafe" text-anchor="middle" font-weight="700"  class="label">Balance</text>
+<path d="M178 168h45" stroke="#82dafe" stroke-width="5" fill="none" marker-end="url(#tip82dafe)"/>
+<path d="M178 168h45" stroke="#0e3234" stroke-width="3" fill="none" class="flow" style="animation-delay:-0.25s"/>
+<g transform="translate(281 168) scale(1)" >
+<path d="M-28-36H13L28-21V36L17 30 8 36-2 30-14 36-28 30Z M13-35V-20H27 M-15-6H13 M-15 7H13 M-15 20H2" stroke="#82dafe" stroke-width="4" fill="none" />
+</g>
+<text x="281" y="245" font-size="24" fill="#82dafe" text-anchor="middle" font-weight="700"  class="label">Journal</text>
+<path d="M337 168h45" stroke="#ffc455" stroke-width="5" fill="none" marker-end="url(#tipffc455)"/>
+<path d="M337 168h45" stroke="#0e3234" stroke-width="3" fill="none" class="flow" style="animation-delay:-0.5s"/>
+<g transform="translate(440 168) scale(1)" >
+<path d="M-38-26H38V26H-38Z M-37-24L0 4 37-24 M-37 25L-10-3 M37 25L10-3" stroke="#ffc455" stroke-width="4" fill="none" />
+</g>
+<text x="440" y="245" font-size="24" fill="#ffc455" text-anchor="middle" font-weight="700"  class="label">Outbox</text>
+<path d="M496 168h45" stroke="#82dafe" stroke-width="5" fill="none" marker-end="url(#tip82dafe)"/>
+<path d="M496 168h45" stroke="#0e3234" stroke-width="3" fill="none" class="flow" style="animation-delay:-0.75s"/>
+<g transform="translate(599 168) scale(1)" >
+<path d="M-39-24H39V-9Q21 0 39 9V24H-39V9Q-21 0-39-9Z M13-23V-14M13-5V5M13 14V23" stroke="#82dafe" stroke-width="4" fill="none" />
+</g>
+<text x="599" y="245" font-size="24" fill="#82dafe" text-anchor="middle" font-weight="700"  class="label">Reply</text>
+<path d="M655 168h45" stroke="#82dafe" stroke-width="5" fill="none" marker-end="url(#tip82dafe)"/>
+<path d="M655 168h45" stroke="#0e3234" stroke-width="3" fill="none" class="flow" style="animation-delay:-1.0s"/>
+<g transform="translate(758 168) scale(1)" >
+<path d="M-27-5H27V32H-27Z M-17-6V-19A17 17 0 0 1 17-19V-5 M0 10V19" stroke="#82dafe" stroke-width="4" fill="none" />
+</g>
+<text x="758" y="245" font-size="24" fill="#82dafe" text-anchor="middle" font-weight="700"  class="label">Session</text>
+<path d="M440 291V327" stroke="#6ff1bd" stroke-width="5" fill="none" marker-end="url(#tip6ff1bd)"/>
+<path d="M440 291V327" stroke="#0e3234" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<rect x="354.0" y="331" width="172" height="46" rx="23" fill="#6ff1bd" stroke="none" stroke-width="2"/>
+<text x="440" y="362" font-size="23" fill="#102738" text-anchor="middle" font-weight="700"  class="label">COMMIT</text></svg>

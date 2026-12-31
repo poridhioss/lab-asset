@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="418" viewBox="0 0 880 418" role="img" aria-labelledby="title desc">
+<title id="title">Claim expiry</title><desc id="desc">Worker B takes an expired claim. Worker A returns with an obsolete token and cannot replace the newer result.</desc>
+<defs><marker id="tip174abc" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#174abc"/></marker><marker id="tip007154" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#007154"/></marker><marker id="tipb0243b" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#b0243b"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="418" rx="0" fill="#fdf0ea" stroke="none" stroke-width="2"/>
+<text x="50" y="52" font-size="26" fill="#174abc" text-anchor="start" font-weight="700"  class="label">Worker A</text>
+<text x="831" y="52" font-size="26" fill="#007154" text-anchor="end" font-weight="700"  class="label">Worker B</text>
+<path d="M437 70V358" stroke="#b09e90" stroke-width="3" fill="none" stroke-dasharray="4 8"/>
+<rect x="72.5" y="96" width="143" height="46" rx="23" fill="#174abc" stroke="none" stroke-width="2"/>
+<text x="144" y="127" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Token A</text>
+<path d="M234 119H426" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M234 119H426" stroke="#fdf0ea" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="327" y="97" font-size="22" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">100 ms</text>
+<rect x="364.5" y="160" width="145" height="46" rx="23" fill="#845119" stroke="none" stroke-width="2"/>
+<text x="437" y="191" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Expired</text>
+<path d="M448 246H645" stroke="#007154" stroke-width="5" fill="none" marker-end="url(#tip007154)"/>
+<path d="M448 246H645" stroke="#fdf0ea" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<rect x="665.5" y="223" width="157" height="46" rx="23" fill="#007154" stroke="none" stroke-width="2"/>
+<text x="744" y="254" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Token B</text>
+<text x="744" y="302" font-size="24" fill="#007154" text-anchor="middle" font-weight="700"  class="label">Delivered</text>
+<path d="M149 342H394" stroke="#b0243b" stroke-width="5" fill="none" marker-end="url(#tipb0243b)"/>
+<path d="M149 342H394" stroke="#fdf0ea" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="222" y="318" font-size="23" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Late update</text>
+<g transform="translate(437 342) scale(0.7)" >
+<path d="M-20-20L20 20M-20 20L20-20" stroke="#b0243b" stroke-width="4" fill="none" />
+</g>
+<text x="503" y="351" font-size="26" fill="#b0243b" text-anchor="start" font-weight="700"  class="label">Stale</text></svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="436" viewBox="0 0 880 436" role="img" aria-labelledby="title desc">
+<title id="title">Merchant restart</title><desc id="desc">The first commit preserves intake. A worker exits during the second transaction and its partial changes disappear.</desc>
+<defs><marker id="tipff9286" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#ff9286"/></marker><marker id="tip6ff1bd" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#6ff1bd"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ .phase0{animation:phase 12s ease infinite}.phase1{animation:phase 12s -6s ease infinite}@keyframes phase{0%,46%{opacity:1}50%,96%{opacity:.85}100%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="436" rx="0" fill="#192341" stroke="none" stroke-width="2"/>
+<text x="136" y="53" font-size="27" fill="#6ff1bd" text-anchor="middle" font-weight="700"  class="label">Intake</text>
+<text x="461" y="53" font-size="27" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Verification</text>
+<text x="743" y="53" font-size="27" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Result</text>
+<rect x="45" y="94" width="184" height="289" rx="39" fill="#11394a" stroke="#6ff1bd" stroke-width="3"/>
+<g transform="translate(136 181) scale(1.12)" >
+<path d="M-34-22A34 12 0 1 0 34-22A34 12 0 1 0-34-22V22C-34 38 34 38 34 22V-22 M-34 0C-34 16 34 16 34 0" stroke="#6ff1bd" stroke-width="4" fill="none" />
+</g>
+<text x="136" y="267" font-size="28" fill="#6ff1bd" text-anchor="middle" font-weight="700"  class="label">E901</text>
+<text x="136" y="311" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Saved</text>
+<g class="phase0">
+<path d="M240 154H370" stroke="#ff9286" stroke-width="5" fill="none" marker-end="url(#tipff9286)"/>
+<path d="M240 154H370" stroke="#192341" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(458 154) scale(0.85)" >
+<path d="M-20-20L20 20M-20 20L20-20" stroke="#ff9286" stroke-width="4" fill="none" />
+</g>
+<circle cx="458" cy="154" r="47" stroke="#ff9286" fill="none" stroke-width="3" class="focus" style="animation-delay:-0s"/>
+<text x="458" y="233" font-size="24" fill="#ff9286" text-anchor="middle" font-weight="700"  class="label">Worker exits</text>
+<path d="M542 154H649" stroke="#ff9286" stroke-width="5" fill="none" marker-end="url(#tipff9286)"/>
+<path d="M542 154H649" stroke="#192341" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="748" y="163" font-size="25" fill="#ff9286" text-anchor="middle" font-weight="700"  class="label">Rollback</text>
+</g>
+<g class="phase1">
+<path d="M240 313H370" stroke="#6ff1bd" stroke-width="5" fill="none" marker-end="url(#tip6ff1bd)"/>
+<path d="M240 313H370" stroke="#192341" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(458 313) scale(0.85)" >
+<path d="M-34 0A34 34 0 1 0 34 0A34 34 0 1 0-34 0 M-16 0L-5 12 18-13" stroke="#6ff1bd" stroke-width="4" fill="none" />
+</g>
+<circle cx="458" cy="313" r="47" stroke="#6ff1bd" fill="none" stroke-width="3" class="focus" style="animation-delay:-4s"/>
+<text x="458" y="392" font-size="24" fill="#6ff1bd" text-anchor="middle" font-weight="700"  class="label">Restart</text>
+<path d="M542 313H649" stroke="#6ff1bd" stroke-width="5" fill="none" marker-end="url(#tip6ff1bd)"/>
+<path d="M542 313H649" stroke="#192341" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="748" y="322" font-size="25" fill="#6ff1bd" text-anchor="middle" font-weight="700"  class="label">C801 saved</text>
+</g></svg>

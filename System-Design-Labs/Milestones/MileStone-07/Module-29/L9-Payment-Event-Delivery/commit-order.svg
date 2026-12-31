@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="412" viewBox="0 0 880 412" role="img" aria-labelledby="title desc">
+<title id="title">Commit order</title><desc id="desc">E902 commits before E901. A highest-seen cursor misses the later commit while a pending scan finds it.</desc>
+<defs><marker id="tip6ff1bd" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#6ff1bd"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="412" rx="0" fill="#132140" stroke="none" stroke-width="2"/>
+<text x="130" y="52" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Writer A</text>
+<path d="M130 79V354" stroke="#536582" stroke-width="2" fill="none" stroke-dasharray="4 9"/>
+<text x="440" y="52" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Writer B</text>
+<path d="M440 79V354" stroke="#536582" stroke-width="2" fill="none" stroke-dasharray="4 9"/>
+<text x="750" y="52" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Poller</text>
+<path d="M750 79V354" stroke="#536582" stroke-width="2" fill="none" stroke-dasharray="4 9"/>
+<rect x="43.0" y="85" width="174" height="46" rx="23" fill="#ffc455" stroke="none" stroke-width="2"/>
+<text x="130" y="116" font-size="23" fill="#102738" text-anchor="middle" font-weight="700"  class="label">E901 open</text>
+<rect x="345.0" y="145" width="190" height="46" rx="23" fill="#6ff1bd" stroke="none" stroke-width="2"/>
+<text x="440" y="176" font-size="23" fill="#102738" text-anchor="middle" font-weight="700"  class="label">E902 commits</text>
+<path d="M542 168H669" stroke="#6ff1bd" stroke-width="5" fill="none" marker-end="url(#tip6ff1bd)"/>
+<path d="M542 168H669" stroke="#132140" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<rect x="685.0" y="145" width="130" height="46" rx="23" fill="#6ff1bd" stroke="none" stroke-width="2"/>
+<text x="750" y="176" font-size="23" fill="#102738" text-anchor="middle" font-weight="700"  class="label">E902</text>
+<rect x="34.0" y="237" width="192" height="46" rx="23" fill="#6ff1bd" stroke="none" stroke-width="2"/>
+<text x="130" y="268" font-size="23" fill="#102738" text-anchor="middle" font-weight="700"  class="label">E901 commits</text>
+<path d="M237 260H666" stroke="#6ff1bd" stroke-width="5" fill="none" marker-end="url(#tip6ff1bd)"/>
+<path d="M237 260H666" stroke="#132140" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<rect x="685.0" y="237" width="130" height="46" rx="23" fill="#6ff1bd" stroke="none" stroke-width="2"/>
+<text x="750" y="268" font-size="23" fill="#102738" text-anchor="middle" font-weight="700"  class="label">E901</text>
+<text x="435" y="240" font-size="22" fill="#6ff1bd" text-anchor="middle" font-weight="700"  class="label">Pending scan</text>
+<g transform="translate(252 355) scale(0.53)" >
+<path d="M-20-20L20 20M-20 20L20-20" stroke="#ff9286" stroke-width="4" fill="none" />
+</g>
+<text x="285" y="364" font-size="25" fill="#ff9286" text-anchor="start" font-weight="700"  class="label">Cursor &gt; E902 misses E901</text></svg>

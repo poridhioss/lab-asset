@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="397" viewBox="0 0 880 397" role="img" aria-labelledby="title desc">
+<title id="title">Recovery rate</title><desc id="desc">Fifteen completions per second absorb ten new arrivals and reduce outstanding work by five.</desc>
+<defs><marker id="tip007154" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#007154"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ .moving{animation:progress 12s linear infinite}@keyframes progress{0%,10%{transform:translateX(0)}37%,53%{transform:translateX(266px)}80%,96%{transform:translateX(532px);opacity:1}98%,99%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="397" rx="0" fill="#f2fbf7" stroke="none" stroke-width="2"/>
+<text x="440" y="53" font-size="28" fill="#102738" text-anchor="middle" font-weight="700"  class="label">15 verifications / second</text>
+<circle cx="90" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M82 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="140" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M132 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="190" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M182 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="240" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M232 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="290" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M282 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="340" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M332 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="390" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M382 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="440" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M432 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="490" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M482 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="540" cy="133" r="18" fill="#174abc" stroke="none" stroke-width="3"/>
+<path d="M532 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="590" cy="133" r="18" fill="#007154" stroke="none" stroke-width="3"/>
+<path d="M582 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="640" cy="133" r="18" fill="#007154" stroke="none" stroke-width="3"/>
+<path d="M632 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="690" cy="133" r="18" fill="#007154" stroke="none" stroke-width="3"/>
+<path d="M682 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="740" cy="133" r="18" fill="#007154" stroke="none" stroke-width="3"/>
+<path d="M732 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<circle cx="790" cy="133" r="18" fill="#007154" stroke="none" stroke-width="3"/>
+<path d="M782 133l6 6 11-13" stroke="#ffffff" stroke-width="3" fill="none" />
+<path d="M66 172v17H564v-17" stroke="#174abc" stroke-width="3" fill="none" />
+<text x="315.0" y="231" font-size="24" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">10 new arrivals</text>
+<path d="M572 172v17H819v-17" stroke="#007154" stroke-width="3" fill="none" />
+<text x="695.5" y="231" font-size="24" fill="#007154" text-anchor="middle" font-weight="700"  class="label">5 from backlog</text>
+<text x="105" y="328" font-size="37" fill="#102738" text-anchor="middle" font-weight="700"  class="label">600</text>
+<path d="M173 315H709" stroke="#007154" stroke-width="6" fill="none" marker-end="url(#tip007154)"/>
+<path d="M173 315H709" stroke="#f2fbf7" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="441" y="295" font-size="25" fill="#007154" text-anchor="middle" font-weight="700"  class="label">120 seconds</text>
+<text x="775" y="328" font-size="37" fill="#007154" text-anchor="middle" font-weight="700"  class="label">0</text>
+<g class="moving early"><circle cx="174" cy="315" r="11" fill="#007154" stroke="white" stroke-width="3"/></g>
+<text x="441" y="364" font-size="23" fill="#007154" text-anchor="middle" font-weight="700"  class="label">300 at 60 s</text></svg>

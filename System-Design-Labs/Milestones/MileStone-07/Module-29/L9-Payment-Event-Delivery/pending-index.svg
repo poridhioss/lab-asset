@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="406" viewBox="0 0 880 406" role="img" aria-labelledby="title desc">
+<title id="title">Pending index</title><desc id="desc">The pending index contains due and future work. Confirmed and parked records remain in the table.</desc>
+<defs><marker id="tip007154" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#007154"/></marker><marker id="tip174abc" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#174abc"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="406" rx="0" fill="#f5f0fd" stroke="none" stroke-width="2"/>
+<text x="59" y="58" font-size="30" fill="#102738" text-anchor="start" font-weight="700"  class="label">Outbox</text>
+<g transform="translate(126 132) scale(0.88)" >
+<path d="M-33 0A33 33 0 1 0 33 0A33 33 0 1 0-33 0 M0-20V0L16 8 M-7-43H7" stroke="#007154" stroke-width="4" fill="none" />
+</g>
+<text x="126" y="205" font-size="26" fill="#007154" text-anchor="middle" font-weight="700"  class="label">Due</text>
+<path d="M126 227v52" stroke="#007154" stroke-width="5" fill="none" marker-end="url(#tip007154)"/>
+<path d="M126 227v52" stroke="#f5f0fd" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(331 132) scale(0.88)" >
+<path d="M-33 0A33 33 0 1 0 33 0A33 33 0 1 0-33 0 M0-20V0L16 8 M-7-43H7" stroke="#174abc" stroke-width="4" fill="none" />
+</g>
+<text x="331" y="205" font-size="26" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">Future</text>
+<path d="M331 227v52" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M331 227v52" stroke="#f5f0fd" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(536 132) scale(0.88)" >
+<path d="M-34 0A34 34 0 1 0 34 0A34 34 0 1 0-34 0 M-16 0L-5 12 18-13" stroke="#44556c" stroke-width="4" fill="none" />
+</g>
+<text x="536" y="205" font-size="26" fill="#44556c" text-anchor="middle" font-weight="700"  class="label">Confirmed</text>
+<g transform="translate(741 132) scale(0.88)" >
+<path d="M-27-5H27V32H-27Z M-17-6V-19A17 17 0 0 1 17-19V-5 M0 10V19" stroke="#b0243b" stroke-width="4" fill="none" />
+</g>
+<text x="741" y="205" font-size="26" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Parked</text>
+<rect x="43" y="295" width="378" height="70" rx="34" fill="#dfe8ff" stroke="#174abc" stroke-width="2"/>
+<circle cx="126" cy="330" r="14" fill="#007154" stroke="none" stroke-width="3"/>
+<circle cx="331" cy="330" r="14" fill="#174abc" stroke="none" stroke-width="3"/>
+<text x="228" y="337" font-size="25" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">Indexed</text>
+<path d="M512 265V283H773V265" stroke="#44556c" stroke-width="3" fill="none" />
+<text x="644" y="337" font-size="25" fill="#44556c" text-anchor="middle" font-weight="700"  class="label">Table only</text></svg>

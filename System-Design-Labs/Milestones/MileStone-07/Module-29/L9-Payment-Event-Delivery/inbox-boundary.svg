@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" role="img" aria-labelledby="title desc">
+<title id="title">Intake first</title><desc id="desc">The merchant saves intake before replying. A separate worker can still have unfinished verification.</desc>
+<defs><marker id="tip174abc" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#174abc"/></marker><marker id="tip007154" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#007154"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="430" rx="0" fill="#fff" stroke="none" stroke-width="2"/>
+<text x="125" y="55" font-size="27" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">Publisher</text>
+<path d="M125 80V391" stroke="#c9d5df" stroke-width="3" fill="none" stroke-dasharray="3 10"/>
+<text x="435" y="55" font-size="27" fill="#007154" text-anchor="middle" font-weight="700"  class="label">BMT inbox</text>
+<path d="M435 80V391" stroke="#c9d5df" stroke-width="3" fill="none" stroke-dasharray="3 10"/>
+<text x="755" y="55" font-size="27" fill="#44556c" text-anchor="middle" font-weight="700"  class="label">Verifier</text>
+<path d="M755 80V391" stroke="#c9d5df" stroke-width="3" fill="none" stroke-dasharray="3 10"/>
+<path d="M125 133H424" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M125 133H424" stroke="#fff" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="276" y="113" font-size="23" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">E901</text>
+<rect x="360.0" y="170" width="150" height="46" rx="23" fill="#007154" stroke="none" stroke-width="2"/>
+<text x="435" y="201" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Commit</text>
+<path d="M432 278H131" stroke="#007154" stroke-width="5" fill="none" marker-end="url(#tip007154)"/>
+<path d="M432 278H131" stroke="#fff" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="277" y="257" font-size="24" fill="#007154" text-anchor="middle" font-weight="700"  class="label">HTTP success</text>
+<path d="M440 354H702" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M440 354H702" stroke="#fff" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="574" y="330" font-size="24" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">Saved work</text>
+<g transform="translate(755 354) scale(0.87)" >
+<path d="M-33 0A33 33 0 1 0 33 0A33 33 0 1 0-33 0 M0-20V0L16 8 M-7-43H7" stroke="#985000" stroke-width="4" fill="none" />
+</g></svg>

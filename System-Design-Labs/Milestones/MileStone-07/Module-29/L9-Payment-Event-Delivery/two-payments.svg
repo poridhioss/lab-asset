@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="434" viewBox="0 0 880 434" role="img" aria-labelledby="title desc">
+<title id="title">Two payments</title><desc id="desc">E901 and E902 converge on C801. A separate attempt P18 adds C802 while the order retains one prior release.</desc>
+<defs><marker id="tip174abc" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#174abc"/></marker><marker id="tip6945aa" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#6945aa"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="434" rx="0" fill="#f0f6ff" stroke="none" stroke-width="2"/>
+<rect x="38.5" y="57" width="123" height="46" rx="23" fill="#174abc" stroke="none" stroke-width="2"/>
+<text x="100" y="88" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">E901</text>
+<path d="M174 80C241 80 227 132 295 132" stroke="#174abc" stroke-width="6" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M174 80C241 80 227 132 295 132" stroke="#f0f6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<rect x="38.5" y="158" width="123" height="46" rx="23" fill="#174abc" stroke="none" stroke-width="2"/>
+<text x="100" y="189" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">E902</text>
+<path d="M174 181C241 181 227 132 295 132" stroke="#174abc" stroke-width="6" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M174 181C241 181 227 132 295 132" stroke="#f0f6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<rect x="38.5" y="281" width="123" height="46" rx="23" fill="#6945aa" stroke="none" stroke-width="2"/>
+<text x="100" y="312" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">E903</text>
+<path d="M174 304C241 304 227 304 295 304" stroke="#6945aa" stroke-width="6" fill="none" marker-end="url(#tip6945aa)"/>
+<path d="M174 304C241 304 227 304 295 304" stroke="#f0f6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<circle cx="362" cy="132" r="55" fill="#ffffff" stroke="#174abc" stroke-width="4"/>
+<text x="362" y="140" font-size="24" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">C801</text>
+<text x="362" y="53" font-size="23" fill="#174abc" text-anchor="middle" font-weight="700"  class="label">P17</text>
+<path d="M430 132C518 132 505 214 573 214" stroke="#174abc" stroke-width="6" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M430 132C518 132 505 214 573 214" stroke="#f0f6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<circle cx="362" cy="304" r="55" fill="#ffffff" stroke="#6945aa" stroke-width="4"/>
+<text x="362" y="312" font-size="24" fill="#6945aa" text-anchor="middle" font-weight="700"  class="label">C802</text>
+<text x="362" y="225" font-size="23" fill="#6945aa" text-anchor="middle" font-weight="700"  class="label">P18</text>
+<path d="M430 304C518 304 505 214 573 214" stroke="#6945aa" stroke-width="6" fill="none" marker-end="url(#tip6945aa)"/>
+<path d="M430 304C518 304 505 214 573 214" stroke="#f0f6ff" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="706" y="119" font-size="25" fill="#007154" text-anchor="middle" font-weight="700"  class="label">One release</text>
+<text x="706" y="227" font-size="43" fill="#102738" text-anchor="middle" font-weight="700"  class="label">৳1,000</text>
+<text x="706" y="301" font-size="29" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Review</text>
+<g transform="translate(706 56) scale(0.78)" >
+<path d="M-39-24H39V-9Q21 0 39 9V24H-39V9Q-21 0-39-9Z M13-23V-14M13-5V5M13 14V23" stroke="#007154" stroke-width="4" fill="none" />
+</g>
+<circle cx="706" cy="366" r="30" stroke="#b0243b" fill="none" stroke-width="3" class="focus" style="animation-delay:-0s"/>
+<text x="706" y="377" font-size="31" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">!</text></svg>

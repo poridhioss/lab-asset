@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-labelledby="title desc">
+<title id="title">Two queues</title><desc id="desc">The provider queue reaches zero while the merchant queue grows to 300.</desc>
+<defs><marker id="tip6ff1bd" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#6ff1bd"/></marker><marker id="tipff8755" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#ff8755"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ .track0{animation:t0 12s linear infinite}@keyframes t0{0%,14%{transform:translate(0,0)}68%,96%{transform:translate(566px,216px)}97%,99%{opacity:0}99%{transform:translate(0,0)}}.track1{animation:t1 12s linear infinite}@keyframes t1{0%,14%{transform:translate(0,0)}68%,96%{transform:translate(566px,-108px)}97%,99%{opacity:0}99%{transform:translate(0,0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="460" rx="0" fill="#10253a" stroke="none" stroke-width="2"/>
+<text x="79" y="55" font-size="27" fill="#ffffff" text-anchor="start" font-weight="700"  class="label">Pending payments</text>
+<text x="805" y="55" font-size="23" fill="#bfd0e5" text-anchor="end" font-weight="700"  class="label">60 s model</text>
+<text x="93" y="124" font-size="22" fill="#bfd0e5" text-anchor="end" font-weight="700"  class="label">600</text>
+<path d="M118 116H694" stroke="#395269" stroke-width="2" fill="none" />
+<text x="93" y="232" font-size="22" fill="#bfd0e5" text-anchor="end" font-weight="700"  class="label">300</text>
+<path d="M118 224H694" stroke="#395269" stroke-width="2" fill="none" />
+<text x="93" y="340" font-size="22" fill="#bfd0e5" text-anchor="end" font-weight="700"  class="label">0</text>
+<path d="M118 332H694" stroke="#395269" stroke-width="2" fill="none" />
+<text x="118" y="377" font-size="22" fill="#bfd0e5" text-anchor="middle" font-weight="700"  class="label">0 s</text>
+<text x="401" y="377" font-size="22" fill="#bfd0e5" text-anchor="middle" font-weight="700"  class="label">30 s</text>
+<text x="684" y="377" font-size="22" fill="#bfd0e5" text-anchor="middle" font-weight="700"  class="label">60 s</text>
+<path d="M118 116L684 332" stroke="#6ff1bd" stroke-width="6" fill="none" marker-end="url(#tip6ff1bd)"/>
+<path d="M118 116L684 332" stroke="#10253a" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="716" y="340" font-size="24" fill="#6ff1bd" text-anchor="start" font-weight="700"  class="label">Provider</text>
+<path d="M118 332L684 224" stroke="#ff8755" stroke-width="6" fill="none" marker-end="url(#tipff8755)"/>
+<path d="M118 332L684 224" stroke="#10253a" stroke-width="4" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="716" y="232" font-size="24" fill="#ff8755" text-anchor="start" font-weight="700"  class="label">Merchant</text>
+<circle class="track0 early" cx="118" cy="116" r="10" fill="#6ff1bd" stroke="#10253a" stroke-width="3"/>
+<circle class="track1 early" cx="118" cy="332" r="10" fill="#ff8755" stroke="#10253a" stroke-width="3"/>
+<text x="440" y="432" font-size="26" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">900 verified   ·   300 waiting</text></svg>

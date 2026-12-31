@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="418" viewBox="0 0 880 418" role="img" aria-labelledby="title desc">
+<title id="title">Skip locked</title><desc id="desc">One locked row gives a worker zero claims while an independent observer still counts one pending event.</desc>
+<defs><marker id="tip82dafe" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#82dafe"/></marker><marker id="tip6ff1bd" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#6ff1bd"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="418" rx="0" fill="#121f35" stroke="none" stroke-width="2"/>
+<path d="M-850 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-850 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-778 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-778 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-706 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-706 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-634 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-634 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-562 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-562 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-490 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-490 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-418 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-418 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-346 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-346 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-274 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-274 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-202 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-202 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-130 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-130 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-58 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M-58 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M14 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M14 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M86 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M86 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M158 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M158 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M230 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M230 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M302 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M302 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M374 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M374 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M446 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M446 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M518 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M518 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M590 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M590 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M662 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M662 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M734 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M734 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M806 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M806 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M878 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M878 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M950 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M950 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1022 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1022 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1094 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1094 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1166 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1166 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1238 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1238 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1310 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1310 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1382 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1382 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1454 0l-820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<path d="M1454 0l820 418" stroke="#1d3551" stroke-width="1" fill="none" />
+<g transform="translate(440 185) scale(1)" >
+<g transform="translate(0 30) scale(1)" >
+<path d="M-81 0V14L0 55L81 14V0" stroke="none" stroke-width="3" fill="#315777" />
+<path d="M0 40V55L81 14V0" stroke="none" stroke-width="3" fill="#183751" />
+<path d="M-81 0L0-40L81 0L0 40Z" stroke="#ffc455" stroke-width="2" fill="#123349" />
+<circle cx="-58" cy="18" r="3" fill="#ffc455" stroke="none" stroke-width="3"/>
+<circle cx="-47" cy="24" r="3" fill="#ffc455" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(0 15) scale(1)" >
+<path d="M-81 0V14L0 55L81 14V0" stroke="none" stroke-width="3" fill="#315777" />
+<path d="M0 40V55L81 14V0" stroke="none" stroke-width="3" fill="#183751" />
+<path d="M-81 0L0-40L81 0L0 40Z" stroke="#ffc455" stroke-width="2" fill="#123349" />
+<circle cx="-58" cy="18" r="3" fill="#ffc455" stroke="none" stroke-width="3"/>
+<circle cx="-47" cy="24" r="3" fill="#ffc455" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) scale(1)" >
+<path d="M-81 0V14L0 55L81 14V0" stroke="none" stroke-width="3" fill="#315777" />
+<path d="M0 40V55L81 14V0" stroke="none" stroke-width="3" fill="#183751" />
+<path d="M-81 0L0-40L81 0L0 40Z" stroke="#ffc455" stroke-width="2" fill="#123349" />
+<circle cx="-58" cy="18" r="3" fill="#ffc455" stroke="none" stroke-width="3"/>
+<circle cx="-47" cy="24" r="3" fill="#ffc455" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(0 -35) scale(0.84)" >
+<g transform="translate(0 0) scale(1)" >
+<path d="M-27-5H27V32H-27Z M-17-6V-19A17 17 0 0 1 17-19V-5 M0 10V19" stroke="#ffc455" stroke-width="4" fill="none" />
+</g>
+</g>
+</g>
+<text x="440" y="312" font-size="28" fill="#ffc455" text-anchor="middle" font-weight="700"  class="label">E901</text>
+<text x="440" y="350" font-size="22" fill="#ffc455" text-anchor="middle" font-weight="700"  class="label">Locked by A</text>
+<g transform="translate(126 139) scale(1)" >
+<path d="M-24-24H24V24H-24Z M-9-9H9V9H-9Z M-12-35V-25M0-35V-25M12-35V-25M-12 35V25M0 35V25M12 35V25M-35-12H-25M-35 0H-25M-35 12H-25M35-12H25M35 0H25M35 12H25" stroke="#82dafe" stroke-width="4" fill="none" />
+</g>
+<text x="126" y="216" font-size="26" fill="#82dafe" text-anchor="middle" font-weight="700"  class="label">Worker B</text>
+<path d="M189 134C260 40 555 40 660 134" stroke="#82dafe" stroke-width="5" fill="none" marker-end="url(#tip82dafe)"/>
+<path d="M189 134C260 40 555 40 660 134" stroke="#121f35" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="753" y="145" font-size="26" fill="#82dafe" text-anchor="middle" font-weight="700"  class="label">0 claims</text>
+<g transform="translate(126 313) scale(1)" >
+<path d="M-42 0Q0-49 42 0Q0 49-42 0Z M-12 0A12 12 0 1 0 12 0A12 12 0 1 0-12 0" stroke="#6ff1bd" stroke-width="4" fill="none" />
+</g>
+<text x="126" y="382" font-size="24" fill="#6ff1bd" text-anchor="middle" font-weight="700"  class="label">Monitor</text>
+<path d="M186 313L338 232" stroke="#6ff1bd" stroke-width="5" fill="none" marker-end="url(#tip6ff1bd)"/>
+<path d="M186 313L338 232" stroke="#121f35" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<path d="M525 232L652 306" stroke="#6ff1bd" stroke-width="5" fill="none" marker-end="url(#tip6ff1bd)"/>
+<path d="M525 232L652 306" stroke="#121f35" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<text x="751" y="323" font-size="25" fill="#6ff1bd" text-anchor="middle" font-weight="700"  class="label">1 pending</text></svg>

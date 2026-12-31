@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 0 880 432" role="img" aria-labelledby="title desc">
+<title id="title">Missing reply</title><desc id="desc">Three failure locations produce the same pending sender record. Two leave the same merchant receipt.</desc>
+<defs><marker id="tip174abc" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#174abc"/></marker><marker id="tip007154" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#007154"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ .case0{animation:show 15s -10s ease infinite}.case1{animation:show 15s -5s ease infinite}.case2{animation:show 15s 0s ease infinite}@keyframes show{0%,65%,100%{opacity:.92}68%,97%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="432" rx="0" fill="#fff7e9" stroke="none" stroke-width="2"/>
+<text x="144" y="52" font-size="26" fill="#102738" text-anchor="middle" font-weight="700"  class="label">Provider</text>
+<text x="735" y="52" font-size="26" fill="#102738" text-anchor="middle" font-weight="700"  class="label">BMT inbox</text>
+<g class="case0">
+<rect x="70.0" y="100" width="148" height="46" rx="23" fill="#945000" stroke="none" stroke-width="2"/>
+<text x="144" y="131" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Pending</text>
+<text x="735" y="132" font-size="28" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Empty</text>
+<text x="440" y="87" font-size="23" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Request lost</text>
+<path d="M241 117H394" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M241 117H394" stroke="#fff7e9" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(436 117) scale(0.53)" >
+<path d="M-20-20L20 20M-20 20L20-20" stroke="#b0243b" stroke-width="4" fill="none" />
+</g>
+<circle cx="436" cy="117" r="21" stroke="#b0243b" fill="none" stroke-width="3" class="focus" style="animation-delay:-6.0s"/>
+</g>
+<g class="case1">
+<rect x="70.0" y="219" width="148" height="46" rx="23" fill="#945000" stroke="none" stroke-width="2"/>
+<text x="144" y="250" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Pending</text>
+<text x="735" y="251" font-size="28" fill="#007154" text-anchor="middle" font-weight="700"  class="label">Saved</text>
+<text x="440" y="206" font-size="23" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Reply lost</text>
+<path d="M241 236H641" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M241 236H641" stroke="#fff7e9" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<path d="M641 264H482" stroke="#007154" stroke-width="5" fill="none" marker-end="url(#tip007154)"/>
+<path d="M641 264H482" stroke="#fff7e9" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(441 264) scale(0.53)" >
+<path d="M-20-20L20 20M-20 20L20-20" stroke="#b0243b" stroke-width="4" fill="none" />
+</g>
+<circle cx="441" cy="264" r="21" stroke="#b0243b" fill="none" stroke-width="3" class="focus" style="animation-delay:-3.35s"/>
+</g>
+<g class="case2">
+<rect x="70.0" y="338" width="148" height="46" rx="23" fill="#945000" stroke="none" stroke-width="2"/>
+<text x="144" y="369" font-size="23" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Pending</text>
+<text x="735" y="370" font-size="28" fill="#007154" text-anchor="middle" font-weight="700"  class="label">Saved</text>
+<text x="440" y="325" font-size="23" fill="#b0243b" text-anchor="middle" font-weight="700"  class="label">Publisher stopped</text>
+<path d="M241 355H641" stroke="#174abc" stroke-width="5" fill="none" marker-end="url(#tip174abc)"/>
+<path d="M241 355H641" stroke="#fff7e9" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<path d="M641 383H282" stroke="#007154" stroke-width="5" fill="none" marker-end="url(#tip007154)"/>
+<path d="M641 383H282" stroke="#fff7e9" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+<g transform="translate(251 383) scale(0.53)" >
+<path d="M-20-20L20 20M-20 20L20-20" stroke="#b0243b" stroke-width="4" fill="none" />
+</g>
+<circle cx="251" cy="383" r="21" stroke="#b0243b" fill="none" stroke-width="3" class="focus" style="animation-delay:-0.7000000000000002s"/>
+</g></svg>

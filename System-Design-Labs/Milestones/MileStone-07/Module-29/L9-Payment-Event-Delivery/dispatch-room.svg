@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="476" viewBox="0 0 880 476" role="img" aria-labelledby="title desc">
+<title id="title">The missing reply</title><desc id="desc">A payment notice reaches a Barishal dispatch desk. The reply disappears on the way back.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#66d4d2"/><stop offset="1" stop-color="#fff1b9"/></linearGradient><pattern id="awning" width="80" height="50" patternUnits="userSpaceOnUse"><path d="M0 0H80V19Q60 51 40 19Q20 51 0 19" fill="#fff1bd"/><path d="M0 0H40V19Q20 51 0 19" fill="#e65137"/></pattern><marker id="tipffffff" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#ffffff"/></marker><marker id="tipfff9da" markerWidth="19" markerHeight="18" refX="15" refY="9" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 1L17 9 0 17 4 9Z" fill="#fff9da"/></marker></defs>
+<style>svg{font-family:Arial,"Noto Sans Bengali","Bangla Sangam MN",sans-serif;stroke-linejoin:round;stroke-linecap:round}
+ @keyframes flow{to{stroke-dashoffset:-28}}.flow{stroke-dasharray:8 6;animation:trail 8s linear infinite}
+ @keyframes focus{0%,18%,90%,100%{opacity:.18}32%,72%{opacity:1}}.focus{animation:focus 8s ease infinite}
+ @keyframes trail{0%,15%{stroke-dashoffset:0}67%,100%{stroke-dashoffset:-112}}
+ .parcel{transform:translate(642px,289px);animation:letter 18s infinite}.launch{animation:sail 18s ease infinite}.early{opacity:0}.reply{animation:reply 18s infinite}.send{animation:send 18s infinite}
+@keyframes sail{0%,100%{transform:translateX(-55px)}85%{transform:translateX(65px)}}
+@keyframes letter{0%,26%,100%{transform:translate(238px,289px)}36%{transform:translate(440px,271px)}47%,96%{transform:translate(642px,289px);opacity:1}98%{opacity:0;transform:translate(642px,289px)}99%{opacity:0;transform:translate(238px,289px)}}
+@keyframes send{0%,24%,50%,100%{opacity:0}26%,47%{opacity:1}}
+@keyframes reply{0%,62%,99%,100%{opacity:0}68%,97%{opacity:1}}.cut0{animation:s0 18s infinite}@keyframes s0{0%,100%{opacity:0}0%{opacity:0}1%,24%{opacity:1}25%{opacity:0}}.cut1{animation:s1 18s infinite}@keyframes s1{0%,100%{opacity:0}25%{opacity:0}26%,49%{opacity:1}50%{opacity:0}}.cut2{animation:s2 18s infinite}@keyframes s2{0%,100%{opacity:0}50%{opacity:0}51%,74%{opacity:1}75%{opacity:0}}.cut3{animation:s3 18s infinite}@keyframes s3{0%,100%{opacity:0}75%{opacity:0}76%,99%{opacity:1}100%{opacity:0}}@keyframes s3{0%,75%,99%,100%{opacity:0}76%,98%{opacity:1}}@keyframes s0{0%,24%,100%{opacity:1}25%,99%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.flow{display:none}.focus{opacity:1}.early{display:none!important}.last{opacity:1!important}}</style>
+<rect x="0" y="0" width="880" height="476" rx="0" fill="#ffe1a0" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="880" height="292" rx="0" fill="url(#sky)" stroke="none" stroke-width="2"/>
+<circle cx="680" cy="155" r="60" fill="#ffe491" stroke="none" stroke-width="3"/>
+<path d="M0 202Q95 157 150 182T338 195L392 195V177H425V195H464V166H492V200Q630 145 800 192L880 185V271H0Z" stroke="none" stroke-width="3" fill="#448e78" />
+<rect x="0" y="210" width="880" height="105" rx="0" fill="#248c90" stroke="none" stroke-width="2"/>
+<path d="M0 231q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M8 242q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M16 253q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M164 247q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M172 258q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M180 269q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M328 263q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M336 274q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M344 285q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M492 231q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M500 242q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M508 253q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M656 247q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M664 258q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M672 269q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M820 263q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M828 274q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<path d="M836 285q22.0 -7 44.0 0t44.0 0" stroke="#88d8c9" stroke-width="3" fill="none" />
+<g transform="translate(14 220) scale(1)" >
+<g transform="scale(1 1)">
+<path d="M0 8Q-5-80 36-150L40-141Q9-74 17 9M36-145Q63-195 133-143L90-151L86-145L78-151ZM36-145Q68-150 97-90L62-126L58-121ZM36-145Q44-192-16-188L13-171ZM36-145Q-6-168-20-114Z" stroke="none" stroke-width="3" fill="#19575a" />
+</g>
+</g>
+<g transform="translate(866 220) scale(1)" >
+<g transform="scale(-1 1)">
+<path d="M0 8Q-5-80 36-150L40-141Q9-74 17 9M36-145Q63-195 133-143L90-151L86-145L78-151ZM36-145Q68-150 97-90L62-126L58-121ZM36-145Q44-192-16-188L13-171ZM36-145Q-6-168-20-114Z" stroke="none" stroke-width="3" fill="#19575a" />
+</g>
+</g>
+<rect x="0" y="0" width="880" height="43" rx="0" fill="url(#awning)" stroke="none" stroke-width="2"/>
+<g class="launch">
+<path d="M337 227H527L561 215L544 241H360Z" stroke="none" stroke-width="3" fill="#102738" />
+<path d="M358 225V198H380V180H495V200H512L530 225Z" stroke="none" stroke-width="3" fill="#fff8cb" />
+<rect x="368" y="205" width="13" height="12" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="386" y="205" width="13" height="12" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="404" y="205" width="13" height="12" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="422" y="205" width="13" height="12" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="440" y="205" width="13" height="12" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="458" y="205" width="13" height="12" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="476" y="205" width="13" height="12" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="494" y="205" width="13" height="12" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="385" y="184" width="13" height="10" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="403" y="184" width="13" height="10" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="421" y="184" width="13" height="10" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="439" y="184" width="13" height="10" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="457" y="184" width="13" height="10" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<rect x="475" y="184" width="13" height="10" rx="1" fill="#102738" stroke="none" stroke-width="2"/>
+<path d="M358 199H516M380 179H496M358 230H544" stroke="#d64828" stroke-width="4" fill="none" />
+<path d="M441 179V143" stroke="#102738" stroke-width="3" fill="none" />
+<rect x="404" y="144" width="36" height="21" rx="0" fill="#00654e" stroke="none" stroke-width="2"/>
+<circle cx="420" cy="154" r="7" fill="#ef503d" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(132 220) scale(1)" >
+<g transform="scale(1 1)">
+<circle cx="-7" cy="-25" r="58" fill="#102738" stroke="none" stroke-width="3"/>
+<path d="M-89 125Q-91 47-29 39L16 36Q78 39 92 125Z" stroke="#102738" stroke-width="4" fill="#f9b834" />
+<path d="M-22 9V49L4 67L19 46V9" stroke="none" stroke-width="3" fill="#ba593a" />
+<path d="M-30-50Q-17-87 39-65L47-20L58-5L47-2Q48 31 20 32Q-19 29-29 1Z" stroke="#102738" stroke-width="3" fill="#e78b50" />
+<path d="M-46-14Q-83-75-15-89Q25-106 52-79Q70-56 39-54L22-60Q14-40-17-32L-25-6Z" stroke="none" stroke-width="3" fill="#102738" />
+<circle cx="-28" cy="-9" r="12" fill="#d57747" stroke="none" stroke-width="3"/>
+<circle cx="31" cy="-21" r="4" fill="#102738" stroke="none" stroke-width="3"/>
+<path d="M18-34Q29-40 38-34" stroke="#102738" stroke-width="4" fill="none" />
+<circle cx="29" cy="-20" r="17" fill="none" stroke="#102738" stroke-width="4"/>
+<path d="M-17-20H12M46-20H50" stroke="#102738" stroke-width="4" fill="none" />
+<path d="M11 14Q26-6 50 5L54 15Q34 9 11 14" stroke="none" stroke-width="3" fill="#102738" />
+<path d="M-27 39L0 67L-17 77L-48 46M23 41L0 67L21 76L37 46" stroke="none" stroke-width="3" fill="#ffe995" />
+<path d="M-26 111L54 95Q95 76 119 110L76 123H-24Z" stroke="#102738" stroke-width="3" fill="#db794a" />
+</g>
+</g>
+<g transform="translate(748 220) scale(1)" >
+<g transform="scale(-1 1)">
+<circle cx="-54" cy="-11" r="37" fill="#102738" stroke="none" stroke-width="3"/>
+<circle cx="-7" cy="-25" r="58" fill="#102738" stroke="none" stroke-width="3"/>
+<path d="M-89 125Q-91 47-29 39L16 36Q78 39 92 125Z" stroke="#102738" stroke-width="4" fill="#00836c" />
+<path d="M-22 9V49L4 67L19 46V9" stroke="none" stroke-width="3" fill="#ba593a" />
+<path d="M-30-50Q-17-87 39-65L47-20L58-5L47-2Q48 31 20 32Q-19 29-29 1Z" stroke="#102738" stroke-width="3" fill="#e78b50" />
+<path d="M-46-14Q-83-75-15-89Q25-106 52-79Q70-56 39-54L22-60Q14-40-17-32L-25-6Z" stroke="none" stroke-width="3" fill="#102738" />
+<circle cx="-28" cy="-9" r="12" fill="#d57747" stroke="none" stroke-width="3"/>
+<circle cx="31" cy="-21" r="4" fill="#102738" stroke="none" stroke-width="3"/>
+<path d="M18-34Q29-40 38-34" stroke="#102738" stroke-width="4" fill="none" />
+<circle cx="-30" cy="6" r="6" fill="#ffc455" stroke="none" stroke-width="3"/>
+<path d="M24 9Q33 15 42 9" stroke="#8d252a" stroke-width="3" fill="none" />
+<path d="M-46 38Q-14 72 60 121H-84Q-95 68-46 38Z" stroke="none" stroke-width="3" fill="#c73333" />
+<path d="M-47 45Q-27 75 51 121" stroke="#ffc455" stroke-width="9" fill="none" />
+<path d="M-53 75l5-7 5 7-5 7Z" stroke="none" stroke-width="3" fill="#ffc455" />
+<path d="M-68 99l5-7 5 7-5 7Z" stroke="none" stroke-width="3" fill="#ffc455" />
+<path d="M-36 104l5-7 5 7-5 7Z" stroke="none" stroke-width="3" fill="#ffc455" />
+<path d="M-5 111l5-7 5 7-5 7Z" stroke="none" stroke-width="3" fill="#ffc455" />
+<path d="M-26 111L54 95Q95 76 119 110L76 123H-24Z" stroke="#102738" stroke-width="3" fill="#db794a" />
+</g>
+</g>
+<rect x="0" y="338" width="880" height="138" rx="0" fill="#ae4627" stroke="none" stroke-width="2"/>
+<rect x="0" y="338" width="880" height="38" rx="0" fill="#f6a353" stroke="none" stroke-width="2"/>
+<rect x="0" y="385" width="880" height="91" rx="0" fill="#123944" stroke="none" stroke-width="2"/>
+<g transform="translate(238 318) scale(1)" >
+<path d="M-50 1L-33-26H33L50 1V30H-50Z" stroke="#102738" stroke-width="4" fill="#227878" />
+<path d="M-50 1H-20L-13 13H13L20 1H50V30H-50Z" stroke="none" stroke-width="3" fill="#102738" />
+</g>
+<g transform="translate(642 318) scale(1)" >
+<path d="M-50 1L-33-26H33L50 1V30H-50Z" stroke="#102738" stroke-width="4" fill="#227878" />
+<path d="M-50 1H-20L-13 13H13L20 1H50V30H-50Z" stroke="none" stroke-width="3" fill="#102738" />
+</g>
+<text x="160" y="421" font-size="24" fill="#ffdf92" text-anchor="middle" font-weight="700"  class="label">Provider</text>
+<text x="720" y="421" font-size="24" fill="#ffdf92" text-anchor="middle" font-weight="700"  class="label">BMT</text>
+<text x="440" y="437" font-size="32" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">E901</text>
+<g class="cut0 early">
+<rect x="196" y="48" width="488" height="93" rx="28" fill="#fffbe2" stroke="#102738" stroke-width="3"/>
+<path d="M245 126L210 160L218 118Z" stroke="none" stroke-width="3" fill="#fffbe2" />
+<text x="440" y="88" font-size="31" fill="#102738" text-anchor="middle" font-weight="700"  class="label">পাঁচশ টাকা জমা হয়েছে।</text>
+<text x="440" y="121" font-size="23" fill="#102738" text-anchor="middle" font-weight="500"  class="label">“The ৳500 payment went through.”</text>
+<text x="160" y="455" font-size="25" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">৳500 captured</text>
+<text x="720" y="455" font-size="25" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Waiting</text>
+</g>
+<g class="cut1 early">
+<rect x="196" y="48" width="488" height="93" rx="28" fill="#fffbe2" stroke="#102738" stroke-width="3"/>
+<path d="M245 126L210 160L218 118Z" stroke="none" stroke-width="3" fill="#fffbe2" />
+<text x="440" y="88" font-size="31" fill="#102738" text-anchor="middle" font-weight="700"  class="label">খবরটা পাঠিয়ে দিলাম।</text>
+<text x="440" y="121" font-size="23" fill="#102738" text-anchor="middle" font-weight="500"  class="label">“I sent the notice.”</text>
+<text x="160" y="455" font-size="25" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Pending</text>
+<text x="720" y="455" font-size="25" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Waiting</text>
+</g>
+<g class="cut2 early">
+<rect x="196" y="48" width="488" height="93" rx="28" fill="#fffbe2" stroke="#102738" stroke-width="3"/>
+<path d="M635 126L670 160L661 118Z" stroke="none" stroke-width="3" fill="#fffbe2" />
+<text x="440" y="88" font-size="31" fill="#102738" text-anchor="middle" font-weight="700"  class="label">খবরটা পেয়েছি।</text>
+<text x="440" y="121" font-size="23" fill="#102738" text-anchor="middle" font-weight="500"  class="label">“I received the notice.”</text>
+<text x="160" y="455" font-size="25" fill="#ffffff" text-anchor="middle" font-weight="700"  class="label">Pending</text>
+<text x="720" y="455" font-size="25" fill="#7cedbf" text-anchor="middle" font-weight="700"  class="label">Saved in inbox</text>
+</g>
+<g class="cut3 last">
+<rect x="196" y="48" width="488" height="93" rx="28" fill="#fffbe2" stroke="#102738" stroke-width="3"/>
+<path d="M245 126L210 160L218 118Z" stroke="none" stroke-width="3" fill="#fffbe2" />
+<text x="440" y="88" font-size="31" fill="#102738" text-anchor="middle" font-weight="700"  class="label">আবার পাঠাবো?</text>
+<text x="440" y="121" font-size="23" fill="#102738" text-anchor="middle" font-weight="500"  class="label">“Should I send it again?”</text>
+<text x="160" y="455" font-size="25" fill="#ff9e8e" text-anchor="middle" font-weight="700"  class="label">Reply missing</text>
+<text x="720" y="455" font-size="25" fill="#7cedbf" text-anchor="middle" font-weight="700"  class="label">Saved in inbox</text>
+</g>
+<g class="send early">
+<path d="M303 305H581" stroke="#ffffff" stroke-width="5" fill="none" marker-end="url(#tipffffff)"/>
+<path d="M303 305H581" stroke="#ffe1a0" stroke-width="3" fill="none" class="flow" style="animation-delay:-0s"/>
+</g>
+<g class="reply last">
+<path d="M575 296H466" stroke="#fff9da" stroke-width="7" fill="none" marker-end="url(#tipfff9da)"/>
+<path d="M575 296H466" stroke="#ffe1a0" stroke-width="5" fill="none" class="flow" style="animation-delay:-0s"/>
+<circle cx="430" cy="296" r="24" fill="#a61931" stroke="#ffffff" stroke-width="3"/>
+<g transform="translate(430 296) scale(0.56)" >
+<path d="M-20-20L20 20M-20 20L20-20" stroke="#ffffff" stroke-width="4" fill="none" />
+</g>
+</g>
+<g class="parcel">
+<rect x="-34" y="-22" width="68" height="44" rx="3" fill="#fff3c7" stroke="#102738" stroke-width="3"/>
+<path d="M-33-20L0 3L33-20" stroke="#102738" stroke-width="3" fill="none" />
+<circle cx="0" cy="4" r="7" fill="#db382d" stroke="none" stroke-width="3"/>
+</g></svg>
