@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Two silences</title><desc id="desc">A missing phone alert and a missing institutional reply leave different records available.</desc>
+<defs></defs>
+<style>.p0{animation:p0 14s ease-in-out infinite}@keyframes p0{0%,7%{stroke-dashoffset:100}19%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a1{animation:a1 14s ease-in-out infinite;opacity:1}@keyframes a1{0%,19%{opacity:0}23%,93%{opacity:1}97%,100%{opacity:0}}.p2{animation:p2 14s ease-in-out infinite}@keyframes p2{0%,32%{stroke-dashoffset:100}44%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a3{animation:a3 14s ease-in-out infinite;opacity:1}@keyframes a3{0%,44%{opacity:0}48%,93%{opacity:1}97%,100%{opacity:0}}.a4{animation:a4 14s ease-in-out infinite;opacity:1}@keyframes a4{0%,20%{opacity:0}24%,93%{opacity:1}97%,100%{opacity:0}}.a5{animation:a5 14s ease-in-out infinite;opacity:1}@keyframes a5{0%,46%{opacity:0}50%,93%{opacity:1}97%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="800" height="360" fill="#142f32" rx="0" stroke="none" stroke-width="2"/>
+<text x="128" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#fff5df">Credit C1</text>
+<text x="665" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#fff5df">Merchant phone</text>
+<path d="M223 99H377" fill="none" stroke="#ffa487" stroke-width="3" opacity=".22"/>
+<path d="M223 99H377" fill="none" stroke="#ffa487" stroke-width="3" data-from="7" data-to="19" data-head="0" class="p0" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<path d="M426 99H542" fill="none" stroke="#bfced0" stroke-width="2" stroke-dasharray="3 9"/>
+<g class="a1">
+<circle cx="400" cy="99" r="15" fill="#142f32" stroke="#ffa487" stroke-width="2.4"/>
+<path d="M395 94l10 10m0 -10l-10 10" fill="none" stroke="#ffa487" stroke-width="3" />
+<text x="400" y="66" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#ffa487">Alert held</text>
+</g>
+<text x="128" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#fff5df">Acquirer</text>
+<text x="665" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#fff5df">NPSB</text>
+<path d="M223 257H377" fill="none" stroke="#ffa487" stroke-width="3" opacity=".22"/>
+<path d="M223 257H377" fill="none" stroke="#ffa487" stroke-width="3" data-from="32" data-to="44" data-head="0" class="p2" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<path d="M426 257H542" fill="none" stroke="#bfced0" stroke-width="2" stroke-dasharray="3 9"/>
+<g class="a3">
+<circle cx="400" cy="257" r="15" fill="#142f32" stroke="#ffa487" stroke-width="2.4"/>
+<path d="M395 252l10 10m0 -10l-10 10" fill="none" stroke="#ffa487" stroke-width="3" />
+<text x="400" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#ffa487">Reply lost</text>
+</g>
+<g class="a4">
+<text x="400" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#91e3c2">History still shows C1</text>
+</g>
+<g class="a5">
+<text x="400" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#f6cb75">Issuer receives code 85</text>
+</g></svg>

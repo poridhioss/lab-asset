@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 377" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Blind investigation</title><desc id="desc">The issuer commits to a decision before the full history becomes visible.</desc>
+<defs></defs>
+<style>.p0{animation:p0 17s ease-in-out infinite}@keyframes p0{0%,14%{stroke-dashoffset:100}21%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a1{animation:a1 17s ease-in-out infinite;opacity:1}@keyframes a1{0%,19%{opacity:0}23%,93%{opacity:1}97%,100%{opacity:0}}.a2{animation:a2 17s ease-in-out infinite;opacity:1}@keyframes a2{0%,20%{opacity:0}24%,93%{opacity:1}97%,100%{opacity:0}}.p3{animation:p3 17s ease-in-out infinite}@keyframes p3{0%,22%{stroke-dashoffset:100}29%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a4{animation:a4 17s ease-in-out infinite;opacity:1}@keyframes a4{0%,27%{opacity:0}31%,93%{opacity:1}97%,100%{opacity:0}}.a5{animation:a5 17s ease-in-out infinite;opacity:1}@keyframes a5{0%,28%{opacity:0}32%,93%{opacity:1}97%,100%{opacity:0}}.p6{animation:p6 17s ease-in-out infinite}@keyframes p6{0%,31%{stroke-dashoffset:100}39%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a7{animation:a7 17s ease-in-out infinite;opacity:1}@keyframes a7{0%,37%{opacity:0}41%,93%{opacity:1}97%,100%{opacity:0}}.a8{animation:a8 17s ease-in-out infinite;opacity:1}@keyframes a8{0%,40%{opacity:0}44%,93%{opacity:1}97%,100%{opacity:0}}.p9{animation:p9 17s ease-in-out infinite}@keyframes p9{0%,45%{stroke-dashoffset:100}55%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a10{animation:a10 17s ease-in-out infinite;opacity:1}@keyframes a10{0%,53%{opacity:0}57%,93%{opacity:1}97%,100%{opacity:0}}.a11{animation:a11 17s ease-in-out infinite;opacity:1}@keyframes a11{0%,56%{opacity:0}60%,93%{opacity:1}97%,100%{opacity:0}}.a12{opacity:0;animation:a12 17s ease infinite}@keyframes a12{0%,50%,100%{opacity:1}54%,97%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="800" height="377" fill="#142f32" rx="0" stroke="none" stroke-width="2"/>
+<text x="153" y="61" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="27" fill="#fff5df">Issuer</text>
+<text x="615" y="61" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="27" fill="#fff5df">Full audit</text>
+<circle cx="68" cy="103" r="6" fill="#f6cb75" stroke="none" stroke-width="2"/>
+<text x="96" y="109" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="22" fill="#fff5df">P1 debited</text>
+<path d="M68 123V151" fill="none" stroke="#bfced0" stroke-width="3" opacity=".22"/>
+<path d="M68 123V151" fill="none" stroke="#bfced0" stroke-width="3" data-from="14" data-to="21" data-head="1" class="p0" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a1">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(68.0 151.0) rotate(90)" fill="#bfced0"/>
+</g>
+<g class="a2">
+<circle cx="68" cy="162" r="6" fill="#f6cb75" stroke="none" stroke-width="2"/>
+<text x="96" y="168" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="22" fill="#fff5df">TSI 1 silent</text>
+</g>
+<path d="M68 182V210" fill="none" stroke="#bfced0" stroke-width="3" opacity=".22"/>
+<path d="M68 182V210" fill="none" stroke="#bfced0" stroke-width="3" data-from="22" data-to="29" data-head="1" class="p3" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a4">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(68.0 210.0) rotate(90)" fill="#bfced0"/>
+</g>
+<g class="a5">
+<circle cx="68" cy="221" r="6" fill="#f6cb75" stroke="none" stroke-width="2"/>
+<text x="96" y="227" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="22" fill="#fff5df">TSI 2 silent</text>
+</g>
+<path d="M70 265Q70 302 121 302" fill="none" stroke="#f6cb75" stroke-width="3" opacity=".22"/>
+<path d="M70 265Q70 302 121 302" fill="none" stroke="#f6cb75" stroke-width="3" data-from="31" data-to="39" data-head="1" class="p6" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a7">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(121.0 302.0) rotate(0)" fill="#f6cb75"/>
+</g>
+<g class="a8">
+<text x="229" y="311" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#f6cb75">Still unknown</text>
+</g>
+<path d="M387 59V330" fill="none" stroke="#bfced0" stroke-width="1.5" stroke-dasharray="4 9"/>
+<path d="M337 300C467 300 381 132 474 132" fill="none" stroke="#91e3c2" stroke-width="3" opacity=".22"/>
+<path d="M337 300C467 300 381 132 474 132" fill="none" stroke="#91e3c2" stroke-width="3" data-from="45" data-to="55" data-head="1" class="p9" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a10">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(474.0 132.0) rotate(0)" fill="#91e3c2"/>
+</g>
+<g class="a11">
+<text x="615" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#fff5df">No receiver credit</text>
+<text x="615" y="182" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#bfced0">This run only</text>
+</g>
+<g class="a12">
+<text x="615" y="151" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#bfced0">Hidden</text>
+</g></svg>

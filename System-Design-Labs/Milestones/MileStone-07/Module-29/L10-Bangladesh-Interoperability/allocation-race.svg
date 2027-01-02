@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">One bill lock</title><desc id="desc">Two cashier sessions wait on B2 while the allocation keys protect C1 and the bill.</desc>
+<defs></defs>
+<style>.p0{animation:p0 16s ease-in-out infinite}@keyframes p0{0%,5%{stroke-dashoffset:100}15%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a1{animation:a1 16s ease-in-out infinite;opacity:1}@keyframes a1{0%,13%{opacity:0}17%,93%{opacity:1}97%,100%{opacity:0}}.p2{animation:p2 16s ease-in-out infinite}@keyframes p2{0%,16%{stroke-dashoffset:100}27%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a3{animation:a3 16s ease-in-out infinite;opacity:1}@keyframes a3{0%,25%{opacity:0}29%,93%{opacity:1}97%,100%{opacity:0}}.a4{animation:a4 16s ease-in-out infinite;opacity:1}@keyframes a4{0%,17%{opacity:0}21%,93%{opacity:1}97%,100%{opacity:0}}.a5{animation:a5 16s ease-in-out infinite;opacity:0}@keyframes a5{0%,16%{opacity:0}20%,44%{opacity:1}48%,100%{opacity:0}}.p6{animation:p6 16s ease-in-out infinite}@keyframes p6{0%,32%{stroke-dashoffset:100}43%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a7{animation:a7 16s ease-in-out infinite;opacity:1}@keyframes a7{0%,41%{opacity:0}45%,93%{opacity:1}97%,100%{opacity:0}}.a8{animation:a8 16s ease-in-out infinite;opacity:1}@keyframes a8{0%,32%{opacity:0}36%,93%{opacity:1}97%,100%{opacity:0}}.p9{animation:p9 16s ease-in-out infinite}@keyframes p9{0%,46%{stroke-dashoffset:100}58%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a10{animation:a10 16s ease-in-out infinite;opacity:1}@keyframes a10{0%,56%{opacity:0}60%,93%{opacity:1}97%,100%{opacity:0}}.a11{animation:a11 16s ease-in-out infinite;opacity:1}@keyframes a11{0%,46%{opacity:0}50%,93%{opacity:1}97%,100%{opacity:0}}.a12{animation:a12 16s ease-in-out infinite;opacity:1}@keyframes a12{0%,56%{opacity:0}60%,93%{opacity:1}97%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="800" height="384" fill="#e7eff6" rx="0" stroke="none" stroke-width="2"/>
+<text x="100" y="49" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="26" fill="#163834">Desk 1</text>
+<path d="M100 76V310" fill="none" stroke="#98aeb4" stroke-width="2" />
+<text x="700" y="49" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="26" fill="#163834">Desk 2</text>
+<path d="M700 76V310" fill="none" stroke="#98aeb4" stroke-width="2" />
+<text x="400" y="49" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="26" fill="#163834">Bill B2</text>
+<path d="M400 76V310" fill="none" stroke="#98aeb4" stroke-width="2" />
+<path d="M104 104H394" fill="none" stroke="#066953" stroke-width="3" opacity=".22"/>
+<path d="M104 104H394" fill="none" stroke="#066953" stroke-width="3" data-from="5" data-to="15" data-head="1" class="p0" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a1">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(394.0 104.0) rotate(0)" fill="#066953"/>
+</g>
+<text x="246" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#066953">Lock B2</text>
+<path d="M696 149H450" fill="none" stroke="#855113" stroke-width="3" opacity=".22"/>
+<path d="M696 149H450" fill="none" stroke="#855113" stroke-width="3" data-from="16" data-to="27" data-head="1" class="p2" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a3">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(450.0 149.0) rotate(180)" fill="#855113"/>
+</g>
+<g class="a4">
+<text x="567" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#855113">Wait</text>
+</g>
+<g class="a5">
+<rect x="389" y="106" width="22" height="112" fill="#066953" rx="6" stroke="none" stroke-width="2"/>
+</g>
+<path d="M104 222H394" fill="none" stroke="#066953" stroke-width="3" opacity=".22"/>
+<path d="M104 222H394" fill="none" stroke="#066953" stroke-width="3" data-from="32" data-to="43" data-head="1" class="p6" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a7">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(394.0 222.0) rotate(0)" fill="#066953"/>
+</g>
+<g class="a8">
+<text x="245" y="209" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#066953">Commit C1</text>
+</g>
+<path d="M410 274H696" fill="none" stroke="#163834" stroke-width="3" opacity=".22"/>
+<path d="M410 274H696" fill="none" stroke="#163834" stroke-width="3" data-from="46" data-to="58" data-head="1" class="p9" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a10">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(696.0 274.0) rotate(0)" fill="#163834"/>
+</g>
+<g class="a11">
+<text x="550" y="262" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#163834">Already taken</text>
+</g>
+<g class="a12">
+<text x="400" y="352" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#066953">B2 keeps C1</text>
+</g></svg>

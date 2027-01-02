@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 355" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Same issuer view</title><desc id="desc">Identical issuer observations hide different receiver journals until the audit opens.</desc>
+<defs></defs>
+<style>.p0{animation:p0 14s ease-in-out infinite}@keyframes p0{0%,9%{stroke-dashoffset:100}17%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a1{animation:a1 14s ease-in-out infinite;opacity:1}@keyframes a1{0%,36%{opacity:0}40%,93%{opacity:1}97%,100%{opacity:0}}.p2{animation:p2 14s ease-in-out infinite}@keyframes p2{0%,18%{stroke-dashoffset:100}26%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a3{animation:a3 14s ease-in-out infinite;opacity:1}@keyframes a3{0%,36%{opacity:0}40%,93%{opacity:1}97%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="800" height="355" fill="#e7eff6" rx="0" stroke="none" stroke-width="2"/>
+<text x="187" y="66" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="26" fill="#163834">Issuer sees</text>
+<text x="607" y="66" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="26" fill="#163834">Receiver records</text>
+<text x="182" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#163834">P1 · One debit</text>
+<text x="182" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#4a6062">Two silences</text>
+<path d="M297 143H385" fill="none" stroke="#855113" stroke-width="3" opacity=".22"/>
+<path d="M297 143H385" fill="none" stroke="#855113" stroke-width="3" data-from="9" data-to="17" data-head="0" class="p0" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<path d="M399 116v52" fill="none" stroke="#855113" stroke-width="5" />
+<g class="a1">
+<text x="603" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#066953">Credit posted</text>
+<text x="603" y="174" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#4a6062">C1 · ৳120</text>
+</g>
+<text x="182" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="24" fill="#163834">P1 · One debit</text>
+<text x="182" y="294" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#4a6062">Two silences</text>
+<path d="M297 262H385" fill="none" stroke="#855113" stroke-width="3" opacity=".22"/>
+<path d="M297 262H385" fill="none" stroke="#855113" stroke-width="3" data-from="18" data-to="26" data-head="0" class="p2" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<path d="M399 235v52" fill="none" stroke="#855113" stroke-width="5" />
+<g class="a3">
+<text x="603" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="#a53529">No credit</text>
+<text x="603" y="293" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#4a6062">Declined</text>
+</g>
+<text x="400" y="211" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#855113">Private</text></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 356" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Inquiry load</title><desc id="desc">Two cohorts of the same size generate different amounts of inquiry work.</desc>
+<defs></defs>
+<style>.p0{animation:p0 14s ease-in-out infinite}@keyframes p0{0%,5%{stroke-dashoffset:100}11%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.p1{animation:p1 14s ease-in-out infinite}@keyframes p1{0%,11%{stroke-dashoffset:100}17%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.p2{animation:p2 14s ease-in-out infinite}@keyframes p2{0%,17%{stroke-dashoffset:100}23%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a3{animation:a3 14s ease-in-out infinite;opacity:1}@keyframes a3{0%,23%{opacity:0}27%,93%{opacity:1}97%,100%{opacity:0}}.p4{animation:p4 14s ease-in-out infinite}@keyframes p4{0%,26%{stroke-dashoffset:100}32%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.p5{animation:p5 14s ease-in-out infinite}@keyframes p5{0%,32%{stroke-dashoffset:100}38%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.p6{animation:p6 14s ease-in-out infinite}@keyframes p6{0%,38%{stroke-dashoffset:100}44%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a7{animation:a7 14s ease-in-out infinite;opacity:1}@keyframes a7{0%,44%{opacity:0}48%,93%{opacity:1}97%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="800" height="356" fill="#142f32" rx="0" stroke="none" stroke-width="2"/>
+<text x="49" y="58" text-anchor="start" font-family="Georgia, serif" font-weight="700" font-size="31" fill="#fff5df">100 payments</text>
+<circle cx="367" cy="50" r="7" fill="#bfced0" stroke="none" stroke-width="2"/>
+<text x="382" y="57" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="19" fill="#fff5df">Original</text>
+<circle cx="511" cy="50" r="7" fill="#91e3c2" stroke="none" stroke-width="2"/>
+<text x="526" y="57" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="19" fill="#fff5df">TSI 1</text>
+<circle cx="636" cy="50" r="7" fill="#f6cb75" stroke="none" stroke-width="2"/>
+<text x="651" y="57" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="19" fill="#fff5df">TSI 2</text>
+<text x="48" y="141" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#fff5df">Mixed</text>
+<path d="M203 133H351.0" fill="none" stroke="#bfced0" stroke-width="6" opacity=".22"/>
+<path d="M203 133H351.0" fill="none" stroke="#bfced0" stroke-width="6" data-from="5" data-to="11" data-head="0" class="p0" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<path d="M361.0 133H390.6" fill="none" stroke="#91e3c2" stroke-width="6" opacity=".22"/>
+<path d="M361.0 133H390.6" fill="none" stroke="#91e3c2" stroke-width="6" data-from="11" data-to="17" data-head="0" class="p1" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<path d="M400.6 133H408.0" fill="none" stroke="#f6cb75" stroke-width="6" opacity=".22"/>
+<path d="M400.6 133H408.0" fill="none" stroke="#f6cb75" stroke-width="6" data-from="17" data-to="23" data-head="0" class="p2" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a3">
+<text x="725" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#fff5df">125</text>
+<text x="203" y="179" text-anchor="start" font-family="Menlo, monospace" font-weight="400" font-size="21" fill="#bfced0">100 + 20 + 5</text>
+</g>
+<text x="48" y="245" text-anchor="start" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#fff5df">All silent</text>
+<path d="M203 237H351.0" fill="none" stroke="#bfced0" stroke-width="6" opacity=".22"/>
+<path d="M203 237H351.0" fill="none" stroke="#bfced0" stroke-width="6" data-from="26" data-to="32" data-head="0" class="p4" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<path d="M361.0 237H509.0" fill="none" stroke="#91e3c2" stroke-width="6" opacity=".22"/>
+<path d="M361.0 237H509.0" fill="none" stroke="#91e3c2" stroke-width="6" data-from="32" data-to="38" data-head="0" class="p5" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<path d="M519.0 237H667.0" fill="none" stroke="#f6cb75" stroke-width="6" opacity=".22"/>
+<path d="M519.0 237H667.0" fill="none" stroke="#f6cb75" stroke-width="6" data-from="38" data-to="44" data-head="0" class="p6" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a7">
+<text x="725" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="28" fill="#fff5df">300</text>
+<text x="203" y="283" text-anchor="start" font-family="Menlo, monospace" font-weight="400" font-size="21" fill="#bfced0">100 + 100 + 100</text>
+</g></svg>

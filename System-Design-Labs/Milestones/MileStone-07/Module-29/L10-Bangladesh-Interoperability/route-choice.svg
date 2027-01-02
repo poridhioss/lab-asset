@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 356" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Two routes</title><desc id="desc">A change in the receiving institution introduces a switch record on the external route.</desc>
+<defs></defs>
+<style>.p0{animation:p0 14s ease-in-out infinite}@keyframes p0{0%,6%{stroke-dashoffset:100}24%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a1{animation:a1 14s ease-in-out infinite;opacity:1}@keyframes a1{0%,22%{opacity:0}26%,93%{opacity:1}97%,100%{opacity:0}}.p2{animation:p2 14s ease-in-out infinite}@keyframes p2{0%,30%{stroke-dashoffset:100}43%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a3{animation:a3 14s ease-in-out infinite;opacity:1}@keyframes a3{0%,41%{opacity:0}45%,93%{opacity:1}97%,100%{opacity:0}}.p4{animation:p4 14s ease-in-out infinite}@keyframes p4{0%,44%{stroke-dashoffset:100}57%,93%{stroke-dashoffset:0;opacity:1}98%,100%{opacity:0;stroke-dashoffset:0}}.a5{animation:a5 14s ease-in-out infinite;opacity:1}@keyframes a5{0%,55%{opacity:0}59%,93%{opacity:1}97%,100%{opacity:0}}.a6{animation:a6 14s ease-in-out infinite;opacity:1}@keyframes a6{0%,43%{opacity:0}47%,93%{opacity:1}97%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0" y="0" width="800" height="356" fill="#e7eff6" rx="0" stroke="none" stroke-width="2"/>
+<text x="45" y="56" text-anchor="start" font-family="Georgia, serif" font-weight="700" font-size="24" fill="#163834">Same institution</text>
+<circle cx="101" cy="102" r="12" fill="#e7eff6" stroke="#163834" stroke-width="4"/>
+<text x="101" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#163834">Issuer</text>
+<circle cx="692" cy="102" r="12" fill="#e7eff6" stroke="#163834" stroke-width="4"/>
+<text x="692" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#163834">Receiver</text>
+<text x="45" y="198" text-anchor="start" font-family="Georgia, serif" font-weight="700" font-size="24" fill="#163834">Different institutions</text>
+<circle cx="101" cy="244" r="12" fill="#e7eff6" stroke="#163834" stroke-width="4"/>
+<text x="101" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#163834">Issuer</text>
+<circle cx="692" cy="244" r="12" fill="#e7eff6" stroke="#163834" stroke-width="4"/>
+<text x="692" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#163834">Receiver</text>
+<path d="M118 102H672" fill="none" stroke="#066953" stroke-width="3" opacity=".22"/>
+<path d="M118 102H672" fill="none" stroke="#066953" stroke-width="3" data-from="6" data-to="24" data-head="1" class="p0" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a1">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(672.0 102.0) rotate(0)" fill="#066953"/>
+</g>
+<text x="400" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#066953">Internal posting</text>
+<circle cx="101" cy="102" r="5" fill="#163834" stroke="none" stroke-width="2"/>
+<circle cx="101" cy="244" r="5" fill="#163834" stroke="none" stroke-width="2"/>
+<circle cx="692" cy="102" r="5" fill="#163834" stroke="none" stroke-width="2"/>
+<circle cx="692" cy="244" r="5" fill="#163834" stroke="none" stroke-width="2"/>
+<path d="M118 244H366" fill="none" stroke="#066953" stroke-width="3" opacity=".22"/>
+<path d="M118 244H366" fill="none" stroke="#066953" stroke-width="3" data-from="30" data-to="43" data-head="1" class="p2" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a3">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(366.0 244.0) rotate(0)" fill="#066953"/>
+</g>
+<path d="M435 244H672" fill="none" stroke="#066953" stroke-width="3" opacity=".22"/>
+<path d="M435 244H672" fill="none" stroke="#066953" stroke-width="3" data-from="44" data-to="57" data-head="1" class="p4" pathLength="100" stroke-dasharray="100 101" stroke-dashoffset="0"/>
+<g class="a5">
+<path d="M-12 -7L1 0L-12 7Z" transform="translate(672.0 244.0) rotate(0)" fill="#066953"/>
+</g>
+<path d="M400 217L427 244L400 271L373 244Z" fill="#e7eff6" stroke="#163834" stroke-width="3" />
+<circle cx="393" cy="244" r="3" fill="#163834" stroke="none" stroke-width="2"/>
+<circle cx="407" cy="244" r="3" fill="#163834" stroke="none" stroke-width="2"/>
+<text x="400" y="201" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#163834">NPSB</text>
+<g class="a6">
+<text x="400" y="304" text-anchor="middle" font-family="Menlo, monospace" font-weight="400" font-size="22" fill="#066953">R1 · S1</text>
+</g></svg>
